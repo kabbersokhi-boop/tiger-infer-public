@@ -1,0 +1,2784 @@
+$ objdump -d -C -Mintel build/release/CMakeFiles/tiger_core.dir/csrc/batch_avx2.cpp.o
+
+0000000000000b70 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+     b70:	55                   	push   rbp
+     b71:	c5 c1 ef ff          	vpxor  xmm7,xmm7,xmm7
+     b75:	48 89 e5             	mov    rbp,rsp
+     b78:	48 83 e4 e0          	and    rsp,0xffffffffffffffe0
+     b7c:	48 81 ec c0 00 00 00 	sub    rsp,0xc0
+     b83:	64 4c 8b 1c 25 28 00 	mov    r11,QWORD PTR fs:0x28
+     b8a:	00 00
+     b8c:	4c 89 9c 24 b8 00 00 	mov    QWORD PTR [rsp+0xb8],r11
+     b93:	00
+     b94:	49 89 cb             	mov    r11,rcx
+     b97:	c5 fd 7f 3c 24       	vmovdqa YMMWORD PTR [rsp],ymm7
+     b9c:	c5 fd 7f 7c 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm7
+     ba2:	c5 fd 7f 7c 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm7
+     ba8:	c5 fd 7f 7c 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm7
+     bae:	48 85 d2             	test   rdx,rdx
+     bb1:	0f 84 78 01 00 00    	je     d2f <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x1bf>
+     bb7:	48 8d 4a ff          	lea    rcx,[rdx-0x1]
+     bbb:	48 8d 04 d6          	lea    rax,[rsi+rdx*8]
+     bbf:	c5 fc 28 ef          	vmovaps ymm5,ymm7
+     bc3:	48 c1 e9 05          	shr    rcx,0x5
+     bc7:	c5 7c 28 c7          	vmovaps ymm8,ymm7
+     bcb:	c5 7c 28 cf          	vmovaps ymm9,ymm7
+     bcf:	48 8d 4c c9 09       	lea    rcx,[rcx+rcx*8+0x9]
+     bd4:	4c 8d 14 4f          	lea    r10,[rdi+rcx*2]
+     bd8:	b9 0f 0f 0f 0f       	mov    ecx,0xf0f0f0f
+     bdd:	c5 f9 6e d9          	vmovd  xmm3,ecx
+     be1:	b9 f8 f8 f8 f8       	mov    ecx,0xf8f8f8f8
+     be6:	c5 f9 6e d1          	vmovd  xmm2,ecx
+     bea:	c4 e2 79 58 db       	vpbroadcastd xmm3,xmm3
+     bef:	c4 e2 79 58 d2       	vpbroadcastd xmm2,xmm2
+     bf4:	e9 e7 00 00 00       	jmp    ce0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x170>
+     bf9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+     c00:	c5 fa 6f 47 02       	vmovdqu xmm0,XMMWORD PTR [rdi+0x2]
+     c05:	c5 d9 ef e4          	vpxor  xmm4,xmm4,xmm4
+     c09:	48 83 c7 12          	add    rdi,0x12
+     c0d:	c5 d9 c4 e1 00       	vpinsrw xmm4,xmm4,ecx,0x0
+     c12:	c5 f9 db cb          	vpand  xmm1,xmm0,xmm3
+     c16:	c4 e2 79 13 e4       	vcvtph2ps xmm4,xmm4
+     c1b:	c5 f9 71 d0 04       	vpsrlw xmm0,xmm0,0x4
+     c20:	c4 e2 7d 18 e4       	vbroadcastss ymm4,xmm4
+     c25:	c5 f1 fc ca          	vpaddb xmm1,xmm1,xmm2
+     c29:	c5 f9 db c3          	vpand  xmm0,xmm0,xmm3
+     c2d:	c4 e2 7d 21 f1       	vpmovsxbd ymm6,xmm1
+     c32:	c5 f1 73 d9 08       	vpsrldq xmm1,xmm1,0x8
+     c37:	c5 f9 fc c2          	vpaddb xmm0,xmm0,xmm2
+     c3b:	c5 fc 5b f6          	vcvtdq2ps ymm6,ymm6
+     c3f:	c5 dc 59 f6          	vmulps ymm6,ymm4,ymm6
+     c43:	c4 e2 7d 21 c9       	vpmovsxbd ymm1,xmm1
+     c48:	c5 fc 5b c9          	vcvtdq2ps ymm1,ymm1
+     c4c:	c5 dc 59 c9          	vmulps ymm1,ymm4,ymm1
+     c50:	c4 e2 4d b8 3e       	vfmadd231ps ymm7,ymm6,YMMWORD PTR [rsi]
+     c55:	c4 62 4d b8 0c 96    	vfmadd231ps ymm9,ymm6,YMMWORD PTR [rsi+rdx*4]
+     c5b:	c4 62 4d b8 00       	vfmadd231ps ymm8,ymm6,YMMWORD PTR [rax]
+     c60:	c4 e2 55 98 34 90    	vfmadd132ps ymm6,ymm5,YMMWORD PTR [rax+rdx*4]
+     c66:	c4 e2 7d 21 e8       	vpmovsxbd ymm5,xmm0
+     c6b:	c5 fc 5b ed          	vcvtdq2ps ymm5,ymm5
+     c6f:	c5 d4 59 ec          	vmulps ymm5,ymm5,ymm4
+     c73:	c5 f9 73 d8 08       	vpsrldq xmm0,xmm0,0x8
+     c78:	c4 e2 7d 21 c0       	vpmovsxbd ymm0,xmm0
+     c7d:	c5 fc 5b c0          	vcvtdq2ps ymm0,ymm0
+     c81:	c5 fc 59 c4          	vmulps ymm0,ymm0,ymm4
+     c85:	c4 e2 75 b8 7e 20    	vfmadd231ps ymm7,ymm1,YMMWORD PTR [rsi+0x20]
+     c8b:	c4 62 75 b8 4c 96 20 	vfmadd231ps ymm9,ymm1,YMMWORD PTR [rsi+rdx*4+0x20]
+     c92:	c4 62 75 b8 40 20    	vfmadd231ps ymm8,ymm1,YMMWORD PTR [rax+0x20]
+     c98:	c4 e2 4d 98 4c 90 20 	vfmadd132ps ymm1,ymm6,YMMWORD PTR [rax+rdx*4+0x20]
+     c9f:	c4 e2 55 b8 7e 40    	vfmadd231ps ymm7,ymm5,YMMWORD PTR [rsi+0x40]
+     ca5:	c4 62 55 b8 4c 96 40 	vfmadd231ps ymm9,ymm5,YMMWORD PTR [rsi+rdx*4+0x40]
+     cac:	c4 62 55 b8 40 40    	vfmadd231ps ymm8,ymm5,YMMWORD PTR [rax+0x40]
+     cb2:	c4 e2 75 98 6c 90 40 	vfmadd132ps ymm5,ymm1,YMMWORD PTR [rax+rdx*4+0x40]
+     cb9:	c4 e2 7d b8 7e 60    	vfmadd231ps ymm7,ymm0,YMMWORD PTR [rsi+0x60]
+     cbf:	c4 62 7d b8 4c 96 60 	vfmadd231ps ymm9,ymm0,YMMWORD PTR [rsi+rdx*4+0x60]
+     cc6:	48 83 ee 80          	sub    rsi,0xffffffffffffff80
+     cca:	c4 62 7d b8 40 60    	vfmadd231ps ymm8,ymm0,YMMWORD PTR [rax+0x60]
+     cd0:	c4 e2 7d b8 6c 90 60 	vfmadd231ps ymm5,ymm0,YMMWORD PTR [rax+rdx*4+0x60]
+     cd7:	48 83 e8 80          	sub    rax,0xffffffffffffff80
+     cdb:	4c 39 d7             	cmp    rdi,r10
+     cde:	74 38                	je     d18 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x1a8>
+     ce0:	0f b7 0f             	movzx  ecx,WORD PTR [rdi]
+     ce3:	41 89 c9             	mov    r9d,ecx
+     ce6:	41 f7 d1             	not    r9d
+     ce9:	66 41 f7 c1 00 7c    	test   r9w,0x7c00
+     cef:	0f 85 0b ff ff ff    	jne    c00 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x90>
+     cf5:	31 c0                	xor    eax,eax
+     cf7:	48 8b 94 24 b8 00 00 	mov    rdx,QWORD PTR [rsp+0xb8]
+     cfe:	00
+     cff:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+     d06:	00 00
+     d08:	0f 85 79 01 00 00    	jne    e87 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x317>
+     d0e:	c5 f8 77             	vzeroupper
+     d11:	c9                   	leave
+     d12:	c3                   	ret
+     d13:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+     d18:	c5 fc 29 3c 24       	vmovaps YMMWORD PTR [rsp],ymm7
+     d1d:	c5 7c 29 4c 24 20    	vmovaps YMMWORD PTR [rsp+0x20],ymm9
+     d23:	c5 7c 29 44 24 40    	vmovaps YMMWORD PTR [rsp+0x40],ymm8
+     d29:	c5 fc 29 6c 24 60    	vmovaps YMMWORD PTR [rsp+0x60],ymm5
+     d2f:	49 83 f8 01          	cmp    r8,0x1
+     d33:	0f 85 a7 00 00 00    	jne    de0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x270>
+     d39:	c5 fc 28 0c 24       	vmovaps ymm1,YMMWORD PTR [rsp]
+     d3e:	c5 fc 28 54 24 60    	vmovaps ymm2,YMMWORD PTR [rsp+0x60]
+     d44:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     d4a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     d4e:	c5 f8 12 d8          	vmovhlps xmm3,xmm0,xmm0
+     d52:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+     d56:	c4 e3 79 04 c3 01    	vpermilps xmm0,xmm3,0x1
+     d5c:	c5 e2 58 d8          	vaddss xmm3,xmm3,xmm0
+     d60:	c5 fc 28 44 24 20    	vmovaps ymm0,YMMWORD PTR [rsp+0x20]
+     d66:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     d6c:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     d70:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     d74:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     d78:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     d7e:	c5 fa 58 e1          	vaddss xmm4,xmm0,xmm1
+     d82:	c5 fc 28 4c 24 40    	vmovaps ymm1,YMMWORD PTR [rsp+0x40]
+     d88:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     d8e:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+     d92:	c5 e0 14 dc          	vunpcklps xmm3,xmm3,xmm4
+     d96:	c5 f0 12 c1          	vmovhlps xmm0,xmm1,xmm1
+     d9a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     d9e:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     da4:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     da8:	c4 e3 7d 19 d1 01    	vextractf128 xmm1,ymm2,0x1
+     dae:	c5 e8 58 d1          	vaddps xmm2,xmm2,xmm1
+     db2:	c5 e8 12 ca          	vmovhlps xmm1,xmm2,xmm2
+     db6:	c5 f0 58 ca          	vaddps xmm1,xmm1,xmm2
+     dba:	c4 e3 79 04 d1 01    	vpermilps xmm2,xmm1,0x1
+     dc0:	c5 f2 58 ca          	vaddss xmm1,xmm1,xmm2
+     dc4:	c5 f8 14 c1          	vunpcklps xmm0,xmm0,xmm1
+     dc8:	c5 e0 16 c0          	vmovlhps xmm0,xmm3,xmm0
+     dcc:	c4 c1 78 11 03       	vmovups XMMWORD PTR [r11],xmm0
+     dd1:	b8 01 00 00 00       	mov    eax,0x1
+     dd6:	e9 1c ff ff ff       	jmp    cf7 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x187>
+     ddb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+     de0:	c5 fc 28 04 24       	vmovaps ymm0,YMMWORD PTR [rsp]
+     de5:	4b 8d 04 c3          	lea    rax,[r11+r8*8]
+     de9:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     def:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     df3:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     df7:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     dfb:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     e01:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     e05:	c4 c1 7a 11 03       	vmovss DWORD PTR [r11],xmm0
+     e0a:	c5 fc 28 44 24 20    	vmovaps ymm0,YMMWORD PTR [rsp+0x20]
+     e10:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     e16:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     e1a:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     e1e:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     e22:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     e28:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     e2c:	c4 81 7a 11 04 83    	vmovss DWORD PTR [r11+r8*4],xmm0
+     e32:	c5 fc 28 44 24 40    	vmovaps ymm0,YMMWORD PTR [rsp+0x40]
+     e38:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     e3e:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     e42:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     e46:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     e4a:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     e50:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     e54:	c5 fc 28 4c 24 60    	vmovaps ymm1,YMMWORD PTR [rsp+0x60]
+     e5a:	c4 81 7a 11 04 c3    	vmovss DWORD PTR [r11+r8*8],xmm0
+     e60:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     e66:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     e6a:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     e6e:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     e72:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     e78:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     e7c:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+     e82:	e9 4a ff ff ff       	jmp    dd1 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x261>
+     e87:	c5 f8 77             	vzeroupper
+     e8a:	e8 00 00 00 00       	call   e8f <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x31f>
+     e8f:	90                   	nop
+
+0000000000000870 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+     870:	55                   	push   rbp
+     871:	c5 d9 ef e4          	vpxor  xmm4,xmm4,xmm4
+     875:	48 89 e5             	mov    rbp,rsp
+     878:	48 83 e4 e0          	and    rsp,0xffffffffffffffe0
+     87c:	48 81 ec c0 00 00 00 	sub    rsp,0xc0
+     883:	64 4c 8b 1c 25 28 00 	mov    r11,QWORD PTR fs:0x28
+     88a:	00 00
+     88c:	4c 89 9c 24 b8 00 00 	mov    QWORD PTR [rsp+0xb8],r11
+     893:	00
+     894:	49 89 cb             	mov    r11,rcx
+     897:	c5 fd 7f 24 24       	vmovdqa YMMWORD PTR [rsp],ymm4
+     89c:	c5 fd 7f 64 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm4
+     8a2:	c5 fd 7f 64 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm4
+     8a8:	c5 fd 7f 64 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm4
+     8ae:	48 85 d2             	test   rdx,rdx
+     8b1:	0f 84 50 01 00 00    	je     a07 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x197>
+     8b7:	4c 8d 52 ff          	lea    r10,[rdx-0x1]
+     8bb:	48 8d 04 d6          	lea    rax,[rsi+rdx*8]
+     8bf:	c5 fc 28 c4          	vmovaps ymm0,ymm4
+     8c3:	49 c1 ea 05          	shr    r10,0x5
+     8c7:	c5 fc 28 ec          	vmovaps ymm5,ymm4
+     8cb:	c5 fc 28 f4          	vmovaps ymm6,ymm4
+     8cf:	49 ff c2             	inc    r10
+     8d2:	4d 6b d2 22          	imul   r10,r10,0x22
+     8d6:	49 01 fa             	add    r10,rdi
+     8d9:	e9 d6 00 00 00       	jmp    9b4 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x144>
+     8de:	66 90                	xchg   ax,ax
+     8e0:	c5 fa 6f 4f 02       	vmovdqu xmm1,XMMWORD PTR [rdi+0x2]
+     8e5:	c5 c1 ef ff          	vpxor  xmm7,xmm7,xmm7
+     8e9:	48 83 c7 22          	add    rdi,0x22
+     8ed:	c5 c1 c4 d1 00       	vpinsrw xmm2,xmm7,ecx,0x0
+     8f2:	c4 e2 7d 21 d9       	vpmovsxbd ymm3,xmm1
+     8f7:	c4 e2 79 13 d2       	vcvtph2ps xmm2,xmm2
+     8fc:	c4 e2 7d 18 d2       	vbroadcastss ymm2,xmm2
+     901:	c5 fc 5b db          	vcvtdq2ps ymm3,ymm3
+     905:	c5 ec 59 db          	vmulps ymm3,ymm2,ymm3
+     909:	c4 e2 65 b8 26       	vfmadd231ps ymm4,ymm3,YMMWORD PTR [rsi]
+     90e:	c4 e2 65 b8 34 96    	vfmadd231ps ymm6,ymm3,YMMWORD PTR [rsi+rdx*4]
+     914:	c4 e2 65 b8 28       	vfmadd231ps ymm5,ymm3,YMMWORD PTR [rax]
+     919:	c4 e2 7d 98 1c 90    	vfmadd132ps ymm3,ymm0,YMMWORD PTR [rax+rdx*4]
+     91f:	c5 f9 73 d9 08       	vpsrldq xmm0,xmm1,0x8
+     924:	c4 e2 7d 21 c0       	vpmovsxbd ymm0,xmm0
+     929:	c5 fc 5b c0          	vcvtdq2ps ymm0,ymm0
+     92d:	c5 ec 59 c0          	vmulps ymm0,ymm2,ymm0
+     931:	c4 e2 7d b8 66 20    	vfmadd231ps ymm4,ymm0,YMMWORD PTR [rsi+0x20]
+     937:	c4 e2 7d b8 74 96 20 	vfmadd231ps ymm6,ymm0,YMMWORD PTR [rsi+rdx*4+0x20]
+     93e:	c5 fc 28 c8          	vmovaps ymm1,ymm0
+     942:	c4 e2 7d b8 68 20    	vfmadd231ps ymm5,ymm0,YMMWORD PTR [rax+0x20]
+     948:	c5 fa 6f 47 f0       	vmovdqu xmm0,XMMWORD PTR [rdi-0x10]
+     94d:	c4 e2 65 98 4c 90 20 	vfmadd132ps ymm1,ymm3,YMMWORD PTR [rax+rdx*4+0x20]
+     954:	c4 e2 7d 21 d8       	vpmovsxbd ymm3,xmm0
+     959:	c5 f9 73 d8 08       	vpsrldq xmm0,xmm0,0x8
+     95e:	c5 fc 5b db          	vcvtdq2ps ymm3,ymm3
+     962:	c5 e4 59 da          	vmulps ymm3,ymm3,ymm2
+     966:	c4 e2 7d 21 c0       	vpmovsxbd ymm0,xmm0
+     96b:	c5 fc 5b c0          	vcvtdq2ps ymm0,ymm0
+     96f:	c5 fc 59 c2          	vmulps ymm0,ymm0,ymm2
+     973:	c4 e2 65 b8 66 40    	vfmadd231ps ymm4,ymm3,YMMWORD PTR [rsi+0x40]
+     979:	c4 e2 65 b8 74 96 40 	vfmadd231ps ymm6,ymm3,YMMWORD PTR [rsi+rdx*4+0x40]
+     980:	c4 e2 65 b8 68 40    	vfmadd231ps ymm5,ymm3,YMMWORD PTR [rax+0x40]
+     986:	c4 e2 75 98 5c 90 40 	vfmadd132ps ymm3,ymm1,YMMWORD PTR [rax+rdx*4+0x40]
+     98d:	c4 e2 7d b8 66 60    	vfmadd231ps ymm4,ymm0,YMMWORD PTR [rsi+0x60]
+     993:	c4 e2 7d b8 74 96 60 	vfmadd231ps ymm6,ymm0,YMMWORD PTR [rsi+rdx*4+0x60]
+     99a:	48 83 ee 80          	sub    rsi,0xffffffffffffff80
+     99e:	c4 e2 7d b8 68 60    	vfmadd231ps ymm5,ymm0,YMMWORD PTR [rax+0x60]
+     9a4:	c4 e2 65 98 44 90 60 	vfmadd132ps ymm0,ymm3,YMMWORD PTR [rax+rdx*4+0x60]
+     9ab:	48 83 e8 80          	sub    rax,0xffffffffffffff80
+     9af:	4c 39 d7             	cmp    rdi,r10
+     9b2:	74 3c                	je     9f0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x180>
+     9b4:	0f b7 0f             	movzx  ecx,WORD PTR [rdi]
+     9b7:	41 89 c9             	mov    r9d,ecx
+     9ba:	41 f7 d1             	not    r9d
+     9bd:	66 41 f7 c1 00 7c    	test   r9w,0x7c00
+     9c3:	0f 85 17 ff ff ff    	jne    8e0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x70>
+     9c9:	31 c0                	xor    eax,eax
+     9cb:	48 8b 94 24 b8 00 00 	mov    rdx,QWORD PTR [rsp+0xb8]
+     9d2:	00
+     9d3:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+     9da:	00 00
+     9dc:	0f 85 7d 01 00 00    	jne    b5f <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x2ef>
+     9e2:	c5 f8 77             	vzeroupper
+     9e5:	c9                   	leave
+     9e6:	c3                   	ret
+     9e7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+     9ee:	00 00
+     9f0:	c5 fc 29 24 24       	vmovaps YMMWORD PTR [rsp],ymm4
+     9f5:	c5 fc 29 74 24 20    	vmovaps YMMWORD PTR [rsp+0x20],ymm6
+     9fb:	c5 fc 29 6c 24 40    	vmovaps YMMWORD PTR [rsp+0x40],ymm5
+     a01:	c5 fc 29 44 24 60    	vmovaps YMMWORD PTR [rsp+0x60],ymm0
+     a07:	49 83 f8 01          	cmp    r8,0x1
+     a0b:	0f 85 a7 00 00 00    	jne    ab8 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x248>
+     a11:	c5 fc 28 0c 24       	vmovaps ymm1,YMMWORD PTR [rsp]
+     a16:	c5 fc 28 54 24 60    	vmovaps ymm2,YMMWORD PTR [rsp+0x60]
+     a1c:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     a22:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     a26:	c5 f8 12 d8          	vmovhlps xmm3,xmm0,xmm0
+     a2a:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+     a2e:	c4 e3 79 04 c3 01    	vpermilps xmm0,xmm3,0x1
+     a34:	c5 e2 58 d8          	vaddss xmm3,xmm3,xmm0
+     a38:	c5 fc 28 44 24 20    	vmovaps ymm0,YMMWORD PTR [rsp+0x20]
+     a3e:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     a44:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     a48:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     a4c:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     a50:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     a56:	c5 fa 58 e1          	vaddss xmm4,xmm0,xmm1
+     a5a:	c5 fc 28 4c 24 40    	vmovaps ymm1,YMMWORD PTR [rsp+0x40]
+     a60:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     a66:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+     a6a:	c5 e0 14 dc          	vunpcklps xmm3,xmm3,xmm4
+     a6e:	c5 f0 12 c1          	vmovhlps xmm0,xmm1,xmm1
+     a72:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     a76:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     a7c:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     a80:	c4 e3 7d 19 d1 01    	vextractf128 xmm1,ymm2,0x1
+     a86:	c5 e8 58 d1          	vaddps xmm2,xmm2,xmm1
+     a8a:	c5 e8 12 ca          	vmovhlps xmm1,xmm2,xmm2
+     a8e:	c5 f0 58 ca          	vaddps xmm1,xmm1,xmm2
+     a92:	c4 e3 79 04 d1 01    	vpermilps xmm2,xmm1,0x1
+     a98:	c5 f2 58 ca          	vaddss xmm1,xmm1,xmm2
+     a9c:	c5 f8 14 c1          	vunpcklps xmm0,xmm0,xmm1
+     aa0:	c5 e0 16 c0          	vmovlhps xmm0,xmm3,xmm0
+     aa4:	c4 c1 78 11 03       	vmovups XMMWORD PTR [r11],xmm0
+     aa9:	b8 01 00 00 00       	mov    eax,0x1
+     aae:	e9 18 ff ff ff       	jmp    9cb <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x15b>
+     ab3:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+     ab8:	c5 fc 28 04 24       	vmovaps ymm0,YMMWORD PTR [rsp]
+     abd:	4b 8d 04 c3          	lea    rax,[r11+r8*8]
+     ac1:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     ac7:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     acb:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     acf:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     ad3:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     ad9:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     add:	c4 c1 7a 11 03       	vmovss DWORD PTR [r11],xmm0
+     ae2:	c5 fc 28 44 24 20    	vmovaps ymm0,YMMWORD PTR [rsp+0x20]
+     ae8:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     aee:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     af2:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     af6:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     afa:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     b00:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     b04:	c4 81 7a 11 04 83    	vmovss DWORD PTR [r11+r8*4],xmm0
+     b0a:	c5 fc 28 44 24 40    	vmovaps ymm0,YMMWORD PTR [rsp+0x40]
+     b10:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+     b16:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     b1a:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     b1e:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+     b22:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     b28:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     b2c:	c5 fc 28 4c 24 60    	vmovaps ymm1,YMMWORD PTR [rsp+0x60]
+     b32:	c4 81 7a 11 04 c3    	vmovss DWORD PTR [r11+r8*8],xmm0
+     b38:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+     b3e:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     b42:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+     b46:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+     b4a:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+     b50:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+     b54:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+     b5a:	e9 4a ff ff ff       	jmp    aa9 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x239>
+     b5f:	c5 f8 77             	vzeroupper
+     b62:	e8 00 00 00 00       	call   b67 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x2f7>
+     b67:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+     b6e:	00 00
+
+00000000000012a0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    12a0:	55                   	push   rbp
+    12a1:	c5 f1 ef c9          	vpxor  xmm1,xmm1,xmm1
+    12a5:	48 89 e5             	mov    rbp,rsp
+    12a8:	41 57                	push   r15
+    12aa:	41 56                	push   r14
+    12ac:	41 55                	push   r13
+    12ae:	41 54                	push   r12
+    12b0:	53                   	push   rbx
+    12b1:	48 83 e4 e0          	and    rsp,0xffffffffffffffe0
+    12b5:	48 81 ec 00 01 00 00 	sub    rsp,0x100
+    12bc:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+    12c3:	00 00
+    12c5:	48 89 84 24 f8 00 00 	mov    QWORD PTR [rsp+0xf8],rax
+    12cc:	00
+    12cd:	31 c0                	xor    eax,eax
+    12cf:	c5 fd 7f 4c 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm1
+    12d5:	c5 fd 7f 4c 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm1
+    12db:	c5 fd 7f 8c 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm1
+    12e2:	00 00
+    12e4:	c5 fd 7f 8c 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm1
+    12eb:	00 00
+    12ed:	48 85 d2             	test   rdx,rdx
+    12f0:	0f 84 8a 06 00 00    	je     1980 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x6e0>
+    12f6:	48 8d 04 bd 00 00 00 	lea    rax,[rdi*4+0x0]
+    12fd:	00
+    12fe:	49 89 f9             	mov    r9,rdi
+    1301:	c5 e8 57 d2          	vxorps xmm2,xmm2,xmm2
+    1305:	48 89 4c 24 18       	mov    QWORD PTR [rsp+0x18],rcx
+    130a:	49 29 c1             	sub    r9,rax
+    130d:	b8 03 03 03 03       	mov    eax,0x3030303
+    1312:	4c 89 44 24 10       	mov    QWORD PTR [rsp+0x10],r8
+    1317:	49 89 fb             	mov    r11,rdi
+    131a:	c5 79 6e f0          	vmovd  xmm14,eax
+    131e:	b8 0f 0f 0f 0f       	mov    eax,0xf0f0f0f
+    1323:	49 89 d4             	mov    r12,rdx
+    1326:	49 89 f2             	mov    r10,rsi
+    1329:	c5 f9 6e e8          	vmovd  xmm5,eax
+    132d:	b8 e0 e0 e0 e0       	mov    eax,0xe0e0e0e0
+    1332:	c4 41 00 57 ff       	vxorps xmm15,xmm15,xmm15
+    1337:	31 db                	xor    ebx,ebx
+    1339:	c4 e2 79 58 ed       	vpbroadcastd xmm5,xmm5
+    133e:	4c 8d 2c 95 00 00 00 	lea    r13,[rdx*4+0x0]
+    1345:	00
+    1346:	c5 c0 57 ff          	vxorps xmm7,xmm7,xmm7
+    134a:	c5 f9 7f 6c 24 30    	vmovdqa XMMWORD PTR [rsp+0x30],xmm5
+    1350:	c5 f9 6e e8          	vmovd  xmm5,eax
+    1354:	c5 f0 57 c9          	vxorps xmm1,xmm1,xmm1
+    1358:	c4 42 79 58 f6       	vpbroadcastd xmm14,xmm14
+    135d:	c4 e2 79 58 ed       	vpbroadcastd xmm5,xmm5
+    1362:	c5 fc 28 c2          	vmovaps ymm0,ymm2
+    1366:	c5 f9 7f 6c 24 20    	vmovdqa XMMWORD PTR [rsp+0x20],xmm5
+    136c:	e9 a4 05 00 00       	jmp    1915 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x675>
+    1371:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1378:	c5 d1 ef ed          	vpxor  xmm5,xmm5,xmm5
+    137c:	4b 8d 54 15 00       	lea    rdx,[r13+r10*1+0x0]
+    1381:	49 8d bb c0 00 00 00 	lea    rdi,[r11+0xc0]
+    1388:	4c 89 d1             	mov    rcx,r10
+    138b:	c5 d1 c4 e8 00       	vpinsrw xmm5,xmm5,eax,0x0
+    1390:	49 8d 44 15 00       	lea    rax,[r13+rdx*1+0x0]
+    1395:	4d 8d bb d0 00 00 00 	lea    r15,[r11+0xd0]
+    139c:	4d 89 d8             	mov    r8,r11
+    139f:	49 8d 74 05 00       	lea    rsi,[r13+rax*1+0x0]
+    13a4:	c4 e2 79 13 ed       	vcvtph2ps xmm5,xmm5
+    13a9:	44 0f be 37          	movsx  r14d,BYTE PTR [rdi]
+    13ad:	c4 c1 7a 6f b4 b9 80 	vmovdqu xmm6,XMMWORD PTR [r9+rdi*4-0x280]
+    13b4:	fd ff ff
+    13b7:	49 83 c0 40          	add    r8,0x40
+    13bb:	48 81 c1 00 02 00 00 	add    rcx,0x200
+    13c2:	c4 41 7a 6f 48 c0    	vmovdqu xmm9,XMMWORD PTR [r8-0x40]
+    13c8:	c5 79 6f 6c 24 20    	vmovdqa xmm13,XMMWORD PTR [rsp+0x20]
+    13ce:	48 81 c2 00 02 00 00 	add    rdx,0x200
+    13d5:	48 05 00 02 00 00    	add    rax,0x200
+    13db:	c4 c1 02 2a de       	vcvtsi2ss xmm3,xmm15,r14d
+    13e0:	c4 41 49 db c6       	vpand  xmm8,xmm6,xmm14
+    13e5:	44 0f be 77 01       	movsx  r14d,BYTE PTR [rdi+0x1]
+    13ea:	48 81 c6 00 02 00 00 	add    rsi,0x200
+    13f1:	c5 b1 db 64 24 30    	vpand  xmm4,xmm9,XMMWORD PTR [rsp+0x30]
+    13f7:	c4 c1 39 71 f0 04    	vpsllw xmm8,xmm8,0x4
+    13fd:	c4 c1 31 71 d1 04    	vpsrlw xmm9,xmm9,0x4
+    1403:	c4 c1 59 eb e0       	vpor   xmm4,xmm4,xmm8
+    1408:	c5 e2 59 dd          	vmulss xmm3,xmm3,xmm5
+    140c:	c4 c1 59 fc e5       	vpaddb xmm4,xmm4,xmm13
+    1411:	c4 62 7d 21 c4       	vpmovsxbd ymm8,xmm4
+    1416:	c5 d9 73 dc 08       	vpsrldq xmm4,xmm4,0x8
+    141b:	c4 41 7c 5b c0       	vcvtdq2ps ymm8,ymm8
+    1420:	c4 e2 7d 21 e4       	vpmovsxbd ymm4,xmm4
+    1425:	c5 fc 5b e4          	vcvtdq2ps ymm4,ymm4
+    1429:	c4 e2 7d 18 db       	vbroadcastss ymm3,xmm3
+    142e:	c4 41 64 59 c0       	vmulps ymm8,ymm3,ymm8
+    1433:	c5 e4 59 dc          	vmulps ymm3,ymm3,ymm4
+    1437:	c4 c1 7a 6f a4 b9 90 	vmovdqu xmm4,XMMWORD PTR [r9+rdi*4-0x270]
+    143e:	fd ff ff
+    1441:	48 83 c7 08          	add    rdi,0x8
+    1445:	c4 e2 3d b8 91 00 fe 	vfmadd231ps ymm2,ymm8,YMMWORD PTR [rcx-0x200]
+    144c:	ff ff
+    144e:	c4 e2 3d b8 8a 00 fe 	vfmadd231ps ymm1,ymm8,YMMWORD PTR [rdx-0x200]
+    1455:	ff ff
+    1457:	c4 e2 3d b8 80 00 fe 	vfmadd231ps ymm0,ymm8,YMMWORD PTR [rax-0x200]
+    145e:	ff ff
+    1460:	c4 62 45 98 86 00 fe 	vfmadd132ps ymm8,ymm7,YMMWORD PTR [rsi-0x200]
+    1467:	ff ff
+    1469:	c4 c1 02 2a fe       	vcvtsi2ss xmm7,xmm15,r14d
+    146e:	44 0f be 77 fa       	movsx  r14d,BYTE PTR [rdi-0x6]
+    1473:	c5 7c 28 d2          	vmovaps ymm10,ymm2
+    1477:	c5 c2 59 fd          	vmulss xmm7,xmm7,xmm5
+    147b:	c4 62 65 b8 91 20 fe 	vfmadd231ps ymm10,ymm3,YMMWORD PTR [rcx-0x1e0]
+    1482:	ff ff
+    1484:	c5 fc 28 d0          	vmovaps ymm2,ymm0
+    1488:	c5 fc 28 c1          	vmovaps ymm0,ymm1
+    148c:	c4 e2 65 b8 90 20 fe 	vfmadd231ps ymm2,ymm3,YMMWORD PTR [rax-0x1e0]
+    1493:	ff ff
+    1495:	c4 c1 59 db ce       	vpand  xmm1,xmm4,xmm14
+    149a:	c4 e2 65 b8 82 20 fe 	vfmadd231ps ymm0,ymm3,YMMWORD PTR [rdx-0x1e0]
+    14a1:	ff ff
+    14a3:	c4 e2 3d 98 9e 20 fe 	vfmadd132ps ymm3,ymm8,YMMWORD PTR [rsi-0x1e0]
+    14aa:	ff ff
+    14ac:	c4 41 7a 6f 40 d0    	vmovdqu xmm8,XMMWORD PTR [r8-0x30]
+    14b2:	c5 f1 71 f1 04       	vpsllw xmm1,xmm1,0x4
+    14b7:	c5 39 db 5c 24 30    	vpand  xmm11,xmm8,XMMWORD PTR [rsp+0x30]
+    14bd:	c4 c1 39 71 d0 04    	vpsrlw xmm8,xmm8,0x4
+    14c3:	c4 e2 7d 18 ff       	vbroadcastss ymm7,xmm7
+    14c8:	c5 21 eb d9          	vpor   xmm11,xmm11,xmm1
+    14cc:	c4 41 21 fc dd       	vpaddb xmm11,xmm11,xmm13
+    14d1:	c4 42 7d 21 e3       	vpmovsxbd ymm12,xmm11
+    14d6:	c4 c1 21 73 db 08    	vpsrldq xmm11,xmm11,0x8
+    14dc:	c4 41 7c 5b e4       	vcvtdq2ps ymm12,ymm12
+    14e1:	c4 41 44 59 e4       	vmulps ymm12,ymm7,ymm12
+    14e6:	c4 42 7d 21 db       	vpmovsxbd ymm11,xmm11
+    14eb:	c4 41 7c 5b db       	vcvtdq2ps ymm11,ymm11
+    14f0:	c4 c1 44 59 fb       	vmulps ymm7,ymm7,ymm11
+    14f5:	c4 e2 1d b8 9e 40 fe 	vfmadd231ps ymm3,ymm12,YMMWORD PTR [rsi-0x1c0]
+    14fc:	ff ff
+    14fe:	c4 62 1d b8 91 40 fe 	vfmadd231ps ymm10,ymm12,YMMWORD PTR [rcx-0x1c0]
+    1505:	ff ff
+    1507:	c4 e2 1d b8 82 40 fe 	vfmadd231ps ymm0,ymm12,YMMWORD PTR [rdx-0x1c0]
+    150e:	ff ff
+    1510:	c4 e2 1d b8 90 40 fe 	vfmadd231ps ymm2,ymm12,YMMWORD PTR [rax-0x1c0]
+    1517:	ff ff
+    1519:	c5 99 71 d6 02       	vpsrlw xmm12,xmm6,0x2
+    151e:	c4 41 19 db e6       	vpand  xmm12,xmm12,xmm14
+    1523:	c4 c1 19 71 f4 04    	vpsllw xmm12,xmm12,0x4
+    1529:	c4 62 45 b8 91 60 fe 	vfmadd231ps ymm10,ymm7,YMMWORD PTR [rcx-0x1a0]
+    1530:	ff ff
+    1532:	c4 e2 45 b8 82 60 fe 	vfmadd231ps ymm0,ymm7,YMMWORD PTR [rdx-0x1a0]
+    1539:	ff ff
+    153b:	c4 e2 45 b8 90 60 fe 	vfmadd231ps ymm2,ymm7,YMMWORD PTR [rax-0x1a0]
+    1542:	ff ff
+    1544:	c4 e2 65 98 be 60 fe 	vfmadd132ps ymm7,ymm3,YMMWORD PTR [rsi-0x1a0]
+    154b:	ff ff
+    154d:	c4 c1 02 2a de       	vcvtsi2ss xmm3,xmm15,r14d
+    1552:	c5 e2 59 dd          	vmulss xmm3,xmm3,xmm5
+    1556:	c5 fc 28 cf          	vmovaps ymm1,ymm7
+    155a:	c4 c1 7a 6f 78 e0    	vmovdqu xmm7,XMMWORD PTR [r8-0x20]
+    1560:	c5 41 db 5c 24 30    	vpand  xmm11,xmm7,XMMWORD PTR [rsp+0x30]
+    1566:	c5 c1 71 d7 04       	vpsrlw xmm7,xmm7,0x4
+    156b:	c4 41 21 eb dc       	vpor   xmm11,xmm11,xmm12
+    1570:	c4 e2 7d 18 db       	vbroadcastss ymm3,xmm3
+    1575:	c5 21 fc 5c 24 20    	vpaddb xmm11,xmm11,XMMWORD PTR [rsp+0x20]
+    157b:	c4 42 7d 21 e3       	vpmovsxbd ymm12,xmm11
+    1580:	c4 c1 21 73 db 08    	vpsrldq xmm11,xmm11,0x8
+    1586:	c4 41 7c 5b e4       	vcvtdq2ps ymm12,ymm12
+    158b:	c4 41 64 59 e4       	vmulps ymm12,ymm3,ymm12
+    1590:	c4 42 7d 21 db       	vpmovsxbd ymm11,xmm11
+    1595:	c4 41 7c 5b db       	vcvtdq2ps ymm11,ymm11
+    159a:	c4 c1 64 59 db       	vmulps ymm3,ymm3,ymm11
+    159f:	c4 62 1d b8 91 80 fe 	vfmadd231ps ymm10,ymm12,YMMWORD PTR [rcx-0x180]
+    15a6:	ff ff
+    15a8:	c4 e2 1d b8 82 80 fe 	vfmadd231ps ymm0,ymm12,YMMWORD PTR [rdx-0x180]
+    15af:	ff ff
+    15b1:	c4 e2 1d b8 90 80 fe 	vfmadd231ps ymm2,ymm12,YMMWORD PTR [rax-0x180]
+    15b8:	ff ff
+    15ba:	c4 e2 1d b8 8e 80 fe 	vfmadd231ps ymm1,ymm12,YMMWORD PTR [rsi-0x180]
+    15c1:	ff ff
+    15c3:	44 0f be 77 fb       	movsx  r14d,BYTE PTR [rdi-0x5]
+    15c8:	c5 99 71 d4 02       	vpsrlw xmm12,xmm4,0x2
+    15cd:	c5 31 db 4c 24 30    	vpand  xmm9,xmm9,XMMWORD PTR [rsp+0x30]
+    15d3:	c4 41 19 db e6       	vpand  xmm12,xmm12,xmm14
+    15d8:	c5 39 db 44 24 30    	vpand  xmm8,xmm8,XMMWORD PTR [rsp+0x30]
+    15de:	c4 41 02 2a ee       	vcvtsi2ss xmm13,xmm15,r14d
+    15e3:	c4 c1 19 71 f4 04    	vpsllw xmm12,xmm12,0x4
+    15e9:	44 0f be 77 fc       	movsx  r14d,BYTE PTR [rdi-0x4]
+    15ee:	c4 62 65 b8 91 a0 fe 	vfmadd231ps ymm10,ymm3,YMMWORD PTR [rcx-0x160]
+    15f5:	ff ff
+    15f7:	c4 e2 65 b8 82 a0 fe 	vfmadd231ps ymm0,ymm3,YMMWORD PTR [rdx-0x160]
+    15fe:	ff ff
+    1600:	c4 e2 65 b8 90 a0 fe 	vfmadd231ps ymm2,ymm3,YMMWORD PTR [rax-0x160]
+    1607:	ff ff
+    1609:	c4 e2 75 98 9e a0 fe 	vfmadd132ps ymm3,ymm1,YMMWORD PTR [rsi-0x160]
+    1610:	ff ff
+    1612:	c5 12 59 ed          	vmulss xmm13,xmm13,xmm5
+    1616:	c5 7c 28 db          	vmovaps ymm11,ymm3
+    161a:	c4 c1 7a 6f 58 f0    	vmovdqu xmm3,XMMWORD PTR [r8-0x10]
+    1620:	c5 e1 db 4c 24 30    	vpand  xmm1,xmm3,XMMWORD PTR [rsp+0x30]
+    1626:	c5 e1 71 d3 04       	vpsrlw xmm3,xmm3,0x4
+    162b:	c4 42 7d 18 ed       	vbroadcastss ymm13,xmm13
+    1630:	c4 c1 71 eb cc       	vpor   xmm1,xmm1,xmm12
+    1635:	c5 f1 fc 4c 24 20    	vpaddb xmm1,xmm1,XMMWORD PTR [rsp+0x20]
+    163b:	c4 62 7d 21 e1       	vpmovsxbd ymm12,xmm1
+    1640:	c5 f1 73 d9 08       	vpsrldq xmm1,xmm1,0x8
+    1645:	c4 41 7c 5b e4       	vcvtdq2ps ymm12,ymm12
+    164a:	c4 41 14 59 e4       	vmulps ymm12,ymm13,ymm12
+    164f:	c4 e2 7d 21 c9       	vpmovsxbd ymm1,xmm1
+    1654:	c5 fc 5b c9          	vcvtdq2ps ymm1,ymm1
+    1658:	c5 94 59 c9          	vmulps ymm1,ymm13,ymm1
+    165c:	c5 79 6f 6c 24 20    	vmovdqa xmm13,XMMWORD PTR [rsp+0x20]
+    1662:	c4 62 1d b8 91 c0 fe 	vfmadd231ps ymm10,ymm12,YMMWORD PTR [rcx-0x140]
+    1669:	ff ff
+    166b:	c4 e2 1d b8 82 c0 fe 	vfmadd231ps ymm0,ymm12,YMMWORD PTR [rdx-0x140]
+    1672:	ff ff
+    1674:	c4 e2 1d b8 90 c0 fe 	vfmadd231ps ymm2,ymm12,YMMWORD PTR [rax-0x140]
+    167b:	ff ff
+    167d:	c4 62 25 98 a6 c0 fe 	vfmadd132ps ymm12,ymm11,YMMWORD PTR [rsi-0x140]
+    1684:	ff ff
+    1686:	c5 a1 71 d6 04       	vpsrlw xmm11,xmm6,0x4
+    168b:	c5 c9 71 d6 06       	vpsrlw xmm6,xmm6,0x6
+    1690:	c4 41 21 db de       	vpand  xmm11,xmm11,xmm14
+    1695:	c4 c1 49 db f6       	vpand  xmm6,xmm6,xmm14
+    169a:	c4 c1 21 71 f3 04    	vpsllw xmm11,xmm11,0x4
+    16a0:	c5 c9 71 f6 04       	vpsllw xmm6,xmm6,0x4
+    16a5:	c4 62 75 b8 91 e0 fe 	vfmadd231ps ymm10,ymm1,YMMWORD PTR [rcx-0x120]
+    16ac:	ff ff
+    16ae:	c4 e2 75 b8 82 e0 fe 	vfmadd231ps ymm0,ymm1,YMMWORD PTR [rdx-0x120]
+    16b5:	ff ff
+    16b7:	c4 41 31 eb cb       	vpor   xmm9,xmm9,xmm11
+    16bc:	c4 62 75 b8 a6 e0 fe 	vfmadd231ps ymm12,ymm1,YMMWORD PTR [rsi-0x120]
+    16c3:	ff ff
+    16c5:	c4 e2 75 b8 90 e0 fe 	vfmadd231ps ymm2,ymm1,YMMWORD PTR [rax-0x120]
+    16cc:	ff ff
+    16ce:	c4 41 31 fc cd       	vpaddb xmm9,xmm9,xmm13
+    16d3:	c4 c1 02 2a ce       	vcvtsi2ss xmm1,xmm15,r14d
+    16d8:	c4 42 7d 21 d9       	vpmovsxbd ymm11,xmm9
+    16dd:	44 0f be 77 fd       	movsx  r14d,BYTE PTR [rdi-0x3]
+    16e2:	c4 41 7c 5b db       	vcvtdq2ps ymm11,ymm11
+    16e7:	c4 c1 31 73 d9 08    	vpsrldq xmm9,xmm9,0x8
+    16ed:	c4 42 7d 21 c9       	vpmovsxbd ymm9,xmm9
+    16f2:	c4 41 7c 5b c9       	vcvtdq2ps ymm9,ymm9
+    16f7:	c5 f2 59 cd          	vmulss xmm1,xmm1,xmm5
+    16fb:	c4 e2 7d 18 c9       	vbroadcastss ymm1,xmm1
+    1700:	c4 41 74 59 db       	vmulps ymm11,ymm1,ymm11
+    1705:	c4 c1 74 59 c9       	vmulps ymm1,ymm1,ymm9
+    170a:	c4 41 02 2a ce       	vcvtsi2ss xmm9,xmm15,r14d
+    170f:	c4 e2 25 b8 82 00 ff 	vfmadd231ps ymm0,ymm11,YMMWORD PTR [rdx-0x100]
+    1716:	ff ff
+    1718:	c4 e2 25 b8 90 00 ff 	vfmadd231ps ymm2,ymm11,YMMWORD PTR [rax-0x100]
+    171f:	ff ff
+    1721:	c5 32 59 cd          	vmulss xmm9,xmm9,xmm5
+    1725:	c4 62 25 b8 91 00 ff 	vfmadd231ps ymm10,ymm11,YMMWORD PTR [rcx-0x100]
+    172c:	ff ff
+    172e:	c4 62 1d 98 9e 00 ff 	vfmadd132ps ymm11,ymm12,YMMWORD PTR [rsi-0x100]
+    1735:	ff ff
+    1737:	c4 e2 75 b8 82 20 ff 	vfmadd231ps ymm0,ymm1,YMMWORD PTR [rdx-0xe0]
+    173e:	ff ff
+    1740:	c4 e2 75 b8 90 20 ff 	vfmadd231ps ymm2,ymm1,YMMWORD PTR [rax-0xe0]
+    1747:	ff ff
+    1749:	c4 62 75 b8 91 20 ff 	vfmadd231ps ymm10,ymm1,YMMWORD PTR [rcx-0xe0]
+    1750:	ff ff
+    1752:	c4 42 7d 18 c9       	vbroadcastss ymm9,xmm9
+    1757:	c4 e2 25 98 8e 20 ff 	vfmadd132ps ymm1,ymm11,YMMWORD PTR [rsi-0xe0]
+    175e:	ff ff
+    1760:	c5 7c 28 e0          	vmovaps ymm12,ymm0
+    1764:	c5 fc 28 c2          	vmovaps ymm0,ymm2
+    1768:	c5 e9 71 d4 04       	vpsrlw xmm2,xmm4,0x4
+    176d:	c5 d9 71 d4 06       	vpsrlw xmm4,xmm4,0x6
+    1772:	c4 c1 69 db d6       	vpand  xmm2,xmm2,xmm14
+    1777:	c4 c1 59 db e6       	vpand  xmm4,xmm4,xmm14
+    177c:	c5 e9 71 f2 04       	vpsllw xmm2,xmm2,0x4
+    1781:	c5 d9 71 f4 04       	vpsllw xmm4,xmm4,0x4
+    1786:	c5 39 eb c2          	vpor   xmm8,xmm8,xmm2
+    178a:	c5 7c 29 d2          	vmovaps ymm2,ymm10
+    178e:	c4 41 39 fc c5       	vpaddb xmm8,xmm8,xmm13
+    1793:	c4 42 7d 21 d8       	vpmovsxbd ymm11,xmm8
+    1798:	c4 c1 39 73 d8 08    	vpsrldq xmm8,xmm8,0x8
+    179e:	c4 41 7c 5b db       	vcvtdq2ps ymm11,ymm11
+    17a3:	c4 41 34 59 db       	vmulps ymm11,ymm9,ymm11
+    17a8:	c4 42 7d 21 c0       	vpmovsxbd ymm8,xmm8
+    17ad:	c4 41 7c 5b c0       	vcvtdq2ps ymm8,ymm8
+    17b2:	c4 41 34 59 c8       	vmulps ymm9,ymm9,ymm8
+    17b7:	c4 e2 25 b8 91 40 ff 	vfmadd231ps ymm2,ymm11,YMMWORD PTR [rcx-0xc0]
+    17be:	ff ff
+    17c0:	c4 62 25 b8 a2 40 ff 	vfmadd231ps ymm12,ymm11,YMMWORD PTR [rdx-0xc0]
+    17c7:	ff ff
+    17c9:	c4 e2 25 b8 80 40 ff 	vfmadd231ps ymm0,ymm11,YMMWORD PTR [rax-0xc0]
+    17d0:	ff ff
+    17d2:	44 0f be 77 fe       	movsx  r14d,BYTE PTR [rdi-0x2]
+    17d7:	c5 79 6f 54 24 30    	vmovdqa xmm10,XMMWORD PTR [rsp+0x30]
+    17dd:	c4 62 75 98 9e 40 ff 	vfmadd132ps ymm11,ymm1,YMMWORD PTR [rsi-0xc0]
+    17e4:	ff ff
+    17e6:	c4 41 02 2a c6       	vcvtsi2ss xmm8,xmm15,r14d
+    17eb:	44 0f be 77 ff       	movsx  r14d,BYTE PTR [rdi-0x1]
+    17f0:	c4 c1 41 db fa       	vpand  xmm7,xmm7,xmm10
+    17f5:	c4 c1 61 db da       	vpand  xmm3,xmm3,xmm10
+    17fa:	c5 c1 eb fe          	vpor   xmm7,xmm7,xmm6
+    17fe:	c5 7c 29 e1          	vmovaps ymm1,ymm12
+    1802:	c5 e1 eb dc          	vpor   xmm3,xmm3,xmm4
+    1806:	c4 c1 41 fc fd       	vpaddb xmm7,xmm7,xmm13
+    180b:	c4 e2 35 b8 91 60 ff 	vfmadd231ps ymm2,ymm9,YMMWORD PTR [rcx-0xa0]
+    1812:	ff ff
+    1814:	c4 c1 61 fc dd       	vpaddb xmm3,xmm3,xmm13
+    1819:	c5 3a 59 c5          	vmulss xmm8,xmm8,xmm5
+    181d:	c4 e2 35 b8 8a 60 ff 	vfmadd231ps ymm1,ymm9,YMMWORD PTR [rdx-0xa0]
+    1824:	ff ff
+    1826:	c4 e2 7d 21 e3       	vpmovsxbd ymm4,xmm3
+    182b:	c4 e2 35 b8 80 60 ff 	vfmadd231ps ymm0,ymm9,YMMWORD PTR [rax-0xa0]
+    1832:	ff ff
+    1834:	c4 62 25 98 8e 60 ff 	vfmadd132ps ymm9,ymm11,YMMWORD PTR [rsi-0xa0]
+    183b:	ff ff
+    183d:	c5 fc 5b e4          	vcvtdq2ps ymm4,ymm4
+    1841:	c5 e1 73 db 08       	vpsrldq xmm3,xmm3,0x8
+    1846:	c4 e2 7d 21 db       	vpmovsxbd ymm3,xmm3
+    184b:	c5 fc 5b db          	vcvtdq2ps ymm3,ymm3
+    184f:	c4 c2 7d 18 f0       	vbroadcastss ymm6,xmm8
+    1854:	c4 62 7d 21 c7       	vpmovsxbd ymm8,xmm7
+    1859:	c5 c1 73 df 08       	vpsrldq xmm7,xmm7,0x8
+    185e:	c4 41 7c 5b c0       	vcvtdq2ps ymm8,ymm8
+    1863:	c4 41 4c 59 c0       	vmulps ymm8,ymm6,ymm8
+    1868:	c4 e2 7d 21 ff       	vpmovsxbd ymm7,xmm7
+    186d:	c5 fc 5b ff          	vcvtdq2ps ymm7,ymm7
+    1871:	c5 cc 59 f7          	vmulps ymm6,ymm6,ymm7
+    1875:	c4 c1 02 2a fe       	vcvtsi2ss xmm7,xmm15,r14d
+    187a:	c5 c2 59 fd          	vmulss xmm7,xmm7,xmm5
+    187e:	c4 e2 3d b8 51 80    	vfmadd231ps ymm2,ymm8,YMMWORD PTR [rcx-0x80]
+    1884:	c4 e2 3d b8 4a 80    	vfmadd231ps ymm1,ymm8,YMMWORD PTR [rdx-0x80]
+    188a:	c4 e2 3d b8 40 80    	vfmadd231ps ymm0,ymm8,YMMWORD PTR [rax-0x80]
+    1890:	c4 62 35 98 46 80    	vfmadd132ps ymm8,ymm9,YMMWORD PTR [rsi-0x80]
+    1896:	c4 e2 7d 18 ff       	vbroadcastss ymm7,xmm7
+    189b:	c4 e2 4d b8 51 a0    	vfmadd231ps ymm2,ymm6,YMMWORD PTR [rcx-0x60]
+    18a1:	c5 c4 59 e4          	vmulps ymm4,ymm7,ymm4
+    18a5:	c4 e2 4d b8 4a a0    	vfmadd231ps ymm1,ymm6,YMMWORD PTR [rdx-0x60]
+    18ab:	c5 c4 59 fb          	vmulps ymm7,ymm7,ymm3
+    18af:	c4 e2 4d b8 40 a0    	vfmadd231ps ymm0,ymm6,YMMWORD PTR [rax-0x60]
+    18b5:	c4 e2 3d 98 76 a0    	vfmadd132ps ymm6,ymm8,YMMWORD PTR [rsi-0x60]
+    18bb:	c4 e2 5d b8 51 c0    	vfmadd231ps ymm2,ymm4,YMMWORD PTR [rcx-0x40]
+    18c1:	c4 e2 5d b8 4a c0    	vfmadd231ps ymm1,ymm4,YMMWORD PTR [rdx-0x40]
+    18c7:	c4 e2 5d b8 40 c0    	vfmadd231ps ymm0,ymm4,YMMWORD PTR [rax-0x40]
+    18cd:	c4 e2 4d 98 66 c0    	vfmadd132ps ymm4,ymm6,YMMWORD PTR [rsi-0x40]
+    18d3:	c4 e2 45 b8 51 e0    	vfmadd231ps ymm2,ymm7,YMMWORD PTR [rcx-0x20]
+    18d9:	c4 e2 45 b8 4a e0    	vfmadd231ps ymm1,ymm7,YMMWORD PTR [rdx-0x20]
+    18df:	c4 e2 45 b8 40 e0    	vfmadd231ps ymm0,ymm7,YMMWORD PTR [rax-0x20]
+    18e5:	c4 e2 5d 98 7e e0    	vfmadd132ps ymm7,ymm4,YMMWORD PTR [rsi-0x20]
+    18eb:	49 39 ff             	cmp    r15,rdi
+    18ee:	0f 85 b5 fa ff ff    	jne    13a9 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x109>
+    18f4:	48 81 c3 00 01 00 00 	add    rbx,0x100
+    18fb:	49 81 c3 d2 00 00 00 	add    r11,0xd2
+    1902:	49 81 c2 00 04 00 00 	add    r10,0x400
+    1909:	49 81 e9 76 02 00 00 	sub    r9,0x276
+    1910:	4c 39 e3             	cmp    rbx,r12
+    1913:	73 43                	jae    1958 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x6b8>
+    1915:	41 0f b7 83 d0 00 00 	movzx  eax,WORD PTR [r11+0xd0]
+    191c:	00
+    191d:	89 c2                	mov    edx,eax
+    191f:	f7 d2                	not    edx
+    1921:	80 e6 7c             	and    dh,0x7c
+    1924:	0f 85 4e fa ff ff    	jne    1378 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xd8>
+    192a:	31 c0                	xor    eax,eax
+    192c:	48 8b 94 24 f8 00 00 	mov    rdx,QWORD PTR [rsp+0xf8]
+    1933:	00
+    1934:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    193b:	00 00
+    193d:	0f 85 9c 01 00 00    	jne    1adf <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x83f>
+    1943:	c5 f8 77             	vzeroupper
+    1946:	48 8d 65 d8          	lea    rsp,[rbp-0x28]
+    194a:	5b                   	pop    rbx
+    194b:	41 5c                	pop    r12
+    194d:	41 5d                	pop    r13
+    194f:	41 5e                	pop    r14
+    1951:	41 5f                	pop    r15
+    1953:	5d                   	pop    rbp
+    1954:	c3                   	ret
+    1955:	0f 1f 00             	nop    DWORD PTR [rax]
+    1958:	48 8b 4c 24 18       	mov    rcx,QWORD PTR [rsp+0x18]
+    195d:	4c 8b 44 24 10       	mov    r8,QWORD PTR [rsp+0x10]
+    1962:	c5 fc 29 54 24 40    	vmovaps YMMWORD PTR [rsp+0x40],ymm2
+    1968:	c5 fc 29 4c 24 60    	vmovaps YMMWORD PTR [rsp+0x60],ymm1
+    196e:	c5 fc 29 84 24 80 00 	vmovaps YMMWORD PTR [rsp+0x80],ymm0
+    1975:	00 00
+    1977:	c5 fc 29 bc 24 a0 00 	vmovaps YMMWORD PTR [rsp+0xa0],ymm7
+    197e:	00 00
+    1980:	49 83 f8 01          	cmp    r8,0x1
+    1984:	0f 85 a8 00 00 00    	jne    1a32 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x792>
+    198a:	c5 fc 28 4c 24 40    	vmovaps ymm1,YMMWORD PTR [rsp+0x40]
+    1990:	c5 fc 28 94 24 a0 00 	vmovaps ymm2,YMMWORD PTR [rsp+0xa0]
+    1997:	00 00
+    1999:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+    199f:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    19a3:	c5 f8 12 d8          	vmovhlps xmm3,xmm0,xmm0
+    19a7:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    19ab:	c4 e3 79 04 c3 01    	vpermilps xmm0,xmm3,0x1
+    19b1:	c5 e2 58 d8          	vaddss xmm3,xmm3,xmm0
+    19b5:	c5 fc 28 44 24 60    	vmovaps ymm0,YMMWORD PTR [rsp+0x60]
+    19bb:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+    19c1:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    19c5:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+    19c9:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    19cd:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    19d3:	c5 fa 58 e1          	vaddss xmm4,xmm0,xmm1
+    19d7:	c5 fc 28 8c 24 80 00 	vmovaps ymm1,YMMWORD PTR [rsp+0x80]
+    19de:	00 00
+    19e0:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+    19e6:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    19ea:	c5 e0 14 dc          	vunpcklps xmm3,xmm3,xmm4
+    19ee:	c5 f0 12 c1          	vmovhlps xmm0,xmm1,xmm1
+    19f2:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    19f6:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    19fc:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    1a00:	c4 e3 7d 19 d1 01    	vextractf128 xmm1,ymm2,0x1
+    1a06:	c5 e8 58 d1          	vaddps xmm2,xmm2,xmm1
+    1a0a:	c5 e8 12 ca          	vmovhlps xmm1,xmm2,xmm2
+    1a0e:	c5 f0 58 ca          	vaddps xmm1,xmm1,xmm2
+    1a12:	c4 e3 79 04 d1 01    	vpermilps xmm2,xmm1,0x1
+    1a18:	c5 f2 58 ca          	vaddss xmm1,xmm1,xmm2
+    1a1c:	c5 f8 14 c1          	vunpcklps xmm0,xmm0,xmm1
+    1a20:	c5 e0 16 c0          	vmovlhps xmm0,xmm3,xmm0
+    1a24:	c5 f8 11 01          	vmovups XMMWORD PTR [rcx],xmm0
+    1a28:	b8 01 00 00 00       	mov    eax,0x1
+    1a2d:	e9 fa fe ff ff       	jmp    192c <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x68c>
+    1a32:	c5 fc 28 44 24 40    	vmovaps ymm0,YMMWORD PTR [rsp+0x40]
+    1a38:	4a 8d 04 c1          	lea    rax,[rcx+r8*8]
+    1a3c:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+    1a42:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1a46:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+    1a4a:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    1a4e:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    1a54:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    1a58:	c5 fa 11 01          	vmovss DWORD PTR [rcx],xmm0
+    1a5c:	c5 fc 28 44 24 60    	vmovaps ymm0,YMMWORD PTR [rsp+0x60]
+    1a62:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+    1a68:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1a6c:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+    1a70:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    1a74:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    1a7a:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    1a7e:	c4 a1 7a 11 04 81    	vmovss DWORD PTR [rcx+r8*4],xmm0
+    1a84:	c5 fc 28 84 24 80 00 	vmovaps ymm0,YMMWORD PTR [rsp+0x80]
+    1a8b:	00 00
+    1a8d:	c4 e3 7d 19 c1 01    	vextractf128 xmm1,ymm0,0x1
+    1a93:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1a97:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+    1a9b:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    1a9f:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    1aa5:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    1aa9:	c5 fc 28 8c 24 a0 00 	vmovaps ymm1,YMMWORD PTR [rsp+0xa0]
+    1ab0:	00 00
+    1ab2:	c4 a1 7a 11 04 c1    	vmovss DWORD PTR [rcx+r8*8],xmm0
+    1ab8:	c4 e3 7d 19 c8 01    	vextractf128 xmm0,ymm1,0x1
+    1abe:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1ac2:	c5 f8 12 c8          	vmovhlps xmm1,xmm0,xmm0
+    1ac6:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1aca:	c4 e3 79 04 c8 01    	vpermilps xmm1,xmm0,0x1
+    1ad0:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    1ad4:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+    1ada:	e9 49 ff ff ff       	jmp    1a28 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x788>
+    1adf:	c5 f8 77             	vzeroupper
+    1ae2:	e8 00 00 00 00       	call   1ae7 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x847>
+    1ae7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    1aee:	00 00
+
+$ objdump -d -C -Mintel build/release/CMakeFiles/tiger_core.dir/csrc/batch_avx512.cpp.o
+
+0000000000001f90 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    1f90:	55                   	push   rbp
+    1f91:	c5 e1 ef db          	vpxor  xmm3,xmm3,xmm3
+    1f95:	48 89 e5             	mov    rbp,rsp
+    1f98:	41 54                	push   r12
+    1f9a:	53                   	push   rbx
+    1f9b:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    1f9f:	48 81 ec 80 01 00 00 	sub    rsp,0x180
+    1fa6:	64 4c 8b 24 25 28 00 	mov    r12,QWORD PTR fs:0x28
+    1fad:	00 00
+    1faf:	4c 89 a4 24 78 01 00 	mov    QWORD PTR [rsp+0x178],r12
+    1fb6:	00
+    1fb7:	49 89 cc             	mov    r12,rcx
+    1fba:	c5 fd 7f 1c 24       	vmovdqa YMMWORD PTR [rsp],ymm3
+    1fbf:	c5 fd 7f 5c 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm3
+    1fc5:	c5 fd 7f 5c 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm3
+    1fcb:	c5 fd 7f 5c 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm3
+    1fd1:	c5 fd 7f 9c 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm3
+    1fd8:	00 00
+    1fda:	c5 fd 7f 9c 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm3
+    1fe1:	00 00
+    1fe3:	c5 fd 7f 9c 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm3
+    1fea:	00 00
+    1fec:	c5 fd 7f 9c 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm3
+    1ff3:	00 00
+    1ff5:	48 85 d2             	test   rdx,rdx
+    1ff8:	0f 84 39 01 00 00    	je     2137 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x1a7>
+    1ffe:	48 8d 04 52          	lea    rax,[rdx+rdx*2]
+    2002:	4c 8d 1c 96          	lea    r11,[rsi+rdx*4]
+    2006:	62 f1 7c 48 28 e3    	vmovaps zmm4,zmm3
+    200c:	48 89 d3             	mov    rbx,rdx
+    200f:	4c 8d 0c 86          	lea    r9,[rsi+rax*4]
+    2013:	4c 8d 14 d6          	lea    r10,[rsi+rdx*8]
+    2017:	b8 0f 0f 0f 0f       	mov    eax,0xf0f0f0f
+    201c:	31 d2                	xor    edx,edx
+    201e:	62 72 7d 08 7c c0    	vpbroadcastd xmm8,eax
+    2024:	62 f1 7c 48 28 eb    	vmovaps zmm5,zmm3
+    202a:	62 f1 7c 48 28 f3    	vmovaps zmm6,zmm3
+    2030:	b8 f8 f8 f8 f8       	mov    eax,0xf8f8f8f8
+    2035:	62 f2 7d 08 7c f8    	vpbroadcastd xmm7,eax
+    203b:	e9 9f 00 00 00       	jmp    20df <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x14f>
+    2040:	c5 fa 6f 4f 02       	vmovdqu xmm1,XMMWORD PTR [rdi+0x2]
+    2045:	c5 e9 ef d2          	vpxor  xmm2,xmm2,xmm2
+    2049:	48 83 c7 12          	add    rdi,0x12
+    204d:	c5 e9 c4 c0 00       	vpinsrw xmm0,xmm2,eax,0x0
+    2052:	62 d1 f5 08 db d0    	vpandq xmm2,xmm1,xmm8
+    2058:	c4 e2 79 13 c0       	vcvtph2ps xmm0,xmm0
+    205d:	c5 f1 71 d1 04       	vpsrlw xmm1,xmm1,0x4
+    2062:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    2068:	c5 e9 fc d7          	vpaddb xmm2,xmm2,xmm7
+    206c:	62 d1 f5 08 db c8    	vpandq xmm1,xmm1,xmm8
+    2072:	62 f2 7d 48 21 d2    	vpmovsxbd zmm2,xmm2
+    2078:	c5 f1 fc cf          	vpaddb xmm1,xmm1,xmm7
+    207c:	62 f1 7c 48 5b d2    	vcvtdq2ps zmm2,zmm2
+    2082:	62 f1 7c 48 59 d2    	vmulps zmm2,zmm0,zmm2
+    2088:	62 f2 7d 48 21 c9    	vpmovsxbd zmm1,xmm1
+    208e:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    2094:	62 f1 7c 48 59 c1    	vmulps zmm0,zmm0,zmm1
+    209a:	62 f2 6d 48 b8 1c 96 	vfmadd231ps zmm3,zmm2,ZMMWORD PTR [rsi+rdx*4]
+    20a1:	62 d2 6d 48 b8 34 93 	vfmadd231ps zmm6,zmm2,ZMMWORD PTR [r11+rdx*4]
+    20a8:	62 d2 6d 48 b8 2c 92 	vfmadd231ps zmm5,zmm2,ZMMWORD PTR [r10+rdx*4]
+    20af:	62 d2 6d 48 b8 24 91 	vfmadd231ps zmm4,zmm2,ZMMWORD PTR [r9+rdx*4]
+    20b6:	62 f2 7d 48 b8 5c 96 	vfmadd231ps zmm3,zmm0,ZMMWORD PTR [rsi+rdx*4+0x40]
+    20bd:	01
+    20be:	62 d2 7d 48 b8 74 93 	vfmadd231ps zmm6,zmm0,ZMMWORD PTR [r11+rdx*4+0x40]
+    20c5:	01
+    20c6:	62 d2 7d 48 b8 6c 92 	vfmadd231ps zmm5,zmm0,ZMMWORD PTR [r10+rdx*4+0x40]
+    20cd:	01
+    20ce:	62 d2 7d 48 b8 64 91 	vfmadd231ps zmm4,zmm0,ZMMWORD PTR [r9+rdx*4+0x40]
+    20d5:	01
+    20d6:	48 83 c2 20          	add    rdx,0x20
+    20da:	48 39 da             	cmp    rdx,rbx
+    20dd:	73 39                	jae    2118 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x188>
+    20df:	0f b7 07             	movzx  eax,WORD PTR [rdi]
+    20e2:	89 c1                	mov    ecx,eax
+    20e4:	f7 d1                	not    ecx
+    20e6:	80 e5 7c             	and    ch,0x7c
+    20e9:	0f 85 51 ff ff ff    	jne    2040 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xb0>
+    20ef:	31 c0                	xor    eax,eax
+    20f1:	48 8b 94 24 78 01 00 	mov    rdx,QWORD PTR [rsp+0x178]
+    20f8:	00
+    20f9:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    2100:	00 00
+    2102:	0f 85 1a 02 00 00    	jne    2322 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x392>
+    2108:	c5 f8 77             	vzeroupper
+    210b:	48 8d 65 f0          	lea    rsp,[rbp-0x10]
+    210f:	5b                   	pop    rbx
+    2110:	41 5c                	pop    r12
+    2112:	5d                   	pop    rbp
+    2113:	c3                   	ret
+    2114:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2118:	62 f1 7c 48 29 1c 24 	vmovaps ZMMWORD PTR [rsp],zmm3
+    211f:	62 f1 7c 48 29 74 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm6
+    2126:	01
+    2127:	62 f1 7c 48 29 6c 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm5
+    212e:	02
+    212f:	62 f1 7c 48 29 64 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm4
+    2136:	03
+    2137:	49 83 f8 01          	cmp    r8,0x1
+    213b:	0f 85 e7 00 00 00    	jne    2228 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x298>
+    2141:	62 f1 fd 48 28 04 24 	vmovapd zmm0,ZMMWORD PTR [rsp]
+    2148:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    214f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    2153:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    215a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    215e:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    2164:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    2168:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    216f:	01
+    2170:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    2177:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    217b:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    2182:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    2186:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    218c:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    2190:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    2197:	02
+    2198:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    219f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    21a3:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    21aa:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    21ae:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    21b4:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    21b8:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    21bf:	03
+    21c0:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    21c7:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    21cb:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    21d2:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    21d6:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    21dc:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    21e0:	c5 d8 c6 c4 55       	vshufps xmm0,xmm4,xmm4,0x55
+    21e5:	c5 fa 58 c4          	vaddss xmm0,xmm0,xmm4
+    21e9:	c5 e0 c6 e3 55       	vshufps xmm4,xmm3,xmm3,0x55
+    21ee:	c5 da 58 e3          	vaddss xmm4,xmm4,xmm3
+    21f2:	c5 f8 28 da          	vmovaps xmm3,xmm2
+    21f6:	c5 e8 c6 d2 55       	vshufps xmm2,xmm2,xmm2,0x55
+    21fb:	c5 e2 58 d2          	vaddss xmm2,xmm3,xmm2
+    21ff:	c5 f0 c6 d9 55       	vshufps xmm3,xmm1,xmm1,0x55
+    2204:	c5 e2 58 c9          	vaddss xmm1,xmm3,xmm1
+    2208:	c5 f8 14 c4          	vunpcklps xmm0,xmm0,xmm4
+    220c:	c5 e8 14 c9          	vunpcklps xmm1,xmm2,xmm1
+    2210:	c5 f8 16 c1          	vmovlhps xmm0,xmm0,xmm1
+    2214:	c4 c1 78 11 04 24    	vmovups XMMWORD PTR [r12],xmm0
+    221a:	b8 01 00 00 00       	mov    eax,0x1
+    221f:	e9 cd fe ff ff       	jmp    20f1 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x161>
+    2224:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2228:	62 f1 fd 48 28 0c 24 	vmovapd zmm1,ZMMWORD PTR [rsp]
+    222f:	4a 8d 14 85 00 00 00 	lea    rdx,[r8*4+0x0]
+    2236:	00
+    2237:	49 8d 04 54          	lea    rax,[r12+rdx*2]
+    223b:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    2242:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    2246:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    224d:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    2251:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    2257:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    225b:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    225f:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    2264:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    2268:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x40]
+    226f:	01
+    2270:	c4 c1 7a 11 04 24    	vmovss DWORD PTR [r12],xmm0
+    2276:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    227d:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    2281:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    2288:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    228c:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    2292:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    2296:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    229a:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    229f:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    22a3:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x80]
+    22aa:	02
+    22ab:	c4 c1 7a 11 04 14    	vmovss DWORD PTR [r12+rdx*1],xmm0
+    22b1:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    22b8:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    22bc:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    22c3:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    22c7:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    22cd:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    22d1:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    22d5:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    22da:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    22de:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0xc0]
+    22e5:	03
+    22e6:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    22ea:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    22f1:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    22f5:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    22fc:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    2300:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    2306:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    230a:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    230e:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    2313:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    2317:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+    231d:	e9 f8 fe ff ff       	jmp    221a <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x28a>
+    2322:	c5 f8 77             	vzeroupper
+    2325:	e8 00 00 00 00       	call   232a <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x39a>
+    232a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+00000000000055c0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    55c0:	55                   	push   rbp
+    55c1:	c5 e1 ef db          	vpxor  xmm3,xmm3,xmm3
+    55c5:	48 89 e5             	mov    rbp,rsp
+    55c8:	41 57                	push   r15
+    55ca:	41 56                	push   r14
+    55cc:	41 55                	push   r13
+    55ce:	41 54                	push   r12
+    55d0:	53                   	push   rbx
+    55d1:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    55d5:	48 81 ec c0 02 00 00 	sub    rsp,0x2c0
+    55dc:	48 89 4c 24 38       	mov    QWORD PTR [rsp+0x38],rcx
+    55e1:	64 4c 8b 3c 25 28 00 	mov    r15,QWORD PTR fs:0x28
+    55e8:	00 00
+    55ea:	4c 89 bc 24 b8 02 00 	mov    QWORD PTR [rsp+0x2b8],r15
+    55f1:	00
+    55f2:	4d 89 c7             	mov    r15,r8
+    55f5:	c5 fd 7f 5c 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm3
+    55fb:	c5 fd 7f 5c 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm3
+    5601:	c5 fd 7f 9c 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm3
+    5608:	00 00
+    560a:	c5 fd 7f 9c 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm3
+    5611:	00 00
+    5613:	c5 fd 7f 9c 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm3
+    561a:	00 00
+    561c:	c5 fd 7f 9c 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm3
+    5623:	00 00
+    5625:	c5 fd 7f 9c 24 00 01 	vmovdqa YMMWORD PTR [rsp+0x100],ymm3
+    562c:	00 00
+    562e:	c5 fd 7f 9c 24 20 01 	vmovdqa YMMWORD PTR [rsp+0x120],ymm3
+    5635:	00 00
+    5637:	c5 fd 7f 9c 24 40 01 	vmovdqa YMMWORD PTR [rsp+0x140],ymm3
+    563e:	00 00
+    5640:	c5 fd 7f 9c 24 60 01 	vmovdqa YMMWORD PTR [rsp+0x160],ymm3
+    5647:	00 00
+    5649:	c5 fd 7f 9c 24 80 01 	vmovdqa YMMWORD PTR [rsp+0x180],ymm3
+    5650:	00 00
+    5652:	c5 fd 7f 9c 24 a0 01 	vmovdqa YMMWORD PTR [rsp+0x1a0],ymm3
+    5659:	00 00
+    565b:	c5 fd 7f 9c 24 c0 01 	vmovdqa YMMWORD PTR [rsp+0x1c0],ymm3
+    5662:	00 00
+    5664:	c5 fd 7f 9c 24 e0 01 	vmovdqa YMMWORD PTR [rsp+0x1e0],ymm3
+    566b:	00 00
+    566d:	c5 fd 7f 9c 24 00 02 	vmovdqa YMMWORD PTR [rsp+0x200],ymm3
+    5674:	00 00
+    5676:	c5 fd 7f 9c 24 20 02 	vmovdqa YMMWORD PTR [rsp+0x220],ymm3
+    567d:	00 00
+    567f:	48 85 d2             	test   rdx,rdx
+    5682:	0f 84 e8 01 00 00    	je     5870 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x2b0>
+    5688:	48 8d 04 95 00 00 00 	lea    rax,[rdx*4+0x0]
+    568f:	00
+    5690:	4c 8d 24 d6          	lea    r12,[rsi+rdx*8]
+    5694:	62 f1 7c 48 28 e3    	vmovaps zmm4,zmm3
+    569a:	49 89 d5             	mov    r13,rdx
+    569d:	49 6b cd 1c          	imul   rcx,r13,0x1c
+    56a1:	4c 8d 34 06          	lea    r14,[rsi+rax*1]
+    56a5:	4c 01 e8             	add    rax,r13
+    56a8:	4d 89 e9             	mov    r9,r13
+    56ab:	4c 8d 04 86          	lea    r8,[rsi+rax*4]
+    56af:	b8 0f 0f 0f 0f       	mov    eax,0xf0f0f0f
+    56b4:	48 8d 14 52          	lea    rdx,[rdx+rdx*2]
+    56b8:	49 c1 e1 04          	shl    r9,0x4
+    56bc:	62 72 7d 08 7c e0    	vpbroadcastd xmm12,eax
+    56c2:	b8 f8 f8 f8 f8       	mov    eax,0xf8f8f8f8
+    56c7:	48 8d 1c 96          	lea    rbx,[rsi+rdx*4]
+    56cb:	49 01 f1             	add    r9,rsi
+    56ce:	4c 8d 1c d6          	lea    r11,[rsi+rdx*8]
+    56d2:	48 01 f1             	add    rcx,rsi
+    56d5:	62 f1 7c 48 28 eb    	vmovaps zmm5,zmm3
+    56db:	31 d2                	xor    edx,edx
+    56dd:	62 f1 7c 48 28 f3    	vmovaps zmm6,zmm3
+    56e3:	62 f1 7c 48 28 fb    	vmovaps zmm7,zmm3
+    56e9:	62 71 7c 48 28 c3    	vmovaps zmm8,zmm3
+    56ef:	62 71 7c 48 28 cb    	vmovaps zmm9,zmm3
+    56f5:	62 71 7c 48 28 d3    	vmovaps zmm10,zmm3
+    56fb:	62 72 7d 08 7c d8    	vpbroadcastd xmm11,eax
+    5701:	e9 e7 00 00 00       	jmp    57ed <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x22d>
+    5706:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    570d:	00 00 00
+    5710:	c5 e9 ef d2          	vpxor  xmm2,xmm2,xmm2
+    5714:	48 83 c7 12          	add    rdi,0x12
+    5718:	c5 e9 c4 c0 00       	vpinsrw xmm0,xmm2,eax,0x0
+    571d:	c5 fa 6f 57 f0       	vmovdqu xmm2,XMMWORD PTR [rdi-0x10]
+    5722:	c4 e2 79 13 c0       	vcvtph2ps xmm0,xmm0
+    5727:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    572d:	62 d1 ed 08 db cc    	vpandq xmm1,xmm2,xmm12
+    5733:	c5 e9 71 d2 04       	vpsrlw xmm2,xmm2,0x4
+    5738:	c4 c1 71 fc cb       	vpaddb xmm1,xmm1,xmm11
+    573d:	62 d1 ed 08 db d4    	vpandq xmm2,xmm2,xmm12
+    5743:	62 f2 7d 48 21 c9    	vpmovsxbd zmm1,xmm1
+    5749:	c4 c1 69 fc d3       	vpaddb xmm2,xmm2,xmm11
+    574e:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    5754:	62 f1 7c 48 59 c9    	vmulps zmm1,zmm0,zmm1
+    575a:	62 f2 7d 48 21 d2    	vpmovsxbd zmm2,xmm2
+    5760:	62 f1 7c 48 5b d2    	vcvtdq2ps zmm2,zmm2
+    5766:	62 f1 7c 48 59 c2    	vmulps zmm0,zmm0,zmm2
+    576c:	62 f2 75 48 b8 1c 96 	vfmadd231ps zmm3,zmm1,ZMMWORD PTR [rsi+rdx*4]
+    5773:	62 52 75 48 b8 14 96 	vfmadd231ps zmm10,zmm1,ZMMWORD PTR [r14+rdx*4]
+    577a:	62 52 75 48 b8 0c 94 	vfmadd231ps zmm9,zmm1,ZMMWORD PTR [r12+rdx*4]
+    5781:	62 72 75 48 b8 04 93 	vfmadd231ps zmm8,zmm1,ZMMWORD PTR [rbx+rdx*4]
+    5788:	62 d2 75 48 b8 3c 91 	vfmadd231ps zmm7,zmm1,ZMMWORD PTR [r9+rdx*4]
+    578f:	62 d2 75 48 b8 34 90 	vfmadd231ps zmm6,zmm1,ZMMWORD PTR [r8+rdx*4]
+    5796:	62 d2 75 48 b8 2c 93 	vfmadd231ps zmm5,zmm1,ZMMWORD PTR [r11+rdx*4]
+    579d:	62 f2 75 48 b8 24 91 	vfmadd231ps zmm4,zmm1,ZMMWORD PTR [rcx+rdx*4]
+    57a4:	62 f2 7d 48 b8 5c 96 	vfmadd231ps zmm3,zmm0,ZMMWORD PTR [rsi+rdx*4+0x40]
+    57ab:	01
+    57ac:	62 52 7d 48 b8 54 96 	vfmadd231ps zmm10,zmm0,ZMMWORD PTR [r14+rdx*4+0x40]
+    57b3:	01
+    57b4:	62 52 7d 48 b8 4c 94 	vfmadd231ps zmm9,zmm0,ZMMWORD PTR [r12+rdx*4+0x40]
+    57bb:	01
+    57bc:	62 72 7d 48 b8 44 93 	vfmadd231ps zmm8,zmm0,ZMMWORD PTR [rbx+rdx*4+0x40]
+    57c3:	01
+    57c4:	62 d2 7d 48 b8 7c 91 	vfmadd231ps zmm7,zmm0,ZMMWORD PTR [r9+rdx*4+0x40]
+    57cb:	01
+    57cc:	62 d2 7d 48 b8 74 90 	vfmadd231ps zmm6,zmm0,ZMMWORD PTR [r8+rdx*4+0x40]
+    57d3:	01
+    57d4:	62 d2 7d 48 b8 6c 93 	vfmadd231ps zmm5,zmm0,ZMMWORD PTR [r11+rdx*4+0x40]
+    57db:	01
+    57dc:	62 f2 7d 48 b8 64 91 	vfmadd231ps zmm4,zmm0,ZMMWORD PTR [rcx+rdx*4+0x40]
+    57e3:	01
+    57e4:	48 83 c2 20          	add    rdx,0x20
+    57e8:	4c 39 ea             	cmp    rdx,r13
+    57eb:	73 43                	jae    5830 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x270>
+    57ed:	0f b7 07             	movzx  eax,WORD PTR [rdi]
+    57f0:	41 89 c2             	mov    r10d,eax
+    57f3:	41 f7 d2             	not    r10d
+    57f6:	66 41 f7 c2 00 7c    	test   r10w,0x7c00
+    57fc:	0f 85 0e ff ff ff    	jne    5710 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x150>
+    5802:	31 c0                	xor    eax,eax
+    5804:	48 8b 94 24 b8 02 00 	mov    rdx,QWORD PTR [rsp+0x2b8]
+    580b:	00
+    580c:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    5813:	00 00
+    5815:	0f 85 18 04 00 00    	jne    5c33 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x673>
+    581b:	c5 f8 77             	vzeroupper
+    581e:	48 8d 65 d8          	lea    rsp,[rbp-0x28]
+    5822:	5b                   	pop    rbx
+    5823:	41 5c                	pop    r12
+    5825:	41 5d                	pop    r13
+    5827:	41 5e                	pop    r14
+    5829:	41 5f                	pop    r15
+    582b:	5d                   	pop    rbp
+    582c:	c3                   	ret
+    582d:	0f 1f 00             	nop    DWORD PTR [rax]
+    5830:	62 f1 7c 48 29 5c 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm3
+    5837:	01
+    5838:	62 71 7c 48 29 54 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm10
+    583f:	02
+    5840:	62 71 7c 48 29 4c 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm9
+    5847:	03
+    5848:	62 71 7c 48 29 44 24 	vmovaps ZMMWORD PTR [rsp+0x100],zmm8
+    584f:	04
+    5850:	62 f1 7c 48 29 7c 24 	vmovaps ZMMWORD PTR [rsp+0x140],zmm7
+    5857:	05
+    5858:	62 f1 7c 48 29 74 24 	vmovaps ZMMWORD PTR [rsp+0x180],zmm6
+    585f:	06
+    5860:	62 f1 7c 48 29 6c 24 	vmovaps ZMMWORD PTR [rsp+0x1c0],zmm5
+    5867:	07
+    5868:	62 f1 7c 48 29 64 24 	vmovaps ZMMWORD PTR [rsp+0x200],zmm4
+    586f:	08
+    5870:	49 83 ff 01          	cmp    r15,0x1
+    5874:	0f 85 ce 01 00 00    	jne    5a48 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x488>
+    587a:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    5881:	01
+    5882:	48 8b 44 24 38       	mov    rax,QWORD PTR [rsp+0x38]
+    5887:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    588e:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5892:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5899:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    589d:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    58a3:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    58a7:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    58ae:	02
+    58af:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    58b6:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    58ba:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    58c1:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    58c5:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    58cb:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    58cf:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    58d6:	03
+    58d7:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    58de:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    58e2:	c5 58 c6 cc 55       	vshufps xmm9,xmm4,xmm4,0x55
+    58e7:	c5 32 58 cc          	vaddss xmm9,xmm9,xmm4
+    58eb:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    58f2:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    58f6:	c4 63 79 04 c0 4e    	vpermilps xmm8,xmm0,0x4e
+    58fc:	c5 38 58 c0          	vaddps xmm8,xmm8,xmm0
+    5900:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x100]
+    5907:	04
+    5908:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    590f:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    5913:	c4 c1 38 c6 e0 55    	vshufps xmm4,xmm8,xmm8,0x55
+    5919:	c4 c1 5a 58 e0       	vaddss xmm4,xmm4,xmm8
+    591e:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    5925:	c5 e8 58 c0          	vaddps xmm0,xmm2,xmm0
+    5929:	62 f1 fd 48 28 54 24 	vmovapd zmm2,ZMMWORD PTR [rsp+0x140]
+    5930:	05
+    5931:	c4 e3 79 04 f8 4e    	vpermilps xmm7,xmm0,0x4e
+    5937:	c5 c0 58 f8          	vaddps xmm7,xmm7,xmm0
+    593b:	62 f3 fd 48 1b d0 01 	vextractf64x4 ymm0,zmm2,0x1
+    5942:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    5946:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    594d:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    5951:	62 f1 fd 48 28 54 24 	vmovapd zmm2,ZMMWORD PTR [rsp+0x180]
+    5958:	06
+    5959:	c4 e3 79 04 f0 4e    	vpermilps xmm6,xmm0,0x4e
+    595f:	c5 c8 58 f0          	vaddps xmm6,xmm6,xmm0
+    5963:	62 f3 fd 48 1b d0 01 	vextractf64x4 ymm0,zmm2,0x1
+    596a:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    596e:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    5975:	c5 e8 58 c0          	vaddps xmm0,xmm2,xmm0
+    5979:	62 f1 fd 48 28 54 24 	vmovapd zmm2,ZMMWORD PTR [rsp+0x1c0]
+    5980:	07
+    5981:	c4 e3 79 04 e8 4e    	vpermilps xmm5,xmm0,0x4e
+    5987:	c5 d0 58 e8          	vaddps xmm5,xmm5,xmm0
+    598b:	62 f3 fd 48 1b d0 01 	vextractf64x4 ymm0,zmm2,0x1
+    5992:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    5996:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    599d:	c5 e8 58 c0          	vaddps xmm0,xmm2,xmm0
+    59a1:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    59a7:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    59ab:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x200]
+    59b2:	08
+    59b3:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    59ba:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    59be:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    59c5:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    59c9:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    59cf:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    59d3:	c5 f0 c6 c1 55       	vshufps xmm0,xmm1,xmm1,0x55
+    59d8:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    59dc:	c5 c0 c6 cf 55       	vshufps xmm1,xmm7,xmm7,0x55
+    59e1:	c5 f2 58 ff          	vaddss xmm7,xmm1,xmm7
+    59e5:	c5 f8 28 ce          	vmovaps xmm1,xmm6
+    59e9:	c5 c8 c6 f6 55       	vshufps xmm6,xmm6,xmm6,0x55
+    59ee:	c5 f2 58 ce          	vaddss xmm1,xmm1,xmm6
+    59f2:	c5 f8 28 f5          	vmovaps xmm6,xmm5
+    59f6:	c5 d0 c6 ed 55       	vshufps xmm5,xmm5,xmm5,0x55
+    59fb:	c5 ca 58 f5          	vaddss xmm6,xmm6,xmm5
+    59ff:	c5 f8 28 eb          	vmovaps xmm5,xmm3
+    5a03:	c5 e0 c6 db 55       	vshufps xmm3,xmm3,xmm3,0x55
+    5a08:	c4 c1 78 14 c1       	vunpcklps xmm0,xmm0,xmm9
+    5a0d:	c5 d2 58 db          	vaddss xmm3,xmm5,xmm3
+    5a11:	c5 e8 c6 ea 55       	vshufps xmm5,xmm2,xmm2,0x55
+    5a16:	c5 d2 58 d2          	vaddss xmm2,xmm5,xmm2
+    5a1a:	c5 d8 14 e7          	vunpcklps xmm4,xmm4,xmm7
+    5a1e:	c5 f8 16 c4          	vmovlhps xmm0,xmm0,xmm4
+    5a22:	c5 f0 14 ce          	vunpcklps xmm1,xmm1,xmm6
+    5a26:	c5 e0 14 d2          	vunpcklps xmm2,xmm3,xmm2
+    5a2a:	c5 f0 16 ca          	vmovlhps xmm1,xmm1,xmm2
+    5a2e:	62 f3 7d 28 18 c1 01 	vinsertf32x4 ymm0,ymm0,xmm1,0x1
+    5a35:	c5 fc 11 00          	vmovups YMMWORD PTR [rax],ymm0
+    5a39:	b8 01 00 00 00       	mov    eax,0x1
+    5a3e:	e9 c1 fd ff ff       	jmp    5804 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x244>
+    5a43:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    5a48:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x40]
+    5a4f:	01
+    5a50:	48 8b 44 24 38       	mov    rax,QWORD PTR [rsp+0x38]
+    5a55:	4a 8d 14 bd 00 00 00 	lea    rdx,[r15*4+0x0]
+    5a5c:	00
+    5a5d:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5a64:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5a68:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5a6f:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5a73:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5a79:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5a7d:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5a81:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5a86:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5a8a:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x80]
+    5a91:	02
+    5a92:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    5a96:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5a9d:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5aa1:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5aa8:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5aac:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5ab2:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5ab6:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5aba:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5abf:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5ac3:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0xc0]
+    5aca:	03
+    5acb:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    5ad0:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5ad7:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    5adb:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5adf:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5ae6:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5aea:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5af0:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5af4:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5af8:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5afd:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5b01:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x100]
+    5b08:	04
+    5b09:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    5b0d:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5b14:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5b18:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5b1f:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5b23:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5b29:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5b2d:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5b31:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5b36:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5b3a:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x140]
+    5b41:	05
+    5b42:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    5b47:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5b4e:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    5b52:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5b56:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5b5d:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5b61:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5b67:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5b6b:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5b6f:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5b74:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5b78:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x180]
+    5b7f:	06
+    5b80:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    5b84:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5b8b:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5b8f:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5b96:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5b9a:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5ba0:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5ba4:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5ba8:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5bad:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5bb1:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x1c0]
+    5bb8:	07
+    5bb9:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    5bbe:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5bc5:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    5bc9:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5bcd:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5bd4:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5bd8:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5bde:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5be2:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5be6:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5beb:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5bef:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x200]
+    5bf6:	08
+    5bf7:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    5bfb:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5c02:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5c06:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5c0d:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5c11:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5c17:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5c1b:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5c1f:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5c24:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5c28:	c4 a1 7a 11 04 b8    	vmovss DWORD PTR [rax+r15*4],xmm0
+    5c2e:	e9 06 fe ff ff       	jmp    5a39 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x479>
+    5c33:	c5 f8 77             	vzeroupper
+    5c36:	e8 00 00 00 00       	call   5c3b <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x67b>
+    5c3b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+
+0000000000001c10 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    1c10:	55                   	push   rbp
+    1c11:	c5 e9 ef d2          	vpxor  xmm2,xmm2,xmm2
+    1c15:	48 89 e5             	mov    rbp,rsp
+    1c18:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    1c1c:	48 81 ec 80 01 00 00 	sub    rsp,0x180
+    1c23:	64 4c 8b 1c 25 28 00 	mov    r11,QWORD PTR fs:0x28
+    1c2a:	00 00
+    1c2c:	4c 89 9c 24 78 01 00 	mov    QWORD PTR [rsp+0x178],r11
+    1c33:	00
+    1c34:	49 89 cb             	mov    r11,rcx
+    1c37:	c5 fd 7f 14 24       	vmovdqa YMMWORD PTR [rsp],ymm2
+    1c3c:	c5 fd 7f 54 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm2
+    1c42:	c5 fd 7f 54 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm2
+    1c48:	c5 fd 7f 54 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm2
+    1c4e:	c5 fd 7f 94 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm2
+    1c55:	00 00
+    1c57:	c5 fd 7f 94 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm2
+    1c5e:	00 00
+    1c60:	c5 fd 7f 94 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm2
+    1c67:	00 00
+    1c69:	c5 fd 7f 94 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm2
+    1c70:	00 00
+    1c72:	48 85 d2             	test   rdx,rdx
+    1c75:	0f 84 14 01 00 00    	je     1d8f <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x17f>
+    1c7b:	4c 8d 52 ff          	lea    r10,[rdx-0x1]
+    1c7f:	48 8d 0c 52          	lea    rcx,[rdx+rdx*2]
+    1c83:	62 f1 7c 48 28 da    	vmovaps zmm3,zmm2
+    1c89:	49 c1 ea 05          	shr    r10,0x5
+    1c8d:	48 c1 e1 02          	shl    rcx,0x2
+    1c91:	62 f1 7c 48 28 e2    	vmovaps zmm4,zmm2
+    1c97:	62 f1 7c 48 28 ea    	vmovaps zmm5,zmm2
+    1c9d:	49 ff c2             	inc    r10
+    1ca0:	4d 6b d2 22          	imul   r10,r10,0x22
+    1ca4:	49 01 fa             	add    r10,rdi
+    1ca7:	e9 88 00 00 00       	jmp    1d34 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x124>
+    1cac:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1cb0:	c5 c9 ef f6          	vpxor  xmm6,xmm6,xmm6
+    1cb4:	62 f2 7d 48 21 8f 02 	vpmovsxbd zmm1,XMMWORD PTR [rdi+0x2]
+    1cbb:	00 00 00
+    1cbe:	48 83 c7 22          	add    rdi,0x22
+    1cc2:	c5 c9 c4 c0 00       	vpinsrw xmm0,xmm6,eax,0x0
+    1cc7:	c4 e2 79 13 c0       	vcvtph2ps xmm0,xmm0
+    1ccc:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    1cd2:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    1cd8:	62 f1 7c 48 59 c9    	vmulps zmm1,zmm0,zmm1
+    1cde:	62 f2 75 48 b8 16    	vfmadd231ps zmm2,zmm1,ZMMWORD PTR [rsi]
+    1ce4:	62 f2 75 48 b8 2c 96 	vfmadd231ps zmm5,zmm1,ZMMWORD PTR [rsi+rdx*4]
+    1ceb:	62 f2 75 48 b8 24 d6 	vfmadd231ps zmm4,zmm1,ZMMWORD PTR [rsi+rdx*8]
+    1cf2:	62 f2 75 48 b8 1c 0e 	vfmadd231ps zmm3,zmm1,ZMMWORD PTR [rsi+rcx*1]
+    1cf9:	62 f2 7d 48 21 4f ff 	vpmovsxbd zmm1,XMMWORD PTR [rdi-0x10]
+    1d00:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    1d06:	62 f1 7c 48 59 c1    	vmulps zmm0,zmm0,zmm1
+    1d0c:	62 f2 7d 48 b8 56 01 	vfmadd231ps zmm2,zmm0,ZMMWORD PTR [rsi+0x40]
+    1d13:	62 f2 7d 48 b8 6c 96 	vfmadd231ps zmm5,zmm0,ZMMWORD PTR [rsi+rdx*4+0x40]
+    1d1a:	01
+    1d1b:	62 f2 7d 48 b8 64 d6 	vfmadd231ps zmm4,zmm0,ZMMWORD PTR [rsi+rdx*8+0x40]
+    1d22:	01
+    1d23:	62 f2 7d 48 b8 5c 0e 	vfmadd231ps zmm3,zmm0,ZMMWORD PTR [rsi+rcx*1+0x40]
+    1d2a:	01
+    1d2b:	48 83 ee 80          	sub    rsi,0xffffffffffffff80
+    1d2f:	49 39 fa             	cmp    r10,rdi
+    1d32:	74 3c                	je     1d70 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x160>
+    1d34:	0f b7 07             	movzx  eax,WORD PTR [rdi]
+    1d37:	41 89 c1             	mov    r9d,eax
+    1d3a:	41 f7 d1             	not    r9d
+    1d3d:	66 41 f7 c1 00 7c    	test   r9w,0x7c00
+    1d43:	0f 85 67 ff ff ff    	jne    1cb0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xa0>
+    1d49:	31 c0                	xor    eax,eax
+    1d4b:	48 8b 94 24 78 01 00 	mov    rdx,QWORD PTR [rsp+0x178]
+    1d52:	00
+    1d53:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    1d5a:	00 00
+    1d5c:	0f 85 17 02 00 00    	jne    1f79 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x369>
+    1d62:	c5 f8 77             	vzeroupper
+    1d65:	c9                   	leave
+    1d66:	c3                   	ret
+    1d67:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    1d6e:	00 00
+    1d70:	62 f1 7c 48 29 14 24 	vmovaps ZMMWORD PTR [rsp],zmm2
+    1d77:	62 f1 7c 48 29 6c 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm5
+    1d7e:	01
+    1d7f:	62 f1 7c 48 29 64 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm4
+    1d86:	02
+    1d87:	62 f1 7c 48 29 5c 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm3
+    1d8e:	03
+    1d8f:	49 83 f8 01          	cmp    r8,0x1
+    1d93:	0f 85 e7 00 00 00    	jne    1e80 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x270>
+    1d99:	62 f1 fd 48 28 04 24 	vmovapd zmm0,ZMMWORD PTR [rsp]
+    1da0:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    1da7:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1dab:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1db2:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1db6:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    1dbc:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    1dc0:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    1dc7:	01
+    1dc8:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    1dcf:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1dd3:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1dda:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1dde:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x80]
+    1de5:	02
+    1de6:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    1dec:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    1df0:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    1df7:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1dfb:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1e02:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    1e06:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    1e0c:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    1e10:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    1e17:	03
+    1e18:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    1e1f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1e23:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1e2a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1e2e:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    1e34:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    1e38:	c5 d8 c6 c4 55       	vshufps xmm0,xmm4,xmm4,0x55
+    1e3d:	c5 fa 58 c4          	vaddss xmm0,xmm0,xmm4
+    1e41:	c5 e0 c6 e3 55       	vshufps xmm4,xmm3,xmm3,0x55
+    1e46:	c5 da 58 e3          	vaddss xmm4,xmm4,xmm3
+    1e4a:	c5 f8 28 da          	vmovaps xmm3,xmm2
+    1e4e:	c5 e8 c6 d2 55       	vshufps xmm2,xmm2,xmm2,0x55
+    1e53:	c5 e2 58 d2          	vaddss xmm2,xmm3,xmm2
+    1e57:	c5 f0 c6 d9 55       	vshufps xmm3,xmm1,xmm1,0x55
+    1e5c:	c5 e2 58 c9          	vaddss xmm1,xmm3,xmm1
+    1e60:	c5 f8 14 c4          	vunpcklps xmm0,xmm0,xmm4
+    1e64:	c5 e8 14 c9          	vunpcklps xmm1,xmm2,xmm1
+    1e68:	c5 f8 16 c1          	vmovlhps xmm0,xmm0,xmm1
+    1e6c:	c4 c1 78 11 03       	vmovups XMMWORD PTR [r11],xmm0
+    1e71:	b8 01 00 00 00       	mov    eax,0x1
+    1e76:	e9 d0 fe ff ff       	jmp    1d4b <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x13b>
+    1e7b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    1e80:	62 f1 fd 48 28 0c 24 	vmovapd zmm1,ZMMWORD PTR [rsp]
+    1e87:	4a 8d 14 85 00 00 00 	lea    rdx,[r8*4+0x0]
+    1e8e:	00
+    1e8f:	49 8d 04 53          	lea    rax,[r11+rdx*2]
+    1e93:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    1e9a:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1e9e:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1ea5:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    1ea9:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    1eaf:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1eb3:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    1eb7:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    1ebc:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    1ec0:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x40]
+    1ec7:	01
+    1ec8:	c4 c1 7a 11 03       	vmovss DWORD PTR [r11],xmm0
+    1ecd:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    1ed4:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1ed8:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1edf:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    1ee3:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    1ee9:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1eed:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    1ef1:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    1ef6:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    1efa:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x80]
+    1f01:	02
+    1f02:	c4 c1 7a 11 04 13    	vmovss DWORD PTR [r11+rdx*1],xmm0
+    1f08:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    1f0f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1f13:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1f1a:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    1f1e:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    1f24:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1f28:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    1f2c:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    1f31:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    1f35:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0xc0]
+    1f3c:	03
+    1f3d:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    1f41:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    1f48:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    1f4c:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    1f53:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    1f57:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    1f5d:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    1f61:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    1f65:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    1f6a:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    1f6e:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+    1f74:	e9 f8 fe ff ff       	jmp    1e71 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x261>
+    1f79:	c5 f8 77             	vzeroupper
+    1f7c:	e8 00 00 00 00       	call   1f81 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x371>
+    1f81:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1f85:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1f8c:	00 00 00 00
+
+0000000000004fb0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    4fb0:	55                   	push   rbp
+    4fb1:	c5 e9 ef d2          	vpxor  xmm2,xmm2,xmm2
+    4fb5:	48 89 f0             	mov    rax,rsi
+    4fb8:	48 89 d6             	mov    rsi,rdx
+    4fbb:	48 89 e5             	mov    rbp,rsp
+    4fbe:	53                   	push   rbx
+    4fbf:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    4fc3:	48 81 ec 80 02 00 00 	sub    rsp,0x280
+    4fca:	64 48 8b 1c 25 28 00 	mov    rbx,QWORD PTR fs:0x28
+    4fd1:	00 00
+    4fd3:	48 89 9c 24 78 02 00 	mov    QWORD PTR [rsp+0x278],rbx
+    4fda:	00
+    4fdb:	48 89 cb             	mov    rbx,rcx
+    4fde:	c5 fd 7f 14 24       	vmovdqa YMMWORD PTR [rsp],ymm2
+    4fe3:	c5 fd 7f 54 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm2
+    4fe9:	c5 fd 7f 54 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm2
+    4fef:	c5 fd 7f 54 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm2
+    4ff5:	c5 fd 7f 94 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm2
+    4ffc:	00 00
+    4ffe:	c5 fd 7f 94 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm2
+    5005:	00 00
+    5007:	c5 fd 7f 94 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm2
+    500e:	00 00
+    5010:	c5 fd 7f 94 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm2
+    5017:	00 00
+    5019:	c5 fd 7f 94 24 00 01 	vmovdqa YMMWORD PTR [rsp+0x100],ymm2
+    5020:	00 00
+    5022:	c5 fd 7f 94 24 20 01 	vmovdqa YMMWORD PTR [rsp+0x120],ymm2
+    5029:	00 00
+    502b:	c5 fd 7f 94 24 40 01 	vmovdqa YMMWORD PTR [rsp+0x140],ymm2
+    5032:	00 00
+    5034:	c5 fd 7f 94 24 60 01 	vmovdqa YMMWORD PTR [rsp+0x160],ymm2
+    503b:	00 00
+    503d:	c5 fd 7f 94 24 80 01 	vmovdqa YMMWORD PTR [rsp+0x180],ymm2
+    5044:	00 00
+    5046:	c5 fd 7f 94 24 a0 01 	vmovdqa YMMWORD PTR [rsp+0x1a0],ymm2
+    504d:	00 00
+    504f:	c5 fd 7f 94 24 c0 01 	vmovdqa YMMWORD PTR [rsp+0x1c0],ymm2
+    5056:	00 00
+    5058:	c5 fd 7f 94 24 e0 01 	vmovdqa YMMWORD PTR [rsp+0x1e0],ymm2
+    505f:	00 00
+    5061:	48 85 d2             	test   rdx,rdx
+    5064:	0f 84 95 01 00 00    	je     51ff <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x24f>
+    506a:	4c 8d 5e ff          	lea    r11,[rsi-0x1]
+    506e:	48 89 f1             	mov    rcx,rsi
+    5071:	4c 8d 0c 76          	lea    r9,[rsi+rsi*2]
+    5075:	48 89 c2             	mov    rdx,rax
+    5078:	49 c1 eb 05          	shr    r11,0x5
+    507c:	48 c1 e1 04          	shl    rcx,0x4
+    5080:	62 f1 7c 48 28 da    	vmovaps zmm3,zmm2
+    5086:	62 f1 7c 48 28 e2    	vmovaps zmm4,zmm2
+    508c:	49 ff c3             	inc    r11
+    508f:	48 01 c1             	add    rcx,rax
+    5092:	49 c1 e1 02          	shl    r9,0x2
+    5096:	62 f1 7c 48 28 ea    	vmovaps zmm5,zmm2
+    509c:	4d 6b db 22          	imul   r11,r11,0x22
+    50a0:	62 f1 7c 48 28 f2    	vmovaps zmm6,zmm2
+    50a6:	62 f1 7c 48 28 fa    	vmovaps zmm7,zmm2
+    50ac:	62 71 7c 48 28 c2    	vmovaps zmm8,zmm2
+    50b2:	62 71 7c 48 28 ca    	vmovaps zmm9,zmm2
+    50b8:	49 01 fb             	add    r11,rdi
+    50bb:	e9 bf 00 00 00       	jmp    517f <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x1cf>
+    50c0:	c5 f1 ef c9          	vpxor  xmm1,xmm1,xmm1
+    50c4:	48 83 c7 22          	add    rdi,0x22
+    50c8:	c5 f1 c4 c0 00       	vpinsrw xmm0,xmm1,eax,0x0
+    50cd:	62 f2 7d 48 21 4f fe 	vpmovsxbd zmm1,XMMWORD PTR [rdi-0x20]
+    50d4:	c4 e2 79 13 c0       	vcvtph2ps xmm0,xmm0
+    50d9:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    50df:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    50e5:	62 f1 7c 48 59 c9    	vmulps zmm1,zmm0,zmm1
+    50eb:	62 f2 75 48 b8 12    	vfmadd231ps zmm2,zmm1,ZMMWORD PTR [rdx]
+    50f1:	62 72 75 48 b8 0c b2 	vfmadd231ps zmm9,zmm1,ZMMWORD PTR [rdx+rsi*4]
+    50f8:	62 72 75 48 b8 04 f2 	vfmadd231ps zmm8,zmm1,ZMMWORD PTR [rdx+rsi*8]
+    50ff:	62 b2 75 48 b8 3c 0a 	vfmadd231ps zmm7,zmm1,ZMMWORD PTR [rdx+r9*1]
+    5106:	62 f2 75 48 b8 31    	vfmadd231ps zmm6,zmm1,ZMMWORD PTR [rcx]
+    510c:	62 f2 75 48 b8 2c b1 	vfmadd231ps zmm5,zmm1,ZMMWORD PTR [rcx+rsi*4]
+    5113:	62 f2 75 48 b8 24 f1 	vfmadd231ps zmm4,zmm1,ZMMWORD PTR [rcx+rsi*8]
+    511a:	62 b2 75 48 b8 1c 09 	vfmadd231ps zmm3,zmm1,ZMMWORD PTR [rcx+r9*1]
+    5121:	62 f2 7d 48 21 4f ff 	vpmovsxbd zmm1,XMMWORD PTR [rdi-0x10]
+    5128:	62 f1 7c 48 5b c9    	vcvtdq2ps zmm1,zmm1
+    512e:	62 f1 7c 48 59 c1    	vmulps zmm0,zmm0,zmm1
+    5134:	62 f2 7d 48 b8 52 01 	vfmadd231ps zmm2,zmm0,ZMMWORD PTR [rdx+0x40]
+    513b:	62 72 7d 48 b8 4c b2 	vfmadd231ps zmm9,zmm0,ZMMWORD PTR [rdx+rsi*4+0x40]
+    5142:	01
+    5143:	62 72 7d 48 b8 44 f2 	vfmadd231ps zmm8,zmm0,ZMMWORD PTR [rdx+rsi*8+0x40]
+    514a:	01
+    514b:	62 b2 7d 48 b8 7c 0a 	vfmadd231ps zmm7,zmm0,ZMMWORD PTR [rdx+r9*1+0x40]
+    5152:	01
+    5153:	48 83 ea 80          	sub    rdx,0xffffffffffffff80
+    5157:	62 f2 7d 48 b8 71 01 	vfmadd231ps zmm6,zmm0,ZMMWORD PTR [rcx+0x40]
+    515e:	62 f2 7d 48 b8 6c b1 	vfmadd231ps zmm5,zmm0,ZMMWORD PTR [rcx+rsi*4+0x40]
+    5165:	01
+    5166:	62 f2 7d 48 b8 64 f1 	vfmadd231ps zmm4,zmm0,ZMMWORD PTR [rcx+rsi*8+0x40]
+    516d:	01
+    516e:	62 b2 7d 48 b8 5c 09 	vfmadd231ps zmm3,zmm0,ZMMWORD PTR [rcx+r9*1+0x40]
+    5175:	01
+    5176:	48 83 e9 80          	sub    rcx,0xffffffffffffff80
+    517a:	4c 39 df             	cmp    rdi,r11
+    517d:	74 41                	je     51c0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x210>
+    517f:	0f b7 07             	movzx  eax,WORD PTR [rdi]
+    5182:	41 89 c2             	mov    r10d,eax
+    5185:	41 f7 d2             	not    r10d
+    5188:	66 41 f7 c2 00 7c    	test   r10w,0x7c00
+    518e:	0f 85 2c ff ff ff    	jne    50c0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x110>
+    5194:	31 c0                	xor    eax,eax
+    5196:	48 8b 94 24 78 02 00 	mov    rdx,QWORD PTR [rsp+0x278]
+    519d:	00
+    519e:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    51a5:	00 00
+    51a7:	0f 85 08 04 00 00    	jne    55b5 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x605>
+    51ad:	c5 f8 77             	vzeroupper
+    51b0:	48 8b 5d f8          	mov    rbx,QWORD PTR [rbp-0x8]
+    51b4:	c9                   	leave
+    51b5:	c3                   	ret
+    51b6:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    51bd:	00 00 00
+    51c0:	62 f1 7c 48 29 14 24 	vmovaps ZMMWORD PTR [rsp],zmm2
+    51c7:	62 71 7c 48 29 4c 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm9
+    51ce:	01
+    51cf:	62 71 7c 48 29 44 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm8
+    51d6:	02
+    51d7:	62 f1 7c 48 29 7c 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm7
+    51de:	03
+    51df:	62 f1 7c 48 29 74 24 	vmovaps ZMMWORD PTR [rsp+0x100],zmm6
+    51e6:	04
+    51e7:	62 f1 7c 48 29 6c 24 	vmovaps ZMMWORD PTR [rsp+0x140],zmm5
+    51ee:	05
+    51ef:	62 f1 7c 48 29 64 24 	vmovaps ZMMWORD PTR [rsp+0x180],zmm4
+    51f6:	06
+    51f7:	62 f1 7c 48 29 5c 24 	vmovaps ZMMWORD PTR [rsp+0x1c0],zmm3
+    51fe:	07
+    51ff:	49 83 f8 01          	cmp    r8,0x1
+    5203:	0f 85 c7 01 00 00    	jne    53d0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x420>
+    5209:	62 f1 fd 48 28 04 24 	vmovapd zmm0,ZMMWORD PTR [rsp]
+    5210:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    5217:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    521b:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5222:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5226:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    522c:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    5230:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    5237:	01
+    5238:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    523f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5243:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    524a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    524e:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    5254:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5258:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    525f:	02
+    5260:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    5267:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    526b:	c5 70 c6 c9 55       	vshufps xmm9,xmm1,xmm1,0x55
+    5270:	c5 32 58 c9          	vaddss xmm9,xmm9,xmm1
+    5274:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    527b:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    527f:	c4 e3 79 04 f8 4e    	vpermilps xmm7,xmm0,0x4e
+    5285:	c5 c0 58 f8          	vaddps xmm7,xmm7,xmm0
+    5289:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    5290:	03
+    5291:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    5298:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    529c:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    52a3:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    52a7:	c4 63 79 04 c0 4e    	vpermilps xmm8,xmm0,0x4e
+    52ad:	c5 38 58 c0          	vaddps xmm8,xmm8,xmm0
+    52b1:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x100]
+    52b8:	04
+    52b9:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    52c0:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    52c4:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    52cb:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    52cf:	62 f1 fd 48 28 54 24 	vmovapd zmm2,ZMMWORD PTR [rsp+0x140]
+    52d6:	05
+    52d7:	c4 e3 79 04 f0 4e    	vpermilps xmm6,xmm0,0x4e
+    52dd:	c5 c8 58 f0          	vaddps xmm6,xmm6,xmm0
+    52e1:	62 f3 fd 48 1b d0 01 	vextractf64x4 ymm0,zmm2,0x1
+    52e8:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    52ec:	c5 f8 28 ce          	vmovaps xmm1,xmm6
+    52f0:	c5 c8 c6 f6 55       	vshufps xmm6,xmm6,xmm6,0x55
+    52f5:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    52fc:	c5 f2 58 ce          	vaddss xmm1,xmm1,xmm6
+    5300:	c5 e8 58 c0          	vaddps xmm0,xmm2,xmm0
+    5304:	62 f1 fd 48 28 54 24 	vmovapd zmm2,ZMMWORD PTR [rsp+0x180]
+    530b:	06
+    530c:	c4 e3 79 04 e8 4e    	vpermilps xmm5,xmm0,0x4e
+    5312:	c5 d0 58 e8          	vaddps xmm5,xmm5,xmm0
+    5316:	62 f3 fd 48 1b d0 01 	vextractf64x4 ymm0,zmm2,0x1
+    531d:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    5321:	c5 f8 28 f5          	vmovaps xmm6,xmm5
+    5325:	c5 d0 c6 ed 55       	vshufps xmm5,xmm5,xmm5,0x55
+    532a:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    5331:	c5 ca 58 f5          	vaddss xmm6,xmm6,xmm5
+    5335:	c5 e8 58 c0          	vaddps xmm0,xmm2,xmm0
+    5339:	c5 f0 14 ce          	vunpcklps xmm1,xmm1,xmm6
+    533d:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    5343:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    5347:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x1c0]
+    534e:	07
+    534f:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    5356:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    535a:	c5 f8 28 eb          	vmovaps xmm5,xmm3
+    535e:	c5 e0 c6 db 55       	vshufps xmm3,xmm3,xmm3,0x55
+    5363:	c5 d2 58 db          	vaddss xmm3,xmm5,xmm3
+    5367:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    536e:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    5372:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    5378:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    537c:	c5 d8 c6 c4 55       	vshufps xmm0,xmm4,xmm4,0x55
+    5381:	c5 fa 58 c4          	vaddss xmm0,xmm0,xmm4
+    5385:	c5 c0 c6 e7 55       	vshufps xmm4,xmm7,xmm7,0x55
+    538a:	c5 da 58 e7          	vaddss xmm4,xmm4,xmm7
+    538e:	c4 c1 38 c6 f8 55    	vshufps xmm7,xmm8,xmm8,0x55
+    5394:	c4 c1 42 58 f8       	vaddss xmm7,xmm7,xmm8
+    5399:	c5 e8 c6 ea 55       	vshufps xmm5,xmm2,xmm2,0x55
+    539e:	c5 d2 58 d2          	vaddss xmm2,xmm5,xmm2
+    53a2:	c4 c1 78 14 c1       	vunpcklps xmm0,xmm0,xmm9
+    53a7:	c5 d8 14 e7          	vunpcklps xmm4,xmm4,xmm7
+    53ab:	c5 f8 16 c4          	vmovlhps xmm0,xmm0,xmm4
+    53af:	c5 e0 14 d2          	vunpcklps xmm2,xmm3,xmm2
+    53b3:	c5 f0 16 ca          	vmovlhps xmm1,xmm1,xmm2
+    53b7:	62 f3 7d 28 18 c1 01 	vinsertf32x4 ymm0,ymm0,xmm1,0x1
+    53be:	c5 fc 11 03          	vmovups YMMWORD PTR [rbx],ymm0
+    53c2:	b8 01 00 00 00       	mov    eax,0x1
+    53c7:	e9 ca fd ff ff       	jmp    5196 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x1e6>
+    53cc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    53d0:	62 f1 fd 48 28 0c 24 	vmovapd zmm1,ZMMWORD PTR [rsp]
+    53d7:	4a 8d 14 85 00 00 00 	lea    rdx,[r8*4+0x0]
+    53de:	00
+    53df:	48 8d 04 53          	lea    rax,[rbx+rdx*2]
+    53e3:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    53ea:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    53ee:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    53f5:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    53f9:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    53ff:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5403:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5407:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    540c:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5410:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x40]
+    5417:	01
+    5418:	c5 fa 11 03          	vmovss DWORD PTR [rbx],xmm0
+    541c:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5423:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5427:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    542e:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5432:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5438:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    543c:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5440:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    5445:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5449:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x80]
+    5450:	02
+    5451:	c5 fa 11 04 13       	vmovss DWORD PTR [rbx+rdx*1],xmm0
+    5456:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    545d:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5461:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5468:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    546c:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5472:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5476:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    547a:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    547f:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5483:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0xc0]
+    548a:	03
+    548b:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    548f:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5496:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    549a:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    54a1:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    54a5:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    54ab:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    54af:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    54b3:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    54b8:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    54bc:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x100]
+    54c3:	04
+    54c4:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    54c9:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    54d0:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    54d4:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    54d8:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    54df:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    54e3:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    54e9:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    54ed:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    54f1:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    54f6:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    54fa:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x140]
+    5501:	05
+    5502:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    5506:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    550d:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5511:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5518:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    551c:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5522:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5526:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    552a:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    552f:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5533:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x180]
+    553a:	06
+    553b:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    5540:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5547:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    554b:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    554f:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    5556:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    555a:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5560:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    5564:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    5568:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    556d:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    5571:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x1c0]
+    5578:	07
+    5579:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    557d:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    5584:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    5588:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    558f:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    5593:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    5599:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    559d:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    55a1:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    55a6:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    55aa:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+    55b0:	e9 0d fe ff ff       	jmp    53c2 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x412>
+    55b5:	c5 f8 77             	vzeroupper
+    55b8:	e8 00 00 00 00       	call   55bd <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x60d>
+    55bd:	0f 1f 00             	nop    DWORD PTR [rax]
+
+0000000000002bb0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    2bb0:	55                   	push   rbp
+    2bb1:	c5 f9 ef c0          	vpxor  xmm0,xmm0,xmm0
+    2bb5:	48 89 e5             	mov    rbp,rsp
+    2bb8:	41 57                	push   r15
+    2bba:	41 56                	push   r14
+    2bbc:	41 55                	push   r13
+    2bbe:	49 89 cd             	mov    r13,rcx
+    2bc1:	41 54                	push   r12
+    2bc3:	53                   	push   rbx
+    2bc4:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    2bc8:	48 81 ec 80 01 00 00 	sub    rsp,0x180
+    2bcf:	64 4c 8b 34 25 28 00 	mov    r14,QWORD PTR fs:0x28
+    2bd6:	00 00
+    2bd8:	4c 89 b4 24 78 01 00 	mov    QWORD PTR [rsp+0x178],r14
+    2bdf:	00
+    2be0:	4d 89 c6             	mov    r14,r8
+    2be3:	c5 fd 7f 04 24       	vmovdqa YMMWORD PTR [rsp],ymm0
+    2be8:	c5 fd 7f 44 24 20    	vmovdqa YMMWORD PTR [rsp+0x20],ymm0
+    2bee:	c5 fd 7f 44 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm0
+    2bf4:	c5 fd 7f 44 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm0
+    2bfa:	c5 fd 7f 84 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm0
+    2c01:	00 00
+    2c03:	c5 fd 7f 84 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm0
+    2c0a:	00 00
+    2c0c:	c5 fd 7f 84 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm0
+    2c13:	00 00
+    2c15:	c5 fd 7f 84 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm0
+    2c1c:	00 00
+    2c1e:	48 85 d2             	test   rdx,rdx
+    2c21:	0f 84 90 04 00 00    	je     30b7 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x507>
+    2c27:	48 8d 04 bd 00 00 00 	lea    rax,[rdi*4+0x0]
+    2c2e:	00
+    2c2f:	49 89 fa             	mov    r10,rdi
+    2c32:	49 89 f3             	mov    r11,rsi
+    2c35:	49 89 f9             	mov    r9,rdi
+    2c38:	49 29 c2             	sub    r10,rax
+    2c3b:	b8 03 03 03 03       	mov    eax,0x3030303
+    2c40:	48 89 d6             	mov    rsi,rdx
+    2c43:	45 31 c0             	xor    r8d,r8d
+    2c46:	62 72 7d 08 7c c0    	vpbroadcastd xmm8,eax
+    2c4c:	c5 f8 28 f8          	vmovaps xmm7,xmm0
+    2c50:	4c 8d 24 95 00 00 00 	lea    r12,[rdx*4+0x0]
+    2c57:	00
+    2c58:	b8 0f 0f 0f 0f       	mov    eax,0xf0f0f0f
+    2c5d:	62 f2 7d 08 7c f0    	vpbroadcastd xmm6,eax
+    2c63:	62 f1 7c 48 28 d8    	vmovaps zmm3,zmm0
+    2c69:	62 f1 7c 48 28 c8    	vmovaps zmm1,zmm0
+    2c6f:	b8 e0 e0 e0 e0       	mov    eax,0xe0e0e0e0
+    2c74:	62 f1 7c 48 28 d0    	vmovaps zmm2,zmm0
+    2c7a:	62 f2 7d 08 7c e8    	vpbroadcastd xmm5,eax
+    2c80:	e9 ce 03 00 00       	jmp    3053 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x4a3>
+    2c85:	0f 1f 00             	nop    DWORD PTR [rax]
+    2c88:	c5 d9 ef e4          	vpxor  xmm4,xmm4,xmm4
+    2c8c:	49 8d 89 c0 00 00 00 	lea    rcx,[r9+0xc0]
+    2c93:	4b 8d 14 1c          	lea    rdx,[r12+r11*1]
+    2c97:	4c 89 cf             	mov    rdi,r9
+    2c9a:	c5 d9 c4 e0 00       	vpinsrw xmm4,xmm4,eax,0x0
+    2c9f:	49 8d 99 d0 00 00 00 	lea    rbx,[r9+0xd0]
+    2ca6:	4c 89 d8             	mov    rax,r11
+    2ca9:	c4 e2 79 13 e4       	vcvtph2ps xmm4,xmm4
+    2cae:	44 0f be 39          	movsx  r15d,BYTE PTR [rcx]
+    2cb2:	c4 41 7a 6f 8c 8a 80 	vmovdqu xmm9,XMMWORD PTR [r10+rcx*4-0x280]
+    2cb9:	fd ff ff
+    2cbc:	48 83 c7 40          	add    rdi,0x40
+    2cc0:	c5 7a 6f 7f c0       	vmovdqu xmm15,XMMWORD PTR [rdi-0x40]
+    2cc5:	c5 7a 6f 77 d0       	vmovdqu xmm14,XMMWORD PTR [rdi-0x30]
+    2cca:	c4 41 42 2a d7       	vcvtsi2ss xmm10,xmm7,r15d
+    2ccf:	44 0f be 79 01       	movsx  r15d,BYTE PTR [rcx+0x1]
+    2cd4:	62 d1 7d 00 71 d1 02 	vpsrlw xmm16,xmm9,0x2
+    2cdb:	62 51 b5 08 db e0    	vpandq xmm12,xmm9,xmm8
+    2ce1:	c4 c1 19 71 f4 04    	vpsllw xmm12,xmm12,0x4
+    2ce7:	c4 41 79 6f df       	vmovdqa xmm11,xmm15
+    2cec:	62 c1 fd 00 db c0    	vpandq xmm16,xmm16,xmm8
+    2cf2:	62 b1 7d 00 71 f0 04 	vpsllw xmm16,xmm16,0x4
+    2cf9:	c4 c1 01 71 d7 04    	vpsrlw xmm15,xmm15,0x4
+    2cff:	62 53 cd 08 25 dc ea 	vpternlogq xmm11,xmm6,xmm12,0xea
+    2d06:	c5 21 fc dd          	vpaddb xmm11,xmm11,xmm5
+    2d0a:	c4 41 79 6f e6       	vmovdqa xmm12,xmm14
+    2d0f:	c5 2a 59 d4          	vmulss xmm10,xmm10,xmm4
+    2d13:	c4 c1 09 71 d6 04    	vpsrlw xmm14,xmm14,0x4
+    2d19:	62 52 7d 48 21 db    	vpmovsxbd zmm11,xmm11
+    2d1f:	62 51 7c 48 5b db    	vcvtdq2ps zmm11,zmm11
+    2d25:	62 52 7d 48 18 d2    	vbroadcastss zmm10,xmm10
+    2d2b:	62 51 2c 48 59 d3    	vmulps zmm10,zmm10,zmm11
+    2d31:	62 f2 2d 48 b8 00    	vfmadd231ps zmm0,zmm10,ZMMWORD PTR [rax]
+    2d37:	62 f2 2d 48 b8 12    	vfmadd231ps zmm2,zmm10,ZMMWORD PTR [rdx]
+    2d3d:	62 f2 2d 48 b8 0c f0 	vfmadd231ps zmm1,zmm10,ZMMWORD PTR [rax+rsi*8]
+    2d44:	62 72 65 48 98 14 f2 	vfmadd132ps zmm10,zmm3,ZMMWORD PTR [rdx+rsi*8]
+    2d4b:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2d50:	44 0f be 79 02       	movsx  r15d,BYTE PTR [rcx+0x2]
+    2d55:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2d59:	62 51 7c 48 28 da    	vmovaps zmm11,zmm10
+    2d5f:	c4 41 7a 6f 94 8a 90 	vmovdqu xmm10,XMMWORD PTR [r10+rcx*4-0x270]
+    2d66:	fd ff ff
+    2d69:	48 83 c1 08          	add    rcx,0x8
+    2d6d:	62 51 ad 08 db e8    	vpandq xmm13,xmm10,xmm8
+    2d73:	62 d1 75 00 71 d2 02 	vpsrlw xmm17,xmm10,0x2
+    2d7a:	c4 c1 11 71 f5 04    	vpsllw xmm13,xmm13,0x4
+    2d80:	62 c1 f5 00 db c8    	vpandq xmm17,xmm17,xmm8
+    2d86:	62 53 cd 08 25 e5 ea 	vpternlogq xmm12,xmm6,xmm13,0xea
+    2d8d:	c5 7a 6f 6f e0       	vmovdqu xmm13,XMMWORD PTR [rdi-0x20]
+    2d92:	62 b1 75 00 71 f1 04 	vpsllw xmm17,xmm17,0x4
+    2d99:	c5 19 fc e5          	vpaddb xmm12,xmm12,xmm5
+    2d9d:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2da3:	62 52 7d 48 21 e4    	vpmovsxbd zmm12,xmm12
+    2da9:	62 51 7c 48 5b e4    	vcvtdq2ps zmm12,zmm12
+    2daf:	62 d1 64 48 59 dc    	vmulps zmm3,zmm3,zmm12
+    2db5:	c4 41 79 6f e5       	vmovdqa xmm12,xmm13
+    2dba:	62 33 cd 08 25 e0 ea 	vpternlogq xmm12,xmm6,xmm16,0xea
+    2dc1:	c4 c1 11 71 d5 04    	vpsrlw xmm13,xmm13,0x4
+    2dc7:	c5 19 fc e5          	vpaddb xmm12,xmm12,xmm5
+    2dcb:	62 52 7d 48 21 e4    	vpmovsxbd zmm12,xmm12
+    2dd1:	62 51 7c 48 5b e4    	vcvtdq2ps zmm12,zmm12
+    2dd7:	62 72 65 48 b8 5c f2 	vfmadd231ps zmm11,zmm3,ZMMWORD PTR [rdx+rsi*8+0x40]
+    2dde:	01
+    2ddf:	62 f2 65 48 b8 40 01 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x40]
+    2de6:	62 f2 65 48 b8 52 01 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x40]
+    2ded:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x40]
+    2df4:	01
+    2df5:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2dfa:	44 0f be 79 fb       	movsx  r15d,BYTE PTR [rcx-0x5]
+    2dff:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2e03:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2e09:	62 d1 64 48 59 dc    	vmulps zmm3,zmm3,zmm12
+    2e0f:	62 f2 65 48 b8 40 02 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x80]
+    2e16:	62 f2 65 48 b8 52 02 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x80]
+    2e1d:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x80]
+    2e24:	02
+    2e25:	62 f2 25 48 98 5c f2 	vfmadd132ps zmm3,zmm11,ZMMWORD PTR [rdx+rsi*8+0x80]
+    2e2c:	02
+    2e2d:	c5 7a 6f 5f f0       	vmovdqu xmm11,XMMWORD PTR [rdi-0x10]
+    2e32:	62 c1 fd 08 6f c3    	vmovdqa64 xmm16,xmm11
+    2e38:	c4 c1 21 71 d3 04    	vpsrlw xmm11,xmm11,0x4
+    2e3e:	62 a3 cd 08 25 c1 ea 	vpternlogq xmm16,xmm6,xmm17,0xea
+    2e45:	62 71 7c 48 28 e3    	vmovaps zmm12,zmm3
+    2e4b:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2e50:	62 e1 7d 00 fc c5    	vpaddb xmm16,xmm16,xmm5
+    2e56:	44 0f be 79 fc       	movsx  r15d,BYTE PTR [rcx-0x4]
+    2e5b:	62 a2 7d 48 21 c0    	vpmovsxbd zmm16,xmm16
+    2e61:	62 a1 7c 48 5b c0    	vcvtdq2ps zmm16,zmm16
+    2e67:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2e6b:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2e71:	62 b1 64 48 59 d8    	vmulps zmm3,zmm3,zmm16
+    2e77:	62 d1 7d 00 71 d1 04 	vpsrlw xmm16,xmm9,0x4
+    2e7e:	62 c1 fd 00 db c0    	vpandq xmm16,xmm16,xmm8
+    2e84:	c4 c1 31 71 d1 06    	vpsrlw xmm9,xmm9,0x6
+    2e8a:	62 b1 7d 00 71 f0 04 	vpsllw xmm16,xmm16,0x4
+    2e91:	62 51 b5 08 db c8    	vpandq xmm9,xmm9,xmm8
+    2e97:	62 33 cd 08 25 f8 ea 	vpternlogq xmm15,xmm6,xmm16,0xea
+    2e9e:	c4 c1 31 71 f1 04    	vpsllw xmm9,xmm9,0x4
+    2ea4:	c5 01 fc fd          	vpaddb xmm15,xmm15,xmm5
+    2ea8:	62 53 cd 08 25 e9 ea 	vpternlogq xmm13,xmm6,xmm9,0xea
+    2eaf:	62 f2 65 48 b8 40 03 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0xc0]
+    2eb6:	62 f2 65 48 b8 52 03 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0xc0]
+    2ebd:	62 52 7d 48 21 ff    	vpmovsxbd zmm15,xmm15
+    2ec3:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0xc0]
+    2eca:	03
+    2ecb:	62 72 65 48 b8 64 f2 	vfmadd231ps zmm12,zmm3,ZMMWORD PTR [rdx+rsi*8+0xc0]
+    2ed2:	03
+    2ed3:	62 51 7c 48 5b ff    	vcvtdq2ps zmm15,zmm15
+    2ed9:	c5 11 fc ed          	vpaddb xmm13,xmm13,xmm5
+    2edd:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2ee2:	44 0f be 79 fd       	movsx  r15d,BYTE PTR [rcx-0x3]
+    2ee7:	62 52 7d 48 21 ed    	vpmovsxbd zmm13,xmm13
+    2eed:	62 51 7c 48 5b ed    	vcvtdq2ps zmm13,zmm13
+    2ef3:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2ef7:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2efd:	62 d1 64 48 59 df    	vmulps zmm3,zmm3,zmm15
+    2f03:	c4 c1 01 71 d2 04    	vpsrlw xmm15,xmm10,0x4
+    2f09:	62 51 85 08 db f8    	vpandq xmm15,xmm15,xmm8
+    2f0f:	c4 c1 29 71 d2 06    	vpsrlw xmm10,xmm10,0x6
+    2f15:	c4 c1 01 71 f7 04    	vpsllw xmm15,xmm15,0x4
+    2f1b:	62 51 ad 08 db d0    	vpandq xmm10,xmm10,xmm8
+    2f21:	62 53 cd 08 25 f7 ea 	vpternlogq xmm14,xmm6,xmm15,0xea
+    2f28:	c4 c1 29 71 f2 04    	vpsllw xmm10,xmm10,0x4
+    2f2e:	c5 09 fc f5          	vpaddb xmm14,xmm14,xmm5
+    2f32:	62 53 cd 08 25 da ea 	vpternlogq xmm11,xmm6,xmm10,0xea
+    2f39:	62 f2 65 48 b8 52 04 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x100]
+    2f40:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x100]
+    2f47:	04
+    2f48:	62 52 7d 48 21 f6    	vpmovsxbd zmm14,xmm14
+    2f4e:	62 72 65 48 b8 64 f2 	vfmadd231ps zmm12,zmm3,ZMMWORD PTR [rdx+rsi*8+0x100]
+    2f55:	04
+    2f56:	62 f2 65 48 b8 40 04 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x100]
+    2f5d:	62 51 7c 48 5b f6    	vcvtdq2ps zmm14,zmm14
+    2f63:	c5 21 fc dd          	vpaddb xmm11,xmm11,xmm5
+    2f67:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2f6c:	62 52 7d 48 21 db    	vpmovsxbd zmm11,xmm11
+    2f72:	62 51 7c 48 5b db    	vcvtdq2ps zmm11,zmm11
+    2f78:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2f7c:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2f82:	62 d1 64 48 59 de    	vmulps zmm3,zmm3,zmm14
+    2f88:	62 f2 65 48 b8 40 05 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x140]
+    2f8f:	44 0f be 79 fe       	movsx  r15d,BYTE PTR [rcx-0x2]
+    2f94:	62 f2 65 48 b8 52 05 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x140]
+    2f9b:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x140]
+    2fa2:	05
+    2fa3:	62 72 65 48 b8 64 f2 	vfmadd231ps zmm12,zmm3,ZMMWORD PTR [rdx+rsi*8+0x140]
+    2faa:	05
+    2fab:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2fb0:	44 0f be 79 ff       	movsx  r15d,BYTE PTR [rcx-0x1]
+    2fb5:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2fb9:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2fbf:	62 d1 64 48 59 dd    	vmulps zmm3,zmm3,zmm13
+    2fc5:	62 f2 65 48 b8 40 06 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x180]
+    2fcc:	62 f2 65 48 b8 52 06 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x180]
+    2fd3:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x180]
+    2fda:	06
+    2fdb:	62 f2 1d 48 98 5c f2 	vfmadd132ps zmm3,zmm12,ZMMWORD PTR [rdx+rsi*8+0x180]
+    2fe2:	06
+    2fe3:	62 71 7c 48 28 cb    	vmovaps zmm9,zmm3
+    2fe9:	c4 c1 42 2a df       	vcvtsi2ss xmm3,xmm7,r15d
+    2fee:	c5 e2 59 dc          	vmulss xmm3,xmm3,xmm4
+    2ff2:	62 f2 7d 48 18 db    	vbroadcastss zmm3,xmm3
+    2ff8:	62 d1 64 48 59 db    	vmulps zmm3,zmm3,zmm11
+    2ffe:	62 f2 65 48 b8 40 07 	vfmadd231ps zmm0,zmm3,ZMMWORD PTR [rax+0x1c0]
+    3005:	62 f2 65 48 b8 52 07 	vfmadd231ps zmm2,zmm3,ZMMWORD PTR [rdx+0x1c0]
+    300c:	62 f2 65 48 b8 4c f0 	vfmadd231ps zmm1,zmm3,ZMMWORD PTR [rax+rsi*8+0x1c0]
+    3013:	07
+    3014:	62 f2 35 48 98 5c f2 	vfmadd132ps zmm3,zmm9,ZMMWORD PTR [rdx+rsi*8+0x1c0]
+    301b:	07
+    301c:	48 05 00 02 00 00    	add    rax,0x200
+    3022:	48 81 c2 00 02 00 00 	add    rdx,0x200
+    3029:	48 39 cb             	cmp    rbx,rcx
+    302c:	0f 85 7c fc ff ff    	jne    2cae <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xfe>
+    3032:	49 81 c0 00 01 00 00 	add    r8,0x100
+    3039:	49 81 c1 d2 00 00 00 	add    r9,0xd2
+    3040:	49 81 c3 00 04 00 00 	add    r11,0x400
+    3047:	49 81 ea 76 02 00 00 	sub    r10,0x276
+    304e:	49 39 f0             	cmp    r8,rsi
+    3051:	73 45                	jae    3098 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x4e8>
+    3053:	41 0f b7 81 d0 00 00 	movzx  eax,WORD PTR [r9+0xd0]
+    305a:	00
+    305b:	89 c2                	mov    edx,eax
+    305d:	f7 d2                	not    edx
+    305f:	80 e6 7c             	and    dh,0x7c
+    3062:	0f 85 20 fc ff ff    	jne    2c88 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xd8>
+    3068:	31 c0                	xor    eax,eax
+    306a:	48 8b 94 24 78 01 00 	mov    rdx,QWORD PTR [rsp+0x178]
+    3071:	00
+    3072:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    3079:	00 00
+    307b:	0f 85 f2 01 00 00    	jne    3273 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x6c3>
+    3081:	c5 f8 77             	vzeroupper
+    3084:	48 8d 65 d8          	lea    rsp,[rbp-0x28]
+    3088:	5b                   	pop    rbx
+    3089:	41 5c                	pop    r12
+    308b:	41 5d                	pop    r13
+    308d:	41 5e                	pop    r14
+    308f:	41 5f                	pop    r15
+    3091:	5d                   	pop    rbp
+    3092:	c3                   	ret
+    3093:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    3098:	62 f1 7c 48 29 04 24 	vmovaps ZMMWORD PTR [rsp],zmm0
+    309f:	62 f1 7c 48 29 54 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm2
+    30a6:	01
+    30a7:	62 f1 7c 48 29 4c 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm1
+    30ae:	02
+    30af:	62 f1 7c 48 29 5c 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm3
+    30b6:	03
+    30b7:	62 f1 fd 48 28 04 24 	vmovapd zmm0,ZMMWORD PTR [rsp]
+    30be:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    30c5:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    30c9:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    30d0:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    30d4:	49 83 fe 01          	cmp    r14,0x1
+    30d8:	0f 85 c2 00 00 00    	jne    31a0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x5f0>
+    30de:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    30e4:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    30e8:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    30ef:	01
+    30f0:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    30f7:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    30fb:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    3102:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    3106:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    310c:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    3110:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    3117:	02
+    3118:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    311f:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    3123:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    312a:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    312e:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    3134:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    3138:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    313f:	03
+    3140:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    3147:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    314b:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    3152:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    3156:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    315c:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    3160:	c5 d8 c6 c4 55       	vshufps xmm0,xmm4,xmm4,0x55
+    3165:	c5 fa 58 c4          	vaddss xmm0,xmm0,xmm4
+    3169:	c5 e0 c6 e3 55       	vshufps xmm4,xmm3,xmm3,0x55
+    316e:	c5 da 58 e3          	vaddss xmm4,xmm4,xmm3
+    3172:	c5 e8 c6 da 55       	vshufps xmm3,xmm2,xmm2,0x55
+    3177:	c5 e2 58 d2          	vaddss xmm2,xmm3,xmm2
+    317b:	c5 f0 c6 d9 55       	vshufps xmm3,xmm1,xmm1,0x55
+    3180:	c5 e2 58 c9          	vaddss xmm1,xmm3,xmm1
+    3184:	c5 f8 14 c4          	vunpcklps xmm0,xmm0,xmm4
+    3188:	c5 e8 14 c9          	vunpcklps xmm1,xmm2,xmm1
+    318c:	c5 f8 16 c1          	vmovlhps xmm0,xmm0,xmm1
+    3190:	c4 c1 78 11 45 00    	vmovups XMMWORD PTR [r13+0x0],xmm0
+    3196:	b8 01 00 00 00       	mov    eax,0x1
+    319b:	e9 ca fe ff ff       	jmp    306a <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x4ba>
+    31a0:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    31a6:	4a 8d 14 b5 00 00 00 	lea    rdx,[r14*4+0x0]
+    31ad:	00
+    31ae:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    31b2:	49 8d 44 55 00       	lea    rax,[r13+rdx*2+0x0]
+    31b7:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    31bc:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    31c0:	c4 c1 7a 11 45 00    	vmovss DWORD PTR [r13+0x0],xmm0
+    31c6:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    31cd:	01
+    31ce:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    31d5:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    31d9:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    31e0:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    31e4:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    31ea:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    31ee:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    31f3:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    31f7:	c4 c1 7a 11 44 15 00 	vmovss DWORD PTR [r13+rdx*1+0x0],xmm0
+    31fe:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    3205:	02
+    3206:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    320d:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    3211:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    3218:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    321c:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    3222:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    3226:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    322b:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    322f:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0xc0]
+    3236:	03
+    3237:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    323b:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    3242:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    3246:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    324d:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    3251:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    3257:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    325b:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    325f:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    3264:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    3268:	c4 a1 7a 11 04 b0    	vmovss DWORD PTR [rax+r14*4],xmm0
+    326e:	e9 23 ff ff ff       	jmp    3196 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x5e6>
+    3273:	c5 f8 77             	vzeroupper
+    3276:	e8 00 00 00 00       	call   327b <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x6cb>
+    327b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+
+0000000000006e60 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)>:
+    6e60:	55                   	push   rbp
+    6e61:	c4 41 21 ef db       	vpxor  xmm11,xmm11,xmm11
+    6e66:	48 89 e5             	mov    rbp,rsp
+    6e69:	41 57                	push   r15
+    6e6b:	41 56                	push   r14
+    6e6d:	41 55                	push   r13
+    6e6f:	41 54                	push   r12
+    6e71:	53                   	push   rbx
+    6e72:	48 83 e4 c0          	and    rsp,0xffffffffffffffc0
+    6e76:	48 81 ec c0 02 00 00 	sub    rsp,0x2c0
+    6e7d:	48 89 54 24 38       	mov    QWORD PTR [rsp+0x38],rdx
+    6e82:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+    6e89:	00 00
+    6e8b:	48 89 84 24 b8 02 00 	mov    QWORD PTR [rsp+0x2b8],rax
+    6e92:	00
+    6e93:	31 c0                	xor    eax,eax
+    6e95:	c5 7d 7f 5c 24 40    	vmovdqa YMMWORD PTR [rsp+0x40],ymm11
+    6e9b:	c5 7d 7f 5c 24 60    	vmovdqa YMMWORD PTR [rsp+0x60],ymm11
+    6ea1:	c5 7d 7f 9c 24 80 00 	vmovdqa YMMWORD PTR [rsp+0x80],ymm11
+    6ea8:	00 00
+    6eaa:	c5 7d 7f 9c 24 a0 00 	vmovdqa YMMWORD PTR [rsp+0xa0],ymm11
+    6eb1:	00 00
+    6eb3:	c5 7d 7f 9c 24 c0 00 	vmovdqa YMMWORD PTR [rsp+0xc0],ymm11
+    6eba:	00 00
+    6ebc:	c5 7d 7f 9c 24 e0 00 	vmovdqa YMMWORD PTR [rsp+0xe0],ymm11
+    6ec3:	00 00
+    6ec5:	c5 7d 7f 9c 24 00 01 	vmovdqa YMMWORD PTR [rsp+0x100],ymm11
+    6ecc:	00 00
+    6ece:	c5 7d 7f 9c 24 20 01 	vmovdqa YMMWORD PTR [rsp+0x120],ymm11
+    6ed5:	00 00
+    6ed7:	c5 7d 7f 9c 24 40 01 	vmovdqa YMMWORD PTR [rsp+0x140],ymm11
+    6ede:	00 00
+    6ee0:	c5 7d 7f 9c 24 60 01 	vmovdqa YMMWORD PTR [rsp+0x160],ymm11
+    6ee7:	00 00
+    6ee9:	c5 7d 7f 9c 24 80 01 	vmovdqa YMMWORD PTR [rsp+0x180],ymm11
+    6ef0:	00 00
+    6ef2:	c5 7d 7f 9c 24 a0 01 	vmovdqa YMMWORD PTR [rsp+0x1a0],ymm11
+    6ef9:	00 00
+    6efb:	c5 7d 7f 9c 24 c0 01 	vmovdqa YMMWORD PTR [rsp+0x1c0],ymm11
+    6f02:	00 00
+    6f04:	c5 7d 7f 9c 24 e0 01 	vmovdqa YMMWORD PTR [rsp+0x1e0],ymm11
+    6f0b:	00 00
+    6f0d:	c5 7d 7f 9c 24 00 02 	vmovdqa YMMWORD PTR [rsp+0x200],ymm11
+    6f14:	00 00
+    6f16:	c5 7d 7f 9c 24 20 02 	vmovdqa YMMWORD PTR [rsp+0x220],ymm11
+    6f1d:	00 00
+    6f1f:	48 85 d2             	test   rdx,rdx
+    6f22:	0f 84 12 06 00 00    	je     753a <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x6da>
+    6f28:	48 8d 04 bd 00 00 00 	lea    rax,[rdi*4+0x0]
+    6f2f:	00
+    6f30:	49 89 fb             	mov    r11,rdi
+    6f33:	48 8d 1c 95 00 00 00 	lea    rbx,[rdx*4+0x0]
+    6f3a:	00
+    6f3b:	48 89 4c 24 28       	mov    QWORD PTR [rsp+0x28],rcx
+    6f40:	4c 8d 24 d6          	lea    r12,[rsi+rdx*8]
+    6f44:	49 29 c3             	sub    r11,rax
+    6f47:	48 89 d0             	mov    rax,rdx
+    6f4a:	ba 03 03 03 03       	mov    edx,0x3030303
+    6f4f:	62 f2 7d 08 7c ea    	vpbroadcastd xmm5,edx
+    6f55:	ba 0f 0f 0f 0f       	mov    edx,0xf0f0f0f
+    6f5a:	48 89 5c 24 30       	mov    QWORD PTR [rsp+0x30],rbx
+    6f5f:	49 89 fa             	mov    r10,rdi
+    6f62:	62 f2 7d 08 7c e2    	vpbroadcastd xmm4,edx
+    6f68:	ba e0 e0 e0 e0       	mov    edx,0xe0e0e0e0
+    6f6d:	4c 89 44 24 20       	mov    QWORD PTR [rsp+0x20],r8
+    6f72:	c5 78 29 de          	vmovaps xmm6,xmm11
+    6f76:	48 89 f3             	mov    rbx,rsi
+    6f79:	48 c1 e0 04          	shl    rax,0x4
+    6f7d:	62 d1 7c 48 28 c3    	vmovaps zmm0,zmm11
+    6f83:	62 c1 7c 48 28 c3    	vmovaps zmm16,zmm11
+    6f89:	62 c1 7c 48 28 d3    	vmovaps zmm18,zmm11
+    6f8f:	62 c1 7c 48 28 e3    	vmovaps zmm20,zmm11
+    6f95:	62 51 7c 48 28 eb    	vmovaps zmm13,zmm11
+    6f9b:	45 31 f6             	xor    r14d,r14d
+    6f9e:	62 51 7c 48 28 f3    	vmovaps zmm14,zmm11
+    6fa4:	62 51 7c 48 28 fb    	vmovaps zmm15,zmm11
+    6faa:	62 f2 7d 08 7c da    	vpbroadcastd xmm3,edx
+    6fb0:	e9 f9 04 00 00       	jmp    74ae <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x64e>
+    6fb5:	0f 1f 00             	nop    DWORD PTR [rax]
+    6fb8:	48 8b 74 24 30       	mov    rsi,QWORD PTR [rsp+0x30]
+    6fbd:	c5 e9 ef d2          	vpxor  xmm2,xmm2,xmm2
+    6fc1:	4d 8d 82 c0 00 00 00 	lea    r8,[r10+0xc0]
+    6fc8:	4c 89 e1             	mov    rcx,r12
+    6fcb:	c5 e9 c4 d2 00       	vpinsrw xmm2,xmm2,edx,0x0
+    6fd0:	4d 89 d1             	mov    r9,r10
+    6fd3:	4d 8d ba d0 00 00 00 	lea    r15,[r10+0xd0]
+    6fda:	48 89 da             	mov    rdx,rbx
+    6fdd:	48 8d 3c 1e          	lea    rdi,[rsi+rbx*1]
+    6fe1:	4c 01 e6             	add    rsi,r12
+    6fe4:	c4 e2 79 13 d2       	vcvtph2ps xmm2,xmm2
+    6fe9:	45 0f be 28          	movsx  r13d,BYTE PTR [r8]
+    6fed:	c4 01 7a 6f 84 83 80 	vmovdqu xmm8,XMMWORD PTR [r11+r8*4-0x280]
+    6ff4:	fd ff ff
+    6ff7:	49 83 c1 40          	add    r9,0x40
+    6ffb:	48 81 c2 00 02 00 00 	add    rdx,0x200
+    7002:	c4 41 7a 6f 61 c0    	vmovdqu xmm12,XMMWORD PTR [r9-0x40]
+    7008:	48 81 c7 00 02 00 00 	add    rdi,0x200
+    700f:	48 81 c6 00 02 00 00 	add    rsi,0x200
+    7016:	c4 c1 4a 2a cd       	vcvtsi2ss xmm1,xmm6,r13d
+    701b:	45 0f be 68 01       	movsx  r13d,BYTE PTR [r8+0x1]
+    7020:	62 d1 55 00 71 d0 02 	vpsrlw xmm21,xmm8,0x2
+    7027:	62 71 bd 08 db cd    	vpandq xmm9,xmm8,xmm5
+    702d:	c4 c1 31 71 f1 04    	vpsllw xmm9,xmm9,0x4
+    7033:	c5 79 7f e7          	vmovdqa xmm7,xmm12
+    7037:	62 e1 d5 00 db ed    	vpandq xmm21,xmm21,xmm5
+    703d:	62 d3 dd 08 25 f9 ea 	vpternlogq xmm7,xmm4,xmm9,0xea
+    7044:	62 b1 55 00 71 f5 04 	vpsllw xmm21,xmm21,0x4
+    704b:	c5 c1 fc fb          	vpaddb xmm7,xmm7,xmm3
+    704f:	c5 f2 59 ca          	vmulss xmm1,xmm1,xmm2
+    7053:	62 f2 7d 48 21 ff    	vpmovsxbd zmm7,xmm7
+    7059:	62 f1 7c 48 5b ff    	vcvtdq2ps zmm7,zmm7
+    705f:	62 f2 7d 48 18 c9    	vbroadcastss zmm1,xmm1
+    7065:	62 f1 74 48 59 cf    	vmulps zmm1,zmm1,zmm7
+    706b:	c4 81 7a 6f bc 83 90 	vmovdqu xmm7,XMMWORD PTR [r11+r8*4-0x270]
+    7072:	fd ff ff
+    7075:	49 83 c0 08          	add    r8,0x8
+    7079:	62 71 c5 08 db d5    	vpandq xmm10,xmm7,xmm5
+    707f:	c4 c1 29 71 f2 04    	vpsllw xmm10,xmm10,0x4
+    7085:	62 72 75 48 b8 5a f8 	vfmadd231ps zmm11,zmm1,ZMMWORD PTR [rdx-0x200]
+    708c:	62 72 75 48 b8 31    	vfmadd231ps zmm14,zmm1,ZMMWORD PTR [rcx]
+    7092:	62 e2 75 48 b8 04 01 	vfmadd231ps zmm16,zmm1,ZMMWORD PTR [rcx+rax*1]
+    7099:	62 72 75 48 b8 7f f8 	vfmadd231ps zmm15,zmm1,ZMMWORD PTR [rdi-0x200]
+    70a0:	62 72 75 48 b8 6e f8 	vfmadd231ps zmm13,zmm1,ZMMWORD PTR [rsi-0x200]
+    70a7:	62 e2 75 48 b8 64 02 	vfmadd231ps zmm20,zmm1,ZMMWORD PTR [rdx+rax*1-0x200]
+    70ae:	f8
+    70af:	62 e2 75 48 b8 54 07 	vfmadd231ps zmm18,zmm1,ZMMWORD PTR [rdi+rax*1-0x200]
+    70b6:	f8
+    70b7:	62 f2 75 48 b8 44 06 	vfmadd231ps zmm0,zmm1,ZMMWORD PTR [rsi+rax*1-0x200]
+    70be:	f8
+    70bf:	c4 c1 4a 2a cd       	vcvtsi2ss xmm1,xmm6,r13d
+    70c4:	45 0f be 68 fa       	movsx  r13d,BYTE PTR [r8-0x6]
+    70c9:	62 c1 7c 48 28 cb    	vmovaps zmm17,zmm11
+    70cf:	c4 41 7a 6f 59 d0    	vmovdqu xmm11,XMMWORD PTR [r9-0x30]
+    70d5:	c4 41 79 6f cb       	vmovdqa xmm9,xmm11
+    70da:	c4 c1 21 71 d3 04    	vpsrlw xmm11,xmm11,0x4
+    70e0:	c5 f2 59 ca          	vmulss xmm1,xmm1,xmm2
+    70e4:	62 53 dd 08 25 ca ea 	vpternlogq xmm9,xmm4,xmm10,0xea
+    70eb:	c4 41 7a 6f 51 e0    	vmovdqu xmm10,XMMWORD PTR [r9-0x20]
+    70f1:	c5 31 fc cb          	vpaddb xmm9,xmm9,xmm3
+    70f5:	62 52 7d 48 21 c9    	vpmovsxbd zmm9,xmm9
+    70fb:	62 51 7c 48 5b c9    	vcvtdq2ps zmm9,zmm9
+    7101:	62 f2 7d 48 18 c9    	vbroadcastss zmm1,xmm1
+    7107:	62 d1 74 48 59 c9    	vmulps zmm1,zmm1,zmm9
+    710d:	c4 41 79 6f ca       	vmovdqa xmm9,xmm10
+    7112:	62 33 dd 08 25 cd ea 	vpternlogq xmm9,xmm4,xmm21,0xea
+    7119:	62 f1 55 00 71 d7 02 	vpsrlw xmm21,xmm7,0x2
+    7120:	c5 31 fc cb          	vpaddb xmm9,xmm9,xmm3
+    7124:	c4 c1 29 71 d2 04    	vpsrlw xmm10,xmm10,0x4
+    712a:	62 e1 d5 00 db ed    	vpandq xmm21,xmm21,xmm5
+    7130:	62 52 7d 48 21 c9    	vpmovsxbd zmm9,xmm9
+    7136:	62 b1 55 00 71 f5 04 	vpsllw xmm21,xmm21,0x4
+    713d:	62 51 7c 48 5b c9    	vcvtdq2ps zmm9,zmm9
+    7143:	62 72 75 48 b8 71 01 	vfmadd231ps zmm14,zmm1,ZMMWORD PTR [rcx+0x40]
+    714a:	62 e2 75 48 b8 44 08 	vfmadd231ps zmm16,zmm1,ZMMWORD PTR [rax+rcx*1+0x40]
+    7151:	01
+    7152:	62 e2 75 48 b8 4a f9 	vfmadd231ps zmm17,zmm1,ZMMWORD PTR [rdx-0x1c0]
+    7159:	62 72 75 48 b8 7f f9 	vfmadd231ps zmm15,zmm1,ZMMWORD PTR [rdi-0x1c0]
+    7160:	62 72 75 48 b8 6e f9 	vfmadd231ps zmm13,zmm1,ZMMWORD PTR [rsi-0x1c0]
+    7167:	62 e2 75 48 b8 64 02 	vfmadd231ps zmm20,zmm1,ZMMWORD PTR [rdx+rax*1-0x1c0]
+    716e:	f9
+    716f:	62 e2 75 48 b8 54 07 	vfmadd231ps zmm18,zmm1,ZMMWORD PTR [rdi+rax*1-0x1c0]
+    7176:	f9
+    7177:	62 f2 75 48 b8 44 06 	vfmadd231ps zmm0,zmm1,ZMMWORD PTR [rsi+rax*1-0x1c0]
+    717e:	f9
+    717f:	c4 c1 4a 2a cd       	vcvtsi2ss xmm1,xmm6,r13d
+    7184:	c5 f2 59 ca          	vmulss xmm1,xmm1,xmm2
+    7188:	62 f2 7d 48 18 c9    	vbroadcastss zmm1,xmm1
+    718e:	62 d1 74 48 59 c9    	vmulps zmm1,zmm1,zmm9
+    7194:	62 e2 75 48 b8 54 07 	vfmadd231ps zmm18,zmm1,ZMMWORD PTR [rdi+rax*1-0x180]
+    719b:	fa
+    719c:	62 f2 75 48 b8 44 06 	vfmadd231ps zmm0,zmm1,ZMMWORD PTR [rsi+rax*1-0x180]
+    71a3:	fa
+    71a4:	62 72 75 48 b8 71 02 	vfmadd231ps zmm14,zmm1,ZMMWORD PTR [rcx+0x80]
+    71ab:	62 e2 75 48 b8 44 08 	vfmadd231ps zmm16,zmm1,ZMMWORD PTR [rax+rcx*1+0x80]
+    71b2:	02
+    71b3:	62 e2 75 48 b8 4a fa 	vfmadd231ps zmm17,zmm1,ZMMWORD PTR [rdx-0x180]
+    71ba:	62 72 75 48 b8 7f fa 	vfmadd231ps zmm15,zmm1,ZMMWORD PTR [rdi-0x180]
+    71c1:	62 72 75 48 b8 6e fa 	vfmadd231ps zmm13,zmm1,ZMMWORD PTR [rsi-0x180]
+    71c8:	62 e2 75 48 b8 64 02 	vfmadd231ps zmm20,zmm1,ZMMWORD PTR [rdx+rax*1-0x180]
+    71cf:	fa
+    71d0:	45 0f be 68 fb       	movsx  r13d,BYTE PTR [r8-0x5]
+    71d5:	c4 41 7a 6f 49 f0    	vmovdqu xmm9,XMMWORD PTR [r9-0x10]
+    71db:	c4 c1 4a 2a cd       	vcvtsi2ss xmm1,xmm6,r13d
+    71e0:	62 c1 fd 08 6f d9    	vmovdqa64 xmm19,xmm9
+    71e6:	45 0f be 68 fc       	movsx  r13d,BYTE PTR [r8-0x4]
+    71eb:	62 a3 dd 08 25 dd ea 	vpternlogq xmm19,xmm4,xmm21,0xea
+    71f2:	c4 c1 31 71 d1 04    	vpsrlw xmm9,xmm9,0x4
+    71f8:	62 e1 65 00 fc db    	vpaddb xmm19,xmm19,xmm3
+    71fe:	62 a2 7d 48 21 db    	vpmovsxbd zmm19,xmm19
+    7204:	c5 f2 59 ca          	vmulss xmm1,xmm1,xmm2
+    7208:	62 a1 7c 48 5b db    	vcvtdq2ps zmm19,zmm19
+    720e:	62 f2 7d 48 18 c9    	vbroadcastss zmm1,xmm1
+    7214:	62 b1 74 48 59 cb    	vmulps zmm1,zmm1,zmm19
+    721a:	62 a1 7c 48 28 da    	vmovaps zmm19,zmm18
+    7220:	62 d1 6d 00 71 d4 04 	vpsrlw xmm18,xmm12,0x4
+    7227:	c4 c1 19 71 d0 04    	vpsrlw xmm12,xmm8,0x4
+    722d:	62 71 9d 08 db e5    	vpandq xmm12,xmm12,xmm5
+    7233:	c4 c1 39 71 d0 06    	vpsrlw xmm8,xmm8,0x6
+    7239:	c4 c1 19 71 f4 04    	vpsllw xmm12,xmm12,0x4
+    723f:	62 71 bd 08 db c5    	vpandq xmm8,xmm8,xmm5
+    7245:	62 c3 dd 08 25 d4 ea 	vpternlogq xmm18,xmm4,xmm12,0xea
+    724c:	c4 c1 39 71 f0 04    	vpsllw xmm8,xmm8,0x4
+    7252:	62 e2 75 48 b8 64 02 	vfmadd231ps zmm20,zmm1,ZMMWORD PTR [rdx+rax*1-0x140]
+    7259:	fb
+    725a:	62 72 75 48 b8 71 03 	vfmadd231ps zmm14,zmm1,ZMMWORD PTR [rcx+0xc0]
+    7261:	62 e1 6d 00 fc d3    	vpaddb xmm18,xmm18,xmm3
+    7267:	62 e2 75 48 b8 44 08 	vfmadd231ps zmm16,zmm1,ZMMWORD PTR [rax+rcx*1+0xc0]
+    726e:	03
+    726f:	62 e2 75 48 b8 4a fb 	vfmadd231ps zmm17,zmm1,ZMMWORD PTR [rdx-0x140]
+    7276:	62 a2 7d 48 21 d2    	vpmovsxbd zmm18,xmm18
+    727c:	62 72 75 48 b8 7f fb 	vfmadd231ps zmm15,zmm1,ZMMWORD PTR [rdi-0x140]
+    7283:	62 72 75 48 b8 6e fb 	vfmadd231ps zmm13,zmm1,ZMMWORD PTR [rsi-0x140]
+    728a:	62 a1 7c 48 5b d2    	vcvtdq2ps zmm18,zmm18
+    7290:	62 53 dd 08 25 d0 ea 	vpternlogq xmm10,xmm4,xmm8,0xea
+    7297:	62 e2 75 48 b8 5c 07 	vfmadd231ps zmm19,zmm1,ZMMWORD PTR [rdi+rax*1-0x140]
+    729e:	fb
+    729f:	62 f2 7d 48 98 4c 06 	vfmadd132ps zmm1,zmm0,ZMMWORD PTR [rsi+rax*1-0x140]
+    72a6:	fb
+    72a7:	c5 29 fc d3          	vpaddb xmm10,xmm10,xmm3
+    72ab:	c4 c1 4a 2a c5       	vcvtsi2ss xmm0,xmm6,r13d
+    72b0:	45 0f be 68 fd       	movsx  r13d,BYTE PTR [r8-0x3]
+    72b5:	62 52 7d 48 21 d2    	vpmovsxbd zmm10,xmm10
+    72bb:	62 31 7c 48 28 e4    	vmovaps zmm12,zmm20
+    72c1:	62 51 7c 48 5b d2    	vcvtdq2ps zmm10,zmm10
+    72c7:	c5 fa 59 c2          	vmulss xmm0,xmm0,xmm2
+    72cb:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    72d1:	62 b1 7c 48 59 c2    	vmulps zmm0,zmm0,zmm18
+    72d7:	62 e2 7d 48 b8 5c 07 	vfmadd231ps zmm19,zmm0,ZMMWORD PTR [rdi+rax*1-0x100]
+    72de:	fc
+    72df:	62 72 7d 48 b8 71 04 	vfmadd231ps zmm14,zmm0,ZMMWORD PTR [rcx+0x100]
+    72e6:	62 e2 7d 48 b8 44 08 	vfmadd231ps zmm16,zmm0,ZMMWORD PTR [rax+rcx*1+0x100]
+    72ed:	04
+    72ee:	62 e2 7d 48 b8 4a fc 	vfmadd231ps zmm17,zmm0,ZMMWORD PTR [rdx-0x100]
+    72f5:	62 72 7d 48 b8 7f fc 	vfmadd231ps zmm15,zmm0,ZMMWORD PTR [rdi-0x100]
+    72fc:	62 72 7d 48 b8 6e fc 	vfmadd231ps zmm13,zmm0,ZMMWORD PTR [rsi-0x100]
+    7303:	62 72 7d 48 b8 64 02 	vfmadd231ps zmm12,zmm0,ZMMWORD PTR [rdx+rax*1-0x100]
+    730a:	fc
+    730b:	62 f2 7d 48 b8 4c 06 	vfmadd231ps zmm1,zmm0,ZMMWORD PTR [rsi+rax*1-0x100]
+    7312:	fc
+    7313:	c4 c1 4a 2a c5       	vcvtsi2ss xmm0,xmm6,r13d
+    7318:	45 0f be 68 fe       	movsx  r13d,BYTE PTR [r8-0x2]
+    731d:	62 a1 7c 48 28 d3    	vmovaps zmm18,zmm19
+    7323:	62 f1 65 00 71 d7 04 	vpsrlw xmm19,xmm7,0x4
+    732a:	62 e1 e5 00 db dd    	vpandq xmm19,xmm19,xmm5
+    7330:	c5 c1 71 d7 06       	vpsrlw xmm7,xmm7,0x6
+    7335:	62 b1 65 00 71 f3 04 	vpsllw xmm19,xmm19,0x4
+    733c:	62 f1 c5 08 db fd    	vpandq xmm7,xmm7,xmm5
+    7342:	c5 fa 59 c2          	vmulss xmm0,xmm0,xmm2
+    7346:	c5 c1 71 f7 04       	vpsllw xmm7,xmm7,0x4
+    734b:	62 33 dd 08 25 db ea 	vpternlogq xmm11,xmm4,xmm19,0xea
+    7352:	c5 21 fc db          	vpaddb xmm11,xmm11,xmm3
+    7356:	62 73 dd 08 25 cf ea 	vpternlogq xmm9,xmm4,xmm7,0xea
+    735d:	62 52 7d 48 21 db    	vpmovsxbd zmm11,xmm11
+    7363:	c5 31 fc cb          	vpaddb xmm9,xmm9,xmm3
+    7367:	62 51 7c 48 5b db    	vcvtdq2ps zmm11,zmm11
+    736d:	62 52 7d 48 21 c9    	vpmovsxbd zmm9,xmm9
+    7373:	62 51 7c 48 5b c9    	vcvtdq2ps zmm9,zmm9
+    7379:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    737f:	62 d1 7c 48 59 c3    	vmulps zmm0,zmm0,zmm11
+    7385:	62 31 7c 48 28 d9    	vmovaps zmm11,zmm17
+    738b:	62 72 7d 48 b8 71 05 	vfmadd231ps zmm14,zmm0,ZMMWORD PTR [rcx+0x140]
+    7392:	62 e2 7d 48 b8 44 08 	vfmadd231ps zmm16,zmm0,ZMMWORD PTR [rax+rcx*1+0x140]
+    7399:	05
+    739a:	62 72 7d 48 b8 5a fd 	vfmadd231ps zmm11,zmm0,ZMMWORD PTR [rdx-0xc0]
+    73a1:	62 72 7d 48 b8 7f fd 	vfmadd231ps zmm15,zmm0,ZMMWORD PTR [rdi-0xc0]
+    73a8:	62 72 7d 48 b8 64 02 	vfmadd231ps zmm12,zmm0,ZMMWORD PTR [rdx+rax*1-0xc0]
+    73af:	fd
+    73b0:	62 e2 7d 48 b8 54 07 	vfmadd231ps zmm18,zmm0,ZMMWORD PTR [rdi+rax*1-0xc0]
+    73b7:	fd
+    73b8:	62 f2 7d 48 b8 4c 06 	vfmadd231ps zmm1,zmm0,ZMMWORD PTR [rsi+rax*1-0xc0]
+    73bf:	fd
+    73c0:	62 72 7d 48 b8 6e fd 	vfmadd231ps zmm13,zmm0,ZMMWORD PTR [rsi-0xc0]
+    73c7:	c4 c1 4a 2a c5       	vcvtsi2ss xmm0,xmm6,r13d
+    73cc:	c5 fa 59 c2          	vmulss xmm0,xmm0,xmm2
+    73d0:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    73d6:	62 d1 7c 48 59 c2    	vmulps zmm0,zmm0,zmm10
+    73dc:	62 72 7d 48 b8 71 06 	vfmadd231ps zmm14,zmm0,ZMMWORD PTR [rcx+0x180]
+    73e3:	62 72 7d 48 b8 5a fe 	vfmadd231ps zmm11,zmm0,ZMMWORD PTR [rdx-0x80]
+    73ea:	62 72 7d 48 b8 7f fe 	vfmadd231ps zmm15,zmm0,ZMMWORD PTR [rdi-0x80]
+    73f1:	62 72 7d 48 b8 6e fe 	vfmadd231ps zmm13,zmm0,ZMMWORD PTR [rsi-0x80]
+    73f8:	45 0f be 68 ff       	movsx  r13d,BYTE PTR [r8-0x1]
+    73fd:	62 e2 7d 48 b8 44 08 	vfmadd231ps zmm16,zmm0,ZMMWORD PTR [rax+rcx*1+0x180]
+    7404:	06
+    7405:	62 72 7d 48 b8 64 02 	vfmadd231ps zmm12,zmm0,ZMMWORD PTR [rdx+rax*1-0x80]
+    740c:	fe
+    740d:	62 e2 7d 48 b8 54 07 	vfmadd231ps zmm18,zmm0,ZMMWORD PTR [rdi+rax*1-0x80]
+    7414:	fe
+    7415:	62 f2 7d 48 b8 4c 06 	vfmadd231ps zmm1,zmm0,ZMMWORD PTR [rsi+rax*1-0x80]
+    741c:	fe
+    741d:	c4 c1 4a 2a c5       	vcvtsi2ss xmm0,xmm6,r13d
+    7422:	c5 fa 59 c2          	vmulss xmm0,xmm0,xmm2
+    7426:	62 f2 7d 48 18 c0    	vbroadcastss zmm0,xmm0
+    742c:	62 d1 7c 48 59 c1    	vmulps zmm0,zmm0,zmm9
+    7432:	62 72 7d 48 b8 64 02 	vfmadd231ps zmm12,zmm0,ZMMWORD PTR [rdx+rax*1-0x40]
+    7439:	ff
+    743a:	62 72 7d 48 b8 71 07 	vfmadd231ps zmm14,zmm0,ZMMWORD PTR [rcx+0x1c0]
+    7441:	62 e2 7d 48 b8 44 08 	vfmadd231ps zmm16,zmm0,ZMMWORD PTR [rax+rcx*1+0x1c0]
+    7448:	07
+    7449:	62 72 7d 48 b8 5a ff 	vfmadd231ps zmm11,zmm0,ZMMWORD PTR [rdx-0x40]
+    7450:	48 81 c1 00 02 00 00 	add    rcx,0x200
+    7457:	62 72 7d 48 b8 7f ff 	vfmadd231ps zmm15,zmm0,ZMMWORD PTR [rdi-0x40]
+    745e:	62 72 7d 48 b8 6e ff 	vfmadd231ps zmm13,zmm0,ZMMWORD PTR [rsi-0x40]
+    7465:	62 e2 7d 48 b8 54 07 	vfmadd231ps zmm18,zmm0,ZMMWORD PTR [rdi+rax*1-0x40]
+    746c:	ff
+    746d:	62 f2 75 48 98 44 06 	vfmadd132ps zmm0,zmm1,ZMMWORD PTR [rsi+rax*1-0x40]
+    7474:	ff
+    7475:	62 c1 7c 48 28 e4    	vmovaps zmm20,zmm12
+    747b:	4d 39 c7             	cmp    r15,r8
+    747e:	0f 85 65 fb ff ff    	jne    6fe9 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x189>
+    7484:	49 81 c6 00 01 00 00 	add    r14,0x100
+    748b:	49 81 c2 d2 00 00 00 	add    r10,0xd2
+    7492:	48 81 c3 00 04 00 00 	add    rbx,0x400
+    7499:	49 81 c4 00 04 00 00 	add    r12,0x400
+    74a0:	49 81 eb 76 02 00 00 	sub    r11,0x276
+    74a7:	4c 3b 74 24 38       	cmp    r14,QWORD PTR [rsp+0x38]
+    74ac:	73 42                	jae    74f0 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x690>
+    74ae:	41 0f b7 92 d0 00 00 	movzx  edx,WORD PTR [r10+0xd0]
+    74b5:	00
+    74b6:	89 d1                	mov    ecx,edx
+    74b8:	f7 d1                	not    ecx
+    74ba:	80 e5 7c             	and    ch,0x7c
+    74bd:	0f 85 f5 fa ff ff    	jne    6fb8 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x158>
+    74c3:	31 c0                	xor    eax,eax
+    74c5:	48 8b 94 24 b8 02 00 	mov    rdx,QWORD PTR [rsp+0x2b8]
+    74cc:	00
+    74cd:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    74d4:	00 00
+    74d6:	0f 85 c6 03 00 00    	jne    78a2 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xa42>
+    74dc:	c5 f8 77             	vzeroupper
+    74df:	48 8d 65 d8          	lea    rsp,[rbp-0x28]
+    74e3:	5b                   	pop    rbx
+    74e4:	41 5c                	pop    r12
+    74e6:	41 5d                	pop    r13
+    74e8:	41 5e                	pop    r14
+    74ea:	41 5f                	pop    r15
+    74ec:	5d                   	pop    rbp
+    74ed:	c3                   	ret
+    74ee:	66 90                	xchg   ax,ax
+    74f0:	48 8b 4c 24 28       	mov    rcx,QWORD PTR [rsp+0x28]
+    74f5:	4c 8b 44 24 20       	mov    r8,QWORD PTR [rsp+0x20]
+    74fa:	62 71 7c 48 29 5c 24 	vmovaps ZMMWORD PTR [rsp+0x40],zmm11
+    7501:	01
+    7502:	62 71 7c 48 29 7c 24 	vmovaps ZMMWORD PTR [rsp+0x80],zmm15
+    7509:	02
+    750a:	62 71 7c 48 29 74 24 	vmovaps ZMMWORD PTR [rsp+0xc0],zmm14
+    7511:	03
+    7512:	62 71 7c 48 29 6c 24 	vmovaps ZMMWORD PTR [rsp+0x100],zmm13
+    7519:	04
+    751a:	62 71 7c 48 29 64 24 	vmovaps ZMMWORD PTR [rsp+0x140],zmm12
+    7521:	05
+    7522:	62 e1 7c 48 29 54 24 	vmovaps ZMMWORD PTR [rsp+0x180],zmm18
+    7529:	06
+    752a:	62 e1 7c 48 29 44 24 	vmovaps ZMMWORD PTR [rsp+0x1c0],zmm16
+    7531:	07
+    7532:	62 f1 7c 48 29 44 24 	vmovaps ZMMWORD PTR [rsp+0x200],zmm0
+    7539:	08
+    753a:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x40]
+    7541:	01
+    7542:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    7549:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    754d:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    7554:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    7558:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    755e:	49 83 f8 01          	cmp    r8,0x1
+    7562:	0f 85 94 01 00 00    	jne    76fc <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x89c>
+    7568:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    756c:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    7573:	02
+    7574:	62 f3 fd 48 1b c2 01 	vextractf64x4 ymm2,zmm0,0x1
+    757b:	c5 fc 58 c2          	vaddps ymm0,ymm0,ymm2
+    757f:	62 f3 7d 28 19 c2 01 	vextractf32x4 xmm2,ymm0,0x1
+    7586:	c5 f8 58 c2          	vaddps xmm0,xmm0,xmm2
+    758a:	c4 e3 79 04 d0 4e    	vpermilps xmm2,xmm0,0x4e
+    7590:	c5 e8 58 d0          	vaddps xmm2,xmm2,xmm0
+    7594:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    759b:	03
+    759c:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    75a3:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    75a7:	c5 68 c6 ca 55       	vshufps xmm9,xmm2,xmm2,0x55
+    75ac:	c5 32 58 ca          	vaddss xmm9,xmm9,xmm2
+    75b0:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    75b7:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    75bb:	c4 e3 79 04 e0 4e    	vpermilps xmm4,xmm0,0x4e
+    75c1:	c5 d8 58 e0          	vaddps xmm4,xmm4,xmm0
+    75c5:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x100]
+    75cc:	04
+    75cd:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    75d4:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    75d8:	c5 d8 c6 d4 55       	vshufps xmm2,xmm4,xmm4,0x55
+    75dd:	c5 ea 58 d4          	vaddss xmm2,xmm2,xmm4
+    75e1:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    75e8:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    75ec:	c4 e3 79 04 f8 4e    	vpermilps xmm7,xmm0,0x4e
+    75f2:	c5 c0 58 f8          	vaddps xmm7,xmm7,xmm0
+    75f6:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x140]
+    75fd:	05
+    75fe:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    7605:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    7609:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    7610:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    7614:	c4 63 79 04 c0 4e    	vpermilps xmm8,xmm0,0x4e
+    761a:	c5 38 58 c0          	vaddps xmm8,xmm8,xmm0
+    761e:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x180]
+    7625:	06
+    7626:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    762d:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    7631:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    7638:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    763c:	c4 e3 79 04 f0 4e    	vpermilps xmm6,xmm0,0x4e
+    7642:	c5 c8 58 f0          	vaddps xmm6,xmm6,xmm0
+    7646:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x1c0]
+    764d:	07
+    764e:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    7655:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    7659:	c5 c8 c6 e6 55       	vshufps xmm4,xmm6,xmm6,0x55
+    765e:	c5 da 58 f6          	vaddss xmm6,xmm4,xmm6
+    7662:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    7669:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    766d:	c4 e3 79 04 e8 4e    	vpermilps xmm5,xmm0,0x4e
+    7673:	c5 d0 58 e8          	vaddps xmm5,xmm5,xmm0
+    7677:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x200]
+    767e:	08
+    767f:	62 f3 fd 48 1b c3 01 	vextractf64x4 ymm3,zmm0,0x1
+    7686:	c5 fc 58 c3          	vaddps ymm0,ymm0,ymm3
+    768a:	c5 d0 c6 e5 55       	vshufps xmm4,xmm5,xmm5,0x55
+    768f:	c5 da 58 e5          	vaddss xmm4,xmm4,xmm5
+    7693:	62 f3 7d 28 19 c3 01 	vextractf32x4 xmm3,ymm0,0x1
+    769a:	c5 f8 58 c3          	vaddps xmm0,xmm0,xmm3
+    769e:	c4 e3 79 04 d8 4e    	vpermilps xmm3,xmm0,0x4e
+    76a4:	c5 e0 58 d8          	vaddps xmm3,xmm3,xmm0
+    76a8:	c5 f0 c6 c1 55       	vshufps xmm0,xmm1,xmm1,0x55
+    76ad:	c5 fa 58 c1          	vaddss xmm0,xmm0,xmm1
+    76b1:	c5 c0 c6 cf 55       	vshufps xmm1,xmm7,xmm7,0x55
+    76b6:	c5 f2 58 ff          	vaddss xmm7,xmm1,xmm7
+    76ba:	c4 c1 38 c6 c8 55    	vshufps xmm1,xmm8,xmm8,0x55
+    76c0:	c4 c1 72 58 c8       	vaddss xmm1,xmm1,xmm8
+    76c5:	c5 e0 c6 eb 55       	vshufps xmm5,xmm3,xmm3,0x55
+    76ca:	c5 d2 58 db          	vaddss xmm3,xmm5,xmm3
+    76ce:	c4 c1 78 14 c1       	vunpcklps xmm0,xmm0,xmm9
+    76d3:	c5 f0 14 ce          	vunpcklps xmm1,xmm1,xmm6
+    76d7:	c5 e8 14 d7          	vunpcklps xmm2,xmm2,xmm7
+    76db:	c5 f8 16 c2          	vmovlhps xmm0,xmm0,xmm2
+    76df:	c5 d8 14 db          	vunpcklps xmm3,xmm4,xmm3
+    76e3:	c5 f0 16 cb          	vmovlhps xmm1,xmm1,xmm3
+    76e7:	62 f3 7d 28 18 c1 01 	vinsertf32x4 ymm0,ymm0,xmm1,0x1
+    76ee:	c5 fc 11 01          	vmovups YMMWORD PTR [rcx],ymm0
+    76f2:	b8 01 00 00 00       	mov    eax,0x1
+    76f7:	e9 c9 fd ff ff       	jmp    74c5 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x665>
+    76fc:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    7700:	4a 8d 14 85 00 00 00 	lea    rdx,[r8*4+0x0]
+    7707:	00
+    7708:	48 8d 04 51          	lea    rax,[rcx+rdx*2]
+    770c:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    7711:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    7715:	c5 fa 11 01          	vmovss DWORD PTR [rcx],xmm0
+    7719:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x80]
+    7720:	02
+    7721:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    7728:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    772c:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    7733:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    7737:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    773d:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    7741:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    7746:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    774a:	c5 fa 11 04 11       	vmovss DWORD PTR [rcx+rdx*1],xmm0
+    774f:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0xc0]
+    7756:	03
+    7757:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    775e:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    7762:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    7769:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    776d:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    7773:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    7777:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    777c:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    7780:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    7784:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x100]
+    778b:	04
+    778c:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    7793:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    7797:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    779e:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    77a2:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    77a8:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    77ac:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    77b1:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    77b5:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    77ba:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x140]
+    77c1:	05
+    77c2:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    77c6:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    77cd:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    77d1:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    77d8:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    77dc:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    77e2:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    77e6:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    77eb:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    77ef:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    77f3:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x180]
+    77fa:	06
+    77fb:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    7802:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    7806:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    780d:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    7811:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    7817:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    781b:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    7820:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    7824:	c5 fa 11 04 10       	vmovss DWORD PTR [rax+rdx*1],xmm0
+    7829:	62 f1 fd 48 28 44 24 	vmovapd zmm0,ZMMWORD PTR [rsp+0x1c0]
+    7830:	07
+    7831:	48 8d 04 50          	lea    rax,[rax+rdx*2]
+    7835:	62 f3 fd 48 1b c1 01 	vextractf64x4 ymm1,zmm0,0x1
+    783c:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    7840:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    7847:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    784b:	c4 e3 79 04 c8 4e    	vpermilps xmm1,xmm0,0x4e
+    7851:	c5 f0 58 c0          	vaddps xmm0,xmm1,xmm0
+    7855:	c5 f8 c6 c8 55       	vshufps xmm1,xmm0,xmm0,0x55
+    785a:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    785e:	62 f1 fd 48 28 4c 24 	vmovapd zmm1,ZMMWORD PTR [rsp+0x200]
+    7865:	08
+    7866:	c5 fa 11 00          	vmovss DWORD PTR [rax],xmm0
+    786a:	62 f3 fd 48 1b c8 01 	vextractf64x4 ymm0,zmm1,0x1
+    7871:	c5 fc 58 c1          	vaddps ymm0,ymm0,ymm1
+    7875:	62 f3 7d 28 19 c1 01 	vextractf32x4 xmm1,ymm0,0x1
+    787c:	c5 f0 58 c8          	vaddps xmm1,xmm1,xmm0
+    7880:	c4 e3 79 04 c1 4e    	vpermilps xmm0,xmm1,0x4e
+    7886:	c5 f8 58 c1          	vaddps xmm0,xmm0,xmm1
+    788a:	c5 f8 28 c8          	vmovaps xmm1,xmm0
+    788e:	c5 f8 c6 c0 55       	vshufps xmm0,xmm0,xmm0,0x55
+    7893:	c5 f2 58 c0          	vaddss xmm0,xmm1,xmm0
+    7897:	c4 a1 7a 11 04 80    	vmovss DWORD PTR [rax+r8*4],xmm0
+    789d:	e9 50 fe ff ff       	jmp    76f2 <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0x892>
+    78a2:	c5 f8 77             	vzeroupper
+    78a5:	e8 00 00 00 00       	call   78aa <bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 8ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long)+0xa4a>
+    78aa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]

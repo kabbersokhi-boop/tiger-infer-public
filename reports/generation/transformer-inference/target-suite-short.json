@@ -1,0 +1,369 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52121600,
+      "peak_rss_bytes": 52121600,
+      "anonymous_bytes": 29319168,
+      "file_backed_bytes": 22802432,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2802323456,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5765898240
+    },
+    "system_swap_pages": {
+      "pswpin": 784490,
+      "pswpout": 1666257
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52117504,
+      "Pss": 43258880,
+      "Pss_Anon": 29315072,
+      "Pss_File": 13943808,
+      "Anonymous": 29315072,
+      "Swap": 0
+    },
+    "minor_faults": 11569,
+    "major_faults": 10
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.2533568240032764,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 85050,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 2,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 85050,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 43,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "factual": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        16141,
+        26753,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        10234,
+        653,
+        40676,
+        4399,
+        30,
+        3776,
+        11652,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        2164,
+        642,
+        4399,
+        4152,
+        311,
+        23249,
+        13,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.31289317799382843,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 42.551174,
+          "attention_ms": 42.48080399999958,
+          "ffn_ms": 119.49541599999975
+        },
+        {
+          "wall_seconds": 0.955631718999939,
+          "cooldown_seconds": 0.759719203999999,
+          "output_head_ms": 18.916617000000002,
+          "attention_ms": 38.25516800000025,
+          "ffn_ms": 86.29123499999969
+        },
+        {
+          "wall_seconds": 0.43897158101026434,
+          "cooldown_seconds": 0.25466700800000036,
+          "output_head_ms": 19.067833000000007,
+          "attention_ms": 32.59346199999993,
+          "ffn_ms": 82.41565499999979
+        },
+        {
+          "wall_seconds": 1.3149757589999354,
+          "cooldown_seconds": 1.0135431229999994,
+          "output_head_ms": 20.806117999999984,
+          "attention_ms": 50.0986969999999,
+          "ffn_ms": 137.4662029999995
+        },
+        {
+          "wall_seconds": 2.4100362030003453,
+          "cooldown_seconds": 2.274540667000001,
+          "output_head_ms": 19.042621999999994,
+          "attention_ms": 22.673516000000177,
+          "ffn_ms": 54.32890299999963
+        },
+        {
+          "wall_seconds": 0.507368767997832,
+          "cooldown_seconds": 0.2549242950000007,
+          "output_head_ms": 29.226312000000007,
+          "attention_ms": 42.52605200000005,
+          "ffn_ms": 101.55612399999927
+        },
+        {
+          "wall_seconds": 0.689017288008472,
+          "cooldown_seconds": 0.5088460559999985,
+          "output_head_ms": 15.151448000000016,
+          "attention_ms": 37.29572599999972,
+          "ffn_ms": 76.21461299999874
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1252065280,
+        "peak_rss_bytes": 1252065280,
+        "anonymous_bytes": 159735808,
+        "file_backed_bytes": 1092329472,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 784658,
+        "pswpout": 1666257
+      },
+      "time_to_first_token_seconds": 17.748235902996385,
+      "prefill": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 13935.177756,
+        "thermal_samples": 628,
+        "thermal_pauses": 21,
+        "host_swapout_pages": 193,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 24,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 24,
+        "output_calls": 1,
+        "attention_ms": 647.087452,
+        "ffn_ms": 2057.184854000001,
+        "output_ms": 33.374937,
+        "guarded_wall_ms": 17747.983766
+      },
+      "stop": "official_eog",
+      "text": "Apples fall due to gravity.",
+      "session": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 19001.418109,
+        "thermal_samples": 884,
+        "thermal_pauses": 30,
+        "host_swapout_pages": 193,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 31,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 31,
+        "output_calls": 8,
+        "attention_ms": 913.0108769999996,
+        "ffn_ms": 2714.9530029999974,
+        "output_ms": 198.13706100000002,
+        "guarded_wall_ms": 24375.031847
+      },
+      "process_after": {
+        "rss_bytes": 1252130816,
+        "peak_rss_bytes": 1252130816,
+        "anonymous_bytes": 159735808,
+        "file_backed_bytes": 1092395008,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 791103,
+        "pswpout": 1666450
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Why do apples fall? One sentence."
+        }
+      ]
+    },
+    "python": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        16141,
+        26753,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        30280,
+        1172,
+        25,
+        6979,
+        374,
+        68347,
+        1445,
+        568,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [],
+      "decode_steps": [],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1243480064,
+        "peak_rss_bytes": 1252044800,
+        "anonymous_bytes": 151085056,
+        "file_backed_bytes": 1092395008,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 792144,
+        "pswpout": 1666450
+      },
+      "stop": "aborted",
+      "error": "thermal limit or lost telemetry during cooldown",
+      "text": "",
+      "session": {
+        "peak_millicelsius": 100000,
+        "cooldown_ms": 23262.079547,
+        "thermal_samples": 490,
+        "thermal_pauses": 21,
+        "host_swapout_pages": 6686,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 0,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 18,
+        "output_calls": 0,
+        "attention_ms": 446.76660299999986,
+        "ffn_ms": 1486.9854639999994,
+        "output_ms": 0.0,
+        "guarded_wall_ms": 25951.401917
+      },
+      "process_after": {
+        "rss_bytes": 1243348992,
+        "peak_rss_bytes": 1252044800,
+        "anonymous_bytes": 151085056,
+        "file_backed_bytes": 1092263936,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 796403,
+        "pswpout": 1673136
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Python only: define is_even(n)."
+        }
+      ]
+    }
+  },
+  "aborted": "RuntimeError: thermal limit or lost telemetry during cooldown",
+  "after": {
+    "process": {
+      "rss_bytes": 1243348992,
+      "peak_rss_bytes": 1252044800,
+      "anonymous_bytes": 151085056,
+      "file_backed_bytes": 1092263936,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2672975872,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5797535744
+    },
+    "system_swap_pages": {
+      "pswpin": 796403,
+      "pswpout": 1673136
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 1243348992,
+      "Pss": 1234170880,
+      "Pss_Anon": 151085056,
+      "Pss_File": 1083085824,
+      "Anonymous": 151085056,
+      "Swap": 0
+    },
+    "minor_faults": 62585,
+    "major_faults": 10
+  },
+  "guard": {
+    "peak_millicelsius": 85050,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 2,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 193
+  }
+}

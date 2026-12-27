@@ -1,0 +1,562 @@
+{
+  "start": {
+    "package_millicelsius": 69050,
+    "host_available_bytes": 3046313984,
+    "host_swap_pages": {
+      "pswpin": 1312074,
+      "pswpout": 2275279
+    }
+  },
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "samples": [
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3046547456,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 6045696,
+        "VmRSS": 6045696,
+        "RssAnon": 647168,
+        "RssFile": 5398528,
+        "VmSwap": 0
+      },
+      "wall_ms": 11.145353000756586
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3042234368,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 14004224,
+        "VmRSS": 14004224,
+        "RssAnon": 5390336,
+        "RssFile": 8613888,
+        "VmSwap": 0
+      },
+      "wall_ms": 66.00121799783665
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3042467840,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 14028800,
+        "VmRSS": 14028800,
+        "RssAnon": 5414912,
+        "RssFile": 8613888,
+        "VmSwap": 0
+      },
+      "wall_ms": 119.93070999960764
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3040595968,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 18264064,
+        "VmRSS": 18264064,
+        "RssAnon": 6090752,
+        "RssFile": 12173312,
+        "VmSwap": 0
+      },
+      "wall_ms": 175.22271999769146
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3037794304,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 22478848,
+        "VmRSS": 22478848,
+        "RssAnon": 8957952,
+        "RssFile": 13520896,
+        "VmSwap": 0
+      },
+      "wall_ms": 228.21849299725727
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3035455488,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 24178688,
+        "VmRSS": 24178688,
+        "RssAnon": 10440704,
+        "RssFile": 13737984,
+        "VmSwap": 0
+      },
+      "wall_ms": 282.0589689981716
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3034968064,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 25948160,
+        "VmRSS": 25948160,
+        "RssAnon": 11988992,
+        "RssFile": 13959168,
+        "VmSwap": 0
+      },
+      "wall_ms": 337.8276570001617
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3034038272,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 26603520,
+        "VmRSS": 26603520,
+        "RssAnon": 12648448,
+        "RssFile": 13955072,
+        "VmSwap": 0
+      },
+      "wall_ms": 393.34093999787
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3032240128,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 28172288,
+        "VmRSS": 28172288,
+        "RssAnon": 13602816,
+        "RssFile": 14569472,
+        "VmSwap": 0
+      },
+      "wall_ms": 448.4133119985927
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3031109632,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 28975104,
+        "VmRSS": 28975104,
+        "RssAnon": 14405632,
+        "RssFile": 14569472,
+        "VmSwap": 0
+      },
+      "wall_ms": 502.8722499992
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3033001984,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 33619968,
+        "VmRSS": 33619968,
+        "RssAnon": 15896576,
+        "RssFile": 17723392,
+        "VmSwap": 0
+      },
+      "wall_ms": 556.412249999994
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 3032170496,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 324861952,
+        "VmRSS": 324861952,
+        "RssAnon": 15896576,
+        "RssFile": 308965376,
+        "VmSwap": 0
+      },
+      "wall_ms": 610.2893739989668
+    },
+    {
+      "package_millicelsius": 77000,
+      "host_available_bytes": 3021811712,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472334336,
+        "VmRSS": 472334336,
+        "RssAnon": 26267648,
+        "RssFile": 446066688,
+        "VmSwap": 0
+      },
+      "wall_ms": 663.2805609988282
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3030659072,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 716.9508109982416
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 3030659072,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 769.9042610001925
+    },
+    {
+      "package_millicelsius": 73000,
+      "host_available_bytes": 3030429696,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 822.6931049975974
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3030433792,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 875.3280569981143
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 3030433792,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 928.0423060008616
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3030433792,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472453120,
+        "VmRSS": 472453120,
+        "RssAnon": 26271744,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 981.7742179984634
+    },
+    {
+      "package_millicelsius": 75000,
+      "host_available_bytes": 3022262272,
+      "host_swap_pages": {
+        "pswpin": 1312074,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1035.201517999667
+    },
+    {
+      "package_millicelsius": 78000,
+      "host_available_bytes": 3014184960,
+      "host_swap_pages": {
+        "pswpin": 1312075,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1087.9029700008687
+    },
+    {
+      "package_millicelsius": 73000,
+      "host_available_bytes": 3021946880,
+      "host_swap_pages": {
+        "pswpin": 1312075,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1140.6018460002088
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3021946880,
+      "host_swap_pages": {
+        "pswpin": 1312075,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1194.504737999523
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 3021946880,
+      "host_swap_pages": {
+        "pswpin": 1312075,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1247.3312689980958
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3013558272,
+      "host_swap_pages": {
+        "pswpin": 1313502,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1300.3758489976462
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 3013558272,
+      "host_swap_pages": {
+        "pswpin": 1313502,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 473059328,
+        "VmRSS": 473059328,
+        "RssAnon": 26877952,
+        "RssFile": 446181376,
+        "VmSwap": 0
+      },
+      "wall_ms": 1353.0258610007877
+    },
+    {
+      "package_millicelsius": 75000,
+      "host_available_bytes": 3014897664,
+      "host_swap_pages": {
+        "pswpin": 1313502,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 472489984,
+        "VmRSS": 33751040,
+        "RssAnon": 16302080,
+        "RssFile": 17448960,
+        "VmSwap": 0
+      },
+      "wall_ms": 1406.638311000279
+    }
+  ],
+  "affinity_masks": [
+    "0",
+    "0-3",
+    "1",
+    "2",
+    "3"
+  ],
+  "status": "completed",
+  "reason": null,
+  "returncode": 0,
+  "wall_process_ms": 1457.1859030002088,
+  "end": {
+    "package_millicelsius": 72000,
+    "host_available_bytes": 3029864448,
+    "host_swap_pages": {
+      "pswpin": 1313502,
+      "pswpout": 2275279
+    }
+  },
+  "diagnostic": "",
+  "command": [
+    "python",
+    "tiger_fixed_ids.py",
+    "qwen2.5-0.5b-instruct-q4_0.gguf",
+    "avx2"
+  ],
+  "engine": "tiger-avx2",
+  "model": "draft",
+  "expected_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "llama_commit": null,
+  "start_limit_millicelsius": 76000,
+  "watchdog_limit_millicelsius": 94000,
+  "metrics": {
+    "model_load_ms": 108.24736200083862,
+    "setup_ms": 15.043833998788614,
+    "prefill_ms": 368.5799240010965,
+    "first_token_ms": 368.8957759986806,
+    "request_ms": 725.9077519993298,
+    "context": 1024,
+    "logical_chunk_max": 8,
+    "emitted_ids": [
+      15,
+      198,
+      40,
+      2776
+    ],
+    "decode_steps_ms": [
+      138.67222100088838,
+      121.77363899900229,
+      96.54046499781543
+    ],
+    "placement": {
+      "worker_cpus": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "physical_cores": 4,
+      "dynamic": false
+    },
+    "native": {
+      "peak_millicelsius": 82000,
+      "cooldown_ms": 377.1098499999999,
+      "pacing_ms": 377.1098499999999,
+      "thermal_samples": 90,
+      "thermal_pauses": 0,
+      "paced_waits": 36,
+      "host_swapout_pages": 0,
+      "body_kernel": "avx2",
+      "head_kernel": "avx2",
+      "length": 11,
+      "capacity": 1024,
+      "kv_bytes": 12582912,
+      "kv_backing_bytes": 0,
+      "kv_blocks": 1,
+      "kv_page_size": 16,
+      "reused_prompt_tokens": 0,
+      "computed_prompt_tokens": 8,
+      "prefix_publish_failures": 0,
+      "prefill_ms": 368.543605,
+      "history_tokens": 0,
+      "history_prefill_ms": 0.0,
+      "rope_bytes": 262144,
+      "workspace_bytes": 1300480,
+      "reserved_bytes": 8520704,
+      "evaluated_tokens": 11,
+      "staged_tokens": 0,
+      "computed_stage_tokens": 0,
+      "committed_tokens": 11,
+      "rejected_tokens": 0,
+      "failed_stages": 0,
+      "batch_workspace_bytes": 6823936,
+      "staged_logit_bytes": 4861952,
+      "diagnostic_bytes": 1343488,
+      "staged_kv_bytes": 0,
+      "output_calls": 4,
+      "attention_ms": 46.36376300000002,
+      "ffn_ms": 172.05498799999998,
+      "output_ms": 35.802170999999994,
+      "guarded_wall_ms": 724.9447050000001
+    },
+    "load_guard": {
+      "peak_millicelsius": 77000,
+      "cooldown_ms": 16.12704,
+      "pacing_ms": 16.12704,
+      "thermal_samples": 16,
+      "thermal_pauses": 0,
+      "paced_waits": 2,
+      "host_swapout_pages": 0
+    }
+  }
+}

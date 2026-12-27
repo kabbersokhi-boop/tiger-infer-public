@@ -1,0 +1,656 @@
+{
+  "prompt": "code",
+  "held_out": false,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Write Python code that adds two numbers."
+    }
+  ],
+  "settings": {
+    "prompt": "code",
+    "raw": true,
+    "modes": [
+      "serial",
+      "delayed"
+    ],
+    "kernel": "avx2",
+    "repeats": 1,
+    "limit": 4,
+    "k": 2,
+    "temperature": 0.8,
+    "seed": 78343,
+    "context": 1024,
+    "output": "reports/benchmarks/speculative-decoding/avx2-code-temperature.json"
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "host_before": {
+    "package_millicelsius": 88000,
+    "available_bytes": 4124979200,
+    "memory": {
+      "rss_bytes": 48287744,
+      "peak_rss_bytes": 48287744,
+      "anonymous_bytes": 25731072,
+      "file_backed_bytes": 22556672,
+      "swap_bytes": 0
+    },
+    "swap": {
+      "pswpin": 238156,
+      "pswpout": 555132
+    }
+  },
+  "model_hashes": {
+    "draft": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+    "target": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb"
+  },
+  "loads": {
+    "target": {
+      "seconds": 0.26264553800137946,
+      "guard": {
+        "boundary": {
+          "peak_millicelsius": 90000,
+          "cooldown_ms": 2284.459371,
+          "thermal_samples": 11,
+          "thermal_pauses": 1,
+          "paced_waits": 1,
+          "host_swapout_pages": 0
+        },
+        "native_integrity": {
+          "peak_millicelsius": 82000,
+          "cooldown_ms": 68.630885,
+          "thermal_samples": 38,
+          "thermal_pauses": 0,
+          "paced_waits": 8,
+          "host_swapout_pages": 0
+        }
+      },
+      "mapping": {
+        "mapped_bytes": 1066227232,
+        "mapped_rss_bytes": 1066229760,
+        "parser_owned_upper_bound_bytes": 97536,
+        "model_extra_reservation_bytes": 257792,
+        "tensor_bytes": 1060276736
+      }
+    },
+    "draft": {
+      "seconds": 0.21454713500133948,
+      "guard": {
+        "boundary": {
+          "peak_millicelsius": 84000,
+          "cooldown_ms": 28.186548000000002,
+          "thermal_samples": 2,
+          "thermal_pauses": 0,
+          "paced_waits": 2,
+          "host_swapout_pages": 0
+        },
+        "native_integrity": {
+          "peak_millicelsius": 85000,
+          "cooldown_ms": 66.683847,
+          "thermal_samples": 20,
+          "thermal_pauses": 0,
+          "paced_waits": 6,
+          "host_swapout_pages": 0
+        }
+      },
+      "mapping": {
+        "mapped_bytes": 428730208,
+        "mapped_rss_bytes": 428732416,
+        "parser_owned_upper_bound_bytes": 85248,
+        "model_extra_reservation_bytes": 252032,
+        "tensor_bytes": 422782464
+      }
+    }
+  },
+  "runs": [
+    {
+      "prompt_ids": [
+        7985,
+        13027,
+        2038,
+        429,
+        11367,
+        1378,
+        5109,
+        13
+      ],
+      "generated_ids": [
+        707,
+        2629,
+        23241,
+        32964
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "source": "target",
+          "fallback_reason": "target-only requested",
+          "selected_k": 0,
+          "proposed": 0,
+          "accepted": 0,
+          "candidate_ids": [],
+          "rejected_ids": [],
+          "first_rejected": null,
+          "emitted_ids": [
+            707
+          ],
+          "logical_output_length": 1,
+          "pending": null,
+          "target_frontier": 9,
+          "draft_frontier": 0,
+          "correction": null,
+          "bonus": null,
+          "target_forwards": 1,
+          "draft_forwards": 0,
+          "verification_rows": 0,
+          "verification_policy": "serial",
+          "draft_sync_ms": 0.0,
+          "proposal_ms": 0.0,
+          "verification_ms": 0.0,
+          "reconciliation_ms": 0.0,
+          "target_only_ms": 259.026981,
+          "wall_ms": 259.079342,
+          "cooldown_ms": 125.42833600000085,
+          "rss_bytes": 1673109504,
+          "peak_rss_bytes": 1673109504,
+          "swap_bytes": 0,
+          "stop": "running",
+          "error": null
+        },
+        {
+          "round": 2,
+          "source": "target",
+          "fallback_reason": "target-only requested",
+          "selected_k": 0,
+          "proposed": 0,
+          "accepted": 0,
+          "candidate_ids": [],
+          "rejected_ids": [],
+          "first_rejected": null,
+          "emitted_ids": [
+            2629
+          ],
+          "logical_output_length": 2,
+          "pending": null,
+          "target_frontier": 10,
+          "draft_frontier": 0,
+          "correction": null,
+          "bonus": null,
+          "target_forwards": 1,
+          "draft_forwards": 0,
+          "verification_rows": 0,
+          "verification_policy": "serial",
+          "draft_sync_ms": 0.0,
+          "proposal_ms": 0.0,
+          "verification_ms": 0.0,
+          "reconciliation_ms": 0.0,
+          "target_only_ms": 232.812023,
+          "wall_ms": 232.835556,
+          "cooldown_ms": 101.64739199999985,
+          "rss_bytes": 1673109504,
+          "peak_rss_bytes": 1673109504,
+          "swap_bytes": 0,
+          "stop": "running",
+          "error": null
+        },
+        {
+          "round": 3,
+          "source": "target",
+          "fallback_reason": "target-only requested",
+          "selected_k": 0,
+          "proposed": 0,
+          "accepted": 0,
+          "candidate_ids": [],
+          "rejected_ids": [],
+          "first_rejected": null,
+          "emitted_ids": [
+            23241
+          ],
+          "logical_output_length": 3,
+          "pending": null,
+          "target_frontier": 11,
+          "draft_frontier": 0,
+          "correction": null,
+          "bonus": null,
+          "target_forwards": 1,
+          "draft_forwards": 0,
+          "verification_rows": 0,
+          "verification_policy": "serial",
+          "draft_sync_ms": 0.0,
+          "proposal_ms": 0.0,
+          "verification_ms": 0.0,
+          "reconciliation_ms": 0.0,
+          "target_only_ms": 259.173004,
+          "wall_ms": 259.20123,
+          "cooldown_ms": 125.39848499999971,
+          "rss_bytes": 1673109504,
+          "peak_rss_bytes": 1673109504,
+          "swap_bytes": 0,
+          "stop": "running",
+          "error": null
+        },
+        {
+          "round": 4,
+          "source": "target",
+          "fallback_reason": "target-only requested",
+          "selected_k": 0,
+          "proposed": 0,
+          "accepted": 0,
+          "candidate_ids": [],
+          "rejected_ids": [],
+          "first_rejected": null,
+          "emitted_ids": [
+            32964
+          ],
+          "logical_output_length": 4,
+          "pending": null,
+          "target_frontier": 12,
+          "draft_frontier": 0,
+          "correction": null,
+          "bonus": null,
+          "target_forwards": 1,
+          "draft_forwards": 0,
+          "verification_rows": 0,
+          "verification_policy": "serial",
+          "draft_sync_ms": 0.0,
+          "proposal_ms": 0.0,
+          "verification_ms": 0.0,
+          "reconciliation_ms": 0.0,
+          "target_only_ms": 691.300496,
+          "wall_ms": 691.355176,
+          "cooldown_ms": 453.56807200000003,
+          "rss_bytes": 1673109504,
+          "peak_rss_bytes": 1673109504,
+          "swap_bytes": 0,
+          "stop": "limit",
+          "error": null
+        }
+      ],
+      "kernel": "avx2",
+      "mode": "serial",
+      "schedule": "eager",
+      "verification": "serial",
+      "k": 2,
+      "temperature": 0.8,
+      "seed": 78343,
+      "capacity": 1024,
+      "limit": 4,
+      "process_before": {
+        "rss_bytes": 1643577344,
+        "peak_rss_bytes": 1643577344,
+        "anonymous_bytes": 122904576,
+        "file_backed_bytes": 1520672768,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 238156,
+        "pswpout": 555132
+      },
+      "stop": "limit",
+      "text": " def sum_two_numbers",
+      "metrics": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 4946.676627000002,
+        "thermal_samples": 407,
+        "thermal_pauses": 1,
+        "paced_waits": 240,
+        "host_swapout_pages": 0,
+        "rounds": 4,
+        "emitted": 4,
+        "proposed": 0,
+        "accepted": 0,
+        "acceptance_rate": 0.0,
+        "draft_forwards": 0,
+        "target_forwards": 4,
+        "verification_batches": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "corrections": 0,
+        "bonuses": 0,
+        "prefill_ms": 5360.77308,
+        "draft_prefill_ms": 0.0,
+        "prefill_cooldown_ms": 4140.634342000001,
+        "wall_ms": 1442.4713040000001,
+        "decode_cooldown_ms": 806.0422850000004,
+        "excluding_cooldown_ms": 636.4290189999997,
+        "wall_tokens_s": 2.7730187691830848,
+        "excluding_cooldown_tokens_s": 6.285068531735197,
+        "time_to_first_token_ms": 5619.852422,
+        "decoder_reservation_bytes": 1958400,
+        "target_session_reservation_bytes": 39757824,
+        "draft_session_reservation_bytes": 0,
+        "stop": "limit"
+      },
+      "process_after": {
+        "rss_bytes": 1673109504,
+        "peak_rss_bytes": 1673109504,
+        "anonymous_bytes": 152268800,
+        "file_backed_bytes": 1520840704,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 238169,
+        "pswpout": 555132
+      },
+      "label": "serial",
+      "repetition": 0,
+      "host_before": {
+        "package_millicelsius": 82000,
+        "available_bytes": 4026683392,
+        "memory": {
+          "rss_bytes": 1643511808,
+          "peak_rss_bytes": 1643511808,
+          "anonymous_bytes": 122904576,
+          "file_backed_bytes": 1520607232,
+          "swap_bytes": 0
+        },
+        "swap": {
+          "pswpin": 238156,
+          "pswpout": 555132
+        }
+      },
+      "host_after": {
+        "package_millicelsius": 77050,
+        "available_bytes": 3939463168,
+        "memory": {
+          "rss_bytes": 1643745280,
+          "peak_rss_bytes": 1672978432,
+          "anonymous_bytes": 122904576,
+          "file_backed_bytes": 1520840704,
+          "swap_bytes": 0
+        },
+        "swap": {
+          "pswpin": 238169,
+          "pswpout": 555132
+        }
+      },
+      "entire_request_seconds": 6.875727270000425,
+      "latency": {
+        "mean_emitted_per_completed_round": 1.0,
+        "median_amortized_wall_ms_per_token": 259.140286,
+        "p95_amortized_wall_ms_per_token": null
+      },
+      "stage_totals_ms": {
+        "proposal_ms": 0.0,
+        "draft_sync_ms": 0.0,
+        "verification_ms": 0.0,
+        "reconciliation_ms": 0.0,
+        "target_only_ms": 1442.312504,
+        "cooldown_ms": 806.0422850000004
+      }
+    },
+    {
+      "prompt_ids": [
+        7985,
+        13027,
+        2038,
+        429,
+        11367,
+        1378,
+        5109,
+        13
+      ],
+      "generated_ids": [
+        707,
+        912,
+        23241,
+        32964
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "source": "draft",
+          "fallback_reason": "",
+          "selected_k": 2,
+          "proposed": 2,
+          "accepted": 0,
+          "candidate_ids": [
+            576,
+            25780
+          ],
+          "rejected_ids": [
+            576,
+            25780
+          ],
+          "first_rejected": 0,
+          "emitted_ids": [
+            707
+          ],
+          "logical_output_length": 1,
+          "pending": 707,
+          "target_frontier": 8,
+          "draft_frontier": 8,
+          "correction": 707,
+          "bonus": null,
+          "target_forwards": 1,
+          "draft_forwards": 2,
+          "verification_rows": 2,
+          "verification_policy": "batched",
+          "draft_sync_ms": 0.0,
+          "proposal_ms": 228.829661,
+          "verification_ms": 372.931418,
+          "reconciliation_ms": 0.003161,
+          "target_only_ms": 0.0,
+          "wall_ms": 601.793976,
+          "cooldown_ms": 304.27587599999924,
+          "rss_bytes": 1685155840,
+          "peak_rss_bytes": 1685155840,
+          "swap_bytes": 0,
+          "stop": "running",
+          "error": null
+        },
+        {
+          "round": 2,
+          "source": "draft",
+          "fallback_reason": "",
+          "selected_k": 2,
+          "proposed": 2,
+          "accepted": 2,
+          "candidate_ids": [
+            912,
+            23241
+          ],
+          "rejected_ids": [],
+          "first_rejected": null,
+          "emitted_ids": [
+            912,
+            23241,
+            32964
+          ],
+          "logical_output_length": 4,
+          "pending": null,
+          "target_frontier": 12,
+          "draft_frontier": 12,
+          "correction": null,
+          "bonus": 32964,
+          "target_forwards": 2,
+          "draft_forwards": 4,
+          "verification_rows": 3,
+          "verification_policy": "batched",
+          "draft_sync_ms": 99.390955,
+          "proposal_ms": 531.309443,
+          "verification_ms": 2900.73532,
+          "reconciliation_ms": 381.321541,
+          "target_only_ms": 0.0,
+          "wall_ms": 3813.389509,
+          "cooldown_ms": 3041.3988170000016,
+          "rss_bytes": 1685155840,
+          "peak_rss_bytes": 1685155840,
+          "swap_bytes": 0,
+          "stop": "limit",
+          "error": null
+        }
+      ],
+      "kernel": "avx2",
+      "mode": "speculative",
+      "schedule": "delayed",
+      "verification": "batched",
+      "k": 2,
+      "temperature": 0.8,
+      "seed": 78343,
+      "capacity": 1024,
+      "limit": 4,
+      "process_before": {
+        "rss_bytes": 1643745280,
+        "peak_rss_bytes": 1672978432,
+        "anonymous_bytes": 122904576,
+        "file_backed_bytes": 1520840704,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 238169,
+        "pswpout": 555132
+      },
+      "stop": "limit",
+      "text": " def add_two_numbers",
+      "metrics": {
+        "peak_millicelsius": 93000,
+        "cooldown_ms": 6618.880347000002,
+        "thermal_samples": 620,
+        "thermal_pauses": 3,
+        "paced_waits": 340,
+        "host_swapout_pages": 0,
+        "rounds": 2,
+        "emitted": 4,
+        "proposed": 4,
+        "accepted": 2,
+        "acceptance_rate": 0.5,
+        "draft_forwards": 6,
+        "target_forwards": 3,
+        "verification_batches": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "corrections": 1,
+        "bonuses": 1,
+        "prefill_ms": 4655.663488,
+        "draft_prefill_ms": 1669.630822,
+        "prefill_cooldown_ms": 3273.2056540000012,
+        "wall_ms": 4415.1834850000005,
+        "decode_cooldown_ms": 3345.674693000001,
+        "excluding_cooldown_ms": 1069.5087919999996,
+        "wall_tokens_s": 0.9059646136088044,
+        "excluding_cooldown_tokens_s": 3.740034705577251,
+        "time_to_first_token_ms": 5257.457464,
+        "decoder_reservation_bytes": 9859072,
+        "target_session_reservation_bytes": 39757824,
+        "draft_session_reservation_bytes": 21100544,
+        "stop": "limit"
+      },
+      "process_after": {
+        "rss_bytes": 1685155840,
+        "peak_rss_bytes": 1685155840,
+        "anonymous_bytes": 164315136,
+        "file_backed_bytes": 1520840704,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 238174,
+        "pswpout": 555132
+      },
+      "label": "delayed",
+      "repetition": 0,
+      "host_before": {
+        "package_millicelsius": 77050,
+        "available_bytes": 3939463168,
+        "memory": {
+          "rss_bytes": 1643745280,
+          "peak_rss_bytes": 1672978432,
+          "anonymous_bytes": 122904576,
+          "file_backed_bytes": 1520840704,
+          "swap_bytes": 0
+        },
+        "swap": {
+          "pswpin": 238169,
+          "pswpout": 555132
+        }
+      },
+      "host_after": {
+        "package_millicelsius": 76000,
+        "available_bytes": 3898621952,
+        "memory": {
+          "rss_bytes": 1685155840,
+          "peak_rss_bytes": 1685155840,
+          "anonymous_bytes": 164315136,
+          "file_backed_bytes": 1520840704,
+          "swap_bytes": 0
+        },
+        "swap": {
+          "pswpin": 238174,
+          "pswpout": 555132
+        }
+      },
+      "entire_request_seconds": 9.171057882998866,
+      "latency": {
+        "mean_emitted_per_completed_round": 2.0,
+        "median_amortized_wall_ms_per_token": 1271.1298363333333,
+        "p95_amortized_wall_ms_per_token": null
+      },
+      "stage_totals_ms": {
+        "proposal_ms": 760.139104,
+        "draft_sync_ms": 99.390955,
+        "verification_ms": 3273.666738,
+        "reconciliation_ms": 381.324702,
+        "target_only_ms": 0.0,
+        "cooldown_ms": 3345.674693000001
+      }
+    }
+  ],
+  "verdict": "completed",
+  "prompt_ids": [
+    7985,
+    13027,
+    2038,
+    429,
+    11367,
+    1378,
+    5109,
+    13
+  ],
+  "host_after": {
+    "package_millicelsius": 76000,
+    "available_bytes": 3898376192,
+    "memory": {
+      "rss_bytes": 1685155840,
+      "peak_rss_bytes": 1685155840,
+      "anonymous_bytes": 164315136,
+      "file_backed_bytes": 1520840704,
+      "swap_bytes": 0
+    },
+    "swap": {
+      "pswpin": 238174,
+      "pswpout": 555132
+    }
+  }
+}

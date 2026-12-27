@@ -1,0 +1,118 @@
+{
+  "model": "target",
+  "verdict": "bitwise equal",
+  "swap_before": {
+    "pswpin": 238125,
+    "pswpout": 555127
+  },
+  "size_bytes": 1066227232,
+  "sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+  "load_seconds": 0.19088419199943019,
+  "load_guard": {
+    "boundary": {
+      "peak_millicelsius": 90000,
+      "cooldown_ms": 1011.463036,
+      "thermal_samples": 6,
+      "thermal_pauses": 1,
+      "paced_waits": 0,
+      "host_swapout_pages": 2
+    },
+    "native_integrity": {
+      "peak_millicelsius": 80000,
+      "cooldown_ms": 8.07731,
+      "thermal_samples": 31,
+      "thermal_pauses": 0,
+      "paced_waits": 1,
+      "host_swapout_pages": 0
+    }
+  },
+  "policy": "avx2",
+  "prefix": [
+    9707,
+    11
+  ],
+  "candidates": [
+    220,
+    99489,
+    16,
+    13
+  ],
+  "compare": "serial-or-batched staged",
+  "checked_logits": 911616,
+  "checked_trace_words": 299008,
+  "checked_fp16_words": 86016,
+  "serial": {
+    "peak_millicelsius": 90000,
+    "cooldown_ms": 1196.096905,
+    "thermal_samples": 167,
+    "thermal_pauses": 1,
+    "paced_waits": 44,
+    "host_swapout_pages": 0,
+    "body_kernel": "avx2",
+    "head_kernel": "avx2",
+    "length": 6,
+    "capacity": 1024,
+    "kv_bytes": 29360128,
+    "rope_bytes": 524288,
+    "workspace_bytes": 1366016,
+    "reserved_bytes": 39757824,
+    "evaluated_tokens": 7,
+    "staged_tokens": 0,
+    "computed_stage_tokens": 4,
+    "committed_tokens": 6,
+    "rejected_tokens": 1,
+    "failed_stages": 0,
+    "batch_workspace_bytes": 8376320,
+    "staged_logit_bytes": 4861952,
+    "diagnostic_bytes": 2392064,
+    "staged_kv_bytes": 0,
+    "output_calls": 6,
+    "attention_ms": 80.01358800000003,
+    "ffn_ms": 357.78052099999996,
+    "output_ms": 103.95269699999999,
+    "guarded_wall_ms": 1998.1126029999998
+  },
+  "batch": {
+    "peak_millicelsius": 84000,
+    "cooldown_ms": 409.42194,
+    "thermal_samples": 140,
+    "thermal_pauses": 0,
+    "paced_waits": 41,
+    "host_swapout_pages": 0,
+    "body_kernel": "avx2",
+    "head_kernel": "avx2",
+    "length": 6,
+    "capacity": 1024,
+    "kv_bytes": 29360128,
+    "rope_bytes": 524288,
+    "workspace_bytes": 1366016,
+    "reserved_bytes": 39757824,
+    "evaluated_tokens": 7,
+    "staged_tokens": 0,
+    "computed_stage_tokens": 4,
+    "committed_tokens": 6,
+    "rejected_tokens": 1,
+    "failed_stages": 0,
+    "batch_workspace_bytes": 8376320,
+    "staged_logit_bytes": 4861952,
+    "diagnostic_bytes": 2392064,
+    "staged_kv_bytes": 0,
+    "output_calls": 6,
+    "attention_ms": 62.79898700000002,
+    "ffn_ms": 348.9913579999998,
+    "output_ms": 68.82423800000001,
+    "guarded_wall_ms": 1045.467284
+  },
+  "process": {
+    "rss_bytes": 1203253248,
+    "peak_rss_bytes": 1203253248,
+    "anonymous_bytes": 113664000,
+    "file_backed_bytes": 1089589248,
+    "swap_bytes": 0
+  },
+  "swap_after": {
+    "pswpin": 238126,
+    "pswpout": 555129
+  },
+  "elapsed_seconds": 5.116750561001027
+}

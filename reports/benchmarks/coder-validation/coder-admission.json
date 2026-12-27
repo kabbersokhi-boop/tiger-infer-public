@@ -1,0 +1,324 @@
+{
+  "status": "acquisition_stopped",
+  "minimum_host_bytes": 1871533632,
+  "admission_samples": [
+    {
+      "package_millicelsius": 84000,
+      "host_available_bytes": 1710645248,
+      "host_swap_pages": {
+        "pswpin": 18471342,
+        "pswpout": 26742315
+      }
+    },
+    {
+      "package_millicelsius": 87000,
+      "host_available_bytes": 1763655680,
+      "host_swap_pages": {
+        "pswpin": 18471348,
+        "pswpout": 26753847
+      }
+    },
+    {
+      "package_millicelsius": 70050,
+      "host_available_bytes": 1764704256,
+      "host_swap_pages": {
+        "pswpin": 18471348,
+        "pswpout": 26755220
+      }
+    },
+    {
+      "package_millicelsius": 71050,
+      "host_available_bytes": 1725468672,
+      "host_swap_pages": {
+        "pswpin": 18471359,
+        "pswpout": 26755220
+      }
+    },
+    {
+      "package_millicelsius": 75000,
+      "host_available_bytes": 1722560512,
+      "host_swap_pages": {
+        "pswpin": 18471360,
+        "pswpout": 26755220
+      }
+    },
+    {
+      "package_millicelsius": 75000,
+      "host_available_bytes": 1718169600,
+      "host_swap_pages": {
+        "pswpin": 18471360,
+        "pswpout": 26755220
+      }
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 1717186560,
+      "host_swap_pages": {
+        "pswpin": 18471361,
+        "pswpout": 26755220
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1790664704,
+      "host_swap_pages": {
+        "pswpin": 18471370,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 69000,
+      "host_available_bytes": 1777242112,
+      "host_swap_pages": {
+        "pswpin": 18471370,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 78050,
+      "host_available_bytes": 1756889088,
+      "host_swap_pages": {
+        "pswpin": 18471422,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 78050,
+      "host_available_bytes": 1752956928,
+      "host_swap_pages": {
+        "pswpin": 18471422,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1751461888,
+      "host_swap_pages": {
+        "pswpin": 18471429,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1780875264,
+      "host_swap_pages": {
+        "pswpin": 18471452,
+        "pswpout": 26767776
+      }
+    },
+    {
+      "package_millicelsius": 69000,
+      "host_available_bytes": 1803862016,
+      "host_swap_pages": {
+        "pswpin": 18471455,
+        "pswpout": 26769473
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1795670016,
+      "host_swap_pages": {
+        "pswpin": 18471462,
+        "pswpout": 26769473
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1789067264,
+      "host_swap_pages": {
+        "pswpin": 18471495,
+        "pswpout": 26769473
+      }
+    },
+    {
+      "package_millicelsius": 66050,
+      "host_available_bytes": 1786486784,
+      "host_swap_pages": {
+        "pswpin": 18471498,
+        "pswpout": 26769473
+      }
+    },
+    {
+      "package_millicelsius": 84000,
+      "host_available_bytes": 1789452288,
+      "host_swap_pages": {
+        "pswpin": 18471498,
+        "pswpout": 26771897
+      }
+    },
+    {
+      "package_millicelsius": 86000,
+      "host_available_bytes": 1803587584,
+      "host_swap_pages": {
+        "pswpin": 18471498,
+        "pswpout": 26775750
+      }
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 1841561600,
+      "host_swap_pages": {
+        "pswpin": 18471530,
+        "pswpout": 26783926
+      }
+    },
+    {
+      "package_millicelsius": 70050,
+      "host_available_bytes": 1836281856,
+      "host_swap_pages": {
+        "pswpin": 18471543,
+        "pswpout": 26783926
+      }
+    },
+    {
+      "package_millicelsius": 70050,
+      "host_available_bytes": 1833103360,
+      "host_swap_pages": {
+        "pswpin": 18471555,
+        "pswpout": 26783926
+      }
+    },
+    {
+      "package_millicelsius": 68050,
+      "host_available_bytes": 1818587136,
+      "host_swap_pages": {
+        "pswpin": 18471557,
+        "pswpout": 26783926
+      }
+    },
+    {
+      "package_millicelsius": 68050,
+      "host_available_bytes": 1816739840,
+      "host_swap_pages": {
+        "pswpin": 18471619,
+        "pswpout": 26783926
+      }
+    },
+    {
+      "package_millicelsius": 67000,
+      "host_available_bytes": 1829117952,
+      "host_swap_pages": {
+        "pswpin": 18471696,
+        "pswpout": 26783978
+      }
+    },
+    {
+      "package_millicelsius": 67000,
+      "host_available_bytes": 1860071424,
+      "host_swap_pages": {
+        "pswpin": 18471707,
+        "pswpout": 26791382
+      }
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 1916526592,
+      "host_swap_pages": {
+        "pswpin": 18473302,
+        "pswpout": 26794150
+      }
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 1910046720,
+      "host_swap_pages": {
+        "pswpin": 18473418,
+        "pswpout": 26795691
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1904508928,
+      "host_swap_pages": {
+        "pswpin": 18473462,
+        "pswpout": 26795691
+      }
+    },
+    {
+      "package_millicelsius": 70000,
+      "host_available_bytes": 1886035968,
+      "host_swap_pages": {
+        "pswpin": 18473472,
+        "pswpout": 26795691
+      }
+    },
+    {
+      "package_millicelsius": 73050,
+      "host_available_bytes": 1886806016,
+      "host_swap_pages": {
+        "pswpin": 18473544,
+        "pswpout": 26795779
+      }
+    },
+    {
+      "package_millicelsius": 73050,
+      "host_available_bytes": 1916375040,
+      "host_swap_pages": {
+        "pswpin": 18473815,
+        "pswpout": 26798174
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1913810944,
+      "host_swap_pages": {
+        "pswpin": 18473874,
+        "pswpout": 26798174
+      }
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 1911865344,
+      "host_swap_pages": {
+        "pswpin": 18473874,
+        "pswpout": 26798174
+      }
+    },
+    {
+      "package_millicelsius": 66050,
+      "host_available_bytes": 1893076992,
+      "host_swap_pages": {
+        "pswpin": 18473876,
+        "pswpout": 26798174
+      }
+    },
+    {
+      "package_millicelsius": 66050,
+      "host_available_bytes": 1889124352,
+      "host_swap_pages": {
+        "pswpin": 18473878,
+        "pswpout": 26798174
+      }
+    },
+    {
+      "package_millicelsius": 67000,
+      "host_available_bytes": 1887985664,
+      "host_swap_pages": {
+        "pswpin": 18473883,
+        "pswpout": 26798174
+      }
+    }
+  ],
+  "start": {
+    "package_millicelsius": 67000,
+    "host_available_bytes": 1887985664,
+    "host_swap_pages": {
+      "pswpin": 18473883,
+      "pswpout": 26798174
+    }
+  },
+  "policy": "five half-second observations below 72 C without new swap-out",
+  "acquisition_returncode": 1,
+  "post_acquisition": {
+    "package_millicelsius": 100000,
+    "host_available_bytes": 1243152384,
+    "host_swap_pages": {
+      "pswpin": 18488212,
+      "pswpout": 26798268
+    }
+  },
+  "reason": "ThermalAbort: thermal limit or lost telemetry during cooldown",
+  "partial_bytes": 91676672,
+  "published": false,
+  "model_load_attempted": false
+}

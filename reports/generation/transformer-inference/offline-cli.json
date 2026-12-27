@@ -1,0 +1,163 @@
+{
+  "prompt_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    3838,
+    374,
+    220,
+    17,
+    488,
+    220,
+    17,
+    30,
+    21806,
+    448,
+    1172,
+    279,
+    1372,
+    13,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "generated_ids": [
+    19,
+    151645
+  ],
+  "decode_steps": [
+    {
+      "wall_seconds": 0.0506415159907192,
+      "cooldown_seconds": 0.0,
+      "output_head_ms": 8.365009,
+      "attention_ms": 9.475429999999903,
+      "ffn_ms": 15.277963999999997
+    }
+  ],
+  "kernel": "auto",
+  "process_before": {
+    "rss_bytes": 559157248,
+    "peak_rss_bytes": 559157248,
+    "anonymous_bytes": 122355712,
+    "file_backed_bytes": 436801536,
+    "swap_bytes": 0
+  },
+  "system_swap_before": {
+    "pswpin": 775173,
+    "pswpout": 1645884
+  },
+  "time_to_first_token_seconds": 8.989418575001764,
+  "prefill": {
+    "peak_millicelsius": 94000,
+    "cooldown_ms": 7100.492795000001,
+    "thermal_samples": 375,
+    "thermal_pauses": 12,
+    "host_swapout_pages": 0,
+    "body_kernel": "avx2",
+    "head_kernel": "avx2",
+    "length": 43,
+    "capacity": 1024,
+    "kv_bytes": 12582912,
+    "rope_bytes": 262144,
+    "workspace_bytes": 1300480,
+    "reserved_bytes": 14276608,
+    "evaluated_tokens": 43,
+    "output_calls": 1,
+    "attention_ms": 415.4200010000003,
+    "ffn_ms": 830.0629259999997,
+    "output_ms": 11.424917,
+    "guarded_wall_ms": 8989.227395
+  },
+  "stop": "official_eog",
+  "text": "4",
+  "session": {
+    "peak_millicelsius": 94000,
+    "cooldown_ms": 7100.492795000001,
+    "thermal_samples": 386,
+    "thermal_pauses": 12,
+    "host_swapout_pages": 0,
+    "body_kernel": "avx2",
+    "head_kernel": "avx2",
+    "length": 44,
+    "capacity": 1024,
+    "kv_bytes": 12582912,
+    "rope_bytes": 262144,
+    "workspace_bytes": 1300480,
+    "reserved_bytes": 14276608,
+    "evaluated_tokens": 44,
+    "output_calls": 2,
+    "attention_ms": 424.8954310000002,
+    "ffn_ms": 845.3408899999997,
+    "output_ms": 19.789926,
+    "guarded_wall_ms": 9039.665804
+  },
+  "process_after": {
+    "rss_bytes": 574582784,
+    "peak_rss_bytes": 574582784,
+    "anonymous_bytes": 122380288,
+    "file_backed_bytes": 452202496,
+    "swap_bytes": 0
+  },
+  "system_swap_after": {
+    "pswpin": 775322,
+    "pswpout": 1645884
+  },
+  "model": "draft",
+  "load_seconds": 0.4458346209867159,
+  "load_guard": {
+    "boundary": {
+      "peak_millicelsius": 86000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 2,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 209
+    },
+    "native_integrity": {
+      "peak_millicelsius": 88000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 73,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 209
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 428730208,
+    "mapped_rss_bytes": 426618880,
+    "parser_owned_upper_bound_bytes": 85248,
+    "model_extra_reservation_bytes": 252032,
+    "tensor_bytes": 422782464
+  },
+  "worker_placement": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  }
+}

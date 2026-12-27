@@ -1,0 +1,275 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52117504,
+      "peak_rss_bytes": 52117504,
+      "anonymous_bytes": 29356032,
+      "file_backed_bytes": 22761472,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3245703168,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5516353536
+    },
+    "system_swap_pages": {
+      "pswpin": 932821,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52113408,
+      "Pss": 43244544,
+      "Pss_Anon": 29351936,
+      "Pss_File": 13892608,
+      "Anonymous": 29351936,
+      "Swap": 0
+    },
+    "minor_faults": 11592,
+    "major_faults": 0
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.34328653999546077,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 91000,
+      "cooldown_ms": 1026.303911,
+      "thermal_samples": 6,
+      "thermal_pauses": 1,
+      "paced_waits": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 84000,
+      "cooldown_ms": 137.26915400000001,
+      "thermal_samples": 45,
+      "thermal_pauses": 0,
+      "paced_waits": 14,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "multi_turn": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        85984,
+        30637,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        5050,
+        5562,
+        374,
+        49805,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        3925,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        48940,
+        594,
+        829,
+        30,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        43,
+        8565,
+        13,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.5490052320092218,
+          "cooldown_seconds": 1.3793039790000012,
+          "output_head_ms": 12.52483800000001,
+          "attention_ms": 34.273499000000015,
+          "ffn_ms": 62.69771600000013
+        },
+        {
+          "wall_seconds": 0.2734501340019051,
+          "cooldown_seconds": 0.11906508200000099,
+          "output_head_ms": 12.580751999999997,
+          "attention_ms": 28.01250600000003,
+          "ffn_ms": 57.98630599999933
+        },
+        {
+          "wall_seconds": 1.5881032130128006,
+          "cooldown_seconds": 1.4193192999999984,
+          "output_head_ms": 23.200831000000022,
+          "attention_ms": 27.608776999999918,
+          "ffn_ms": 57.50847599999997
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1252208640,
+        "peak_rss_bytes": 1252208640,
+        "anonymous_bytes": 159776768,
+        "file_backed_bytes": 1092431872,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 932845,
+        "pswpout": 1901091
+      },
+      "time_to_first_token_seconds": 10.632404990014038,
+      "prefill": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 5581.153197999996,
+        "thermal_samples": 986,
+        "thermal_pauses": 3,
+        "paced_waits": 356,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 37,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 37,
+        "output_calls": 1,
+        "attention_ms": 864.2834700000003,
+        "ffn_ms": 2375.8952040000004,
+        "output_ms": 21.686667,
+        "guarded_wall_ms": 10632.100192
+      },
+      "stop": "official_eog",
+      "text": "Luna.",
+      "session": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 8498.841558999997,
+        "thermal_samples": 1099,
+        "thermal_pauses": 5,
+        "paced_waits": 391,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 40,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 40,
+        "output_calls": 4,
+        "attention_ms": 954.1782520000003,
+        "ffn_ms": 2554.087702,
+        "output_ms": 69.99308800000003,
+        "guarded_wall_ms": 14041.834148
+      },
+      "process_after": {
+        "rss_bytes": 1252208640,
+        "peak_rss_bytes": 1252208640,
+        "anonymous_bytes": 159776768,
+        "file_backed_bytes": 1092431872,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 932923,
+        "pswpout": 1901091
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Brief replies."
+        },
+        {
+          "role": "user",
+          "content": "My dog is Luna."
+        },
+        {
+          "role": "assistant",
+          "content": "OK."
+        },
+        {
+          "role": "user",
+          "content": "Dog's name?"
+        }
+      ]
+    }
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 156618752,
+      "peak_rss_bytes": 1252016128,
+      "anonymous_bytes": 130416640,
+      "file_backed_bytes": 26202112,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3112144896,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5517127680
+    },
+    "system_swap_pages": {
+      "pswpin": 932923,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 156618752,
+      "Pss": 147429376,
+      "Pss_Anon": 130416640,
+      "Pss_File": 17012736,
+      "Anonymous": 130416640,
+      "Swap": 0
+    },
+    "minor_faults": 57908,
+    "major_faults": 0
+  },
+  "guard": {
+    "peak_millicelsius": 86000,
+    "cooldown_ms": 255.188858,
+    "thermal_samples": 2,
+    "thermal_pauses": 1,
+    "paced_waits": 0,
+    "host_swapout_pages": 0
+  }
+}

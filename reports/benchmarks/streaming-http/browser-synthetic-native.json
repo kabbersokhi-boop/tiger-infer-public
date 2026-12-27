@@ -1,0 +1,34 @@
+{
+  "profile": "native-dual",
+  "verdict": "aborted",
+  "errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ],
+  "observations": {
+    "api_version": 1,
+    "ready": false,
+    "worker_busy": false,
+    "system": {
+      "process": {
+        "rss_bytes": 83300352,
+        "peak_rss_bytes": 83300352,
+        "anonymous_bytes": 56279040,
+        "file_backed_bytes": 27021312,
+        "swap_bytes": 0
+      },
+      "host_available_bytes": 2391252992,
+      "host_swap_pages": {
+        "pswpin": 1103637,
+        "pswpout": 2112769
+      },
+      "package_millicelsius": 68000,
+      "rss_limit_bytes": 2000000000,
+      "service_sampled_peak_millicelsius": 100000,
+      "age_ms": 75.38081399980001,
+      "source": "Linux procfs and thermal sysfs"
+    },
+    "cache": null,
+    "request": null
+  },
+  "requests": []
+}

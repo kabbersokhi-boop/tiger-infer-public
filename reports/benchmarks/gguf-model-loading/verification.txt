@@ -1,0 +1,323 @@
+$ scripts/verify.sh  # at accepted kernel baseline baseline
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/release
+ninja: no work to do.
+Test project ./build/release
+    Start 1: native.format
+1/7 Test #1: native.format ....................   Passed    0.01 sec
+    Start 2: native.gemv
+2/7 Test #2: native.gemv ......................   Passed    0.00 sec
+    Start 3: native.validation
+3/7 Test #3: native.validation ................   Passed    0.00 sec
+    Start 4: native.bounds
+4/7 Test #4: native.bounds ....................   Passed    0.01 sec
+    Start 5: native.rmsnorm
+5/7 Test #5: native.rmsnorm ...................   Passed    0.00 sec
+    Start 6: native.swiglu
+6/7 Test #6: native.swiglu ....................   Passed    0.00 sec
+    Start 7: native.placement
+7/7 Test #7: native.placement .................   Passed    0.00 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   0.03 sec
+...............................................................          [100%]
+==================================== PASSES ====================================
+_____________________ test_random_gemv[shape0-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+______________________ test_random_gemv[shape0-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape0-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape1-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (3, 96) {'max_absolute_error': 3.6493474908638746e-08, 'max_normalized_error': 0.0002742183898819235}
+______________________ test_random_gemv[shape1-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (3, 96) {'max_absolute_error': 1.5570276445942e-07, 'max_normalized_error': 0.0011699779611866832}
+_____________________ test_random_gemv[shape1-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (3, 96) {'max_absolute_error': 3.277928044553846e-07, 'max_normalized_error': 0.0015173007527275958}
+_____________________ test_random_gemv[shape2-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (9, 448) {'max_absolute_error': 2.3080458877444698e-07, 'max_normalized_error': 0.00028866336834626764}
+______________________ test_random_gemv[shape2-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (9, 448) {'max_absolute_error': 1.3465830477343843e-06, 'max_normalized_error': 0.001390616142057354}
+_____________________ test_random_gemv[shape2-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (9, 448) {'max_absolute_error': 1.6308916812590724e-06, 'max_normalized_error': 0.0017812053365930539}
+_____________________ test_random_gemv[shape3-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (4864, 896) {'max_absolute_error': 1.9060607030496612e-06, 'max_normalized_error': 0.0008473610049220666}
+______________________ test_random_gemv[shape3-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (4864, 896) {'max_absolute_error': 5.167292677299429e-06, 'max_normalized_error': 0.0022980576596285766}
+_____________________ test_random_gemv[shape3-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (4864, 896) {'max_absolute_error': 5.448532771623604e-06, 'max_normalized_error': 0.0023047204552537775}
+_____________________ test_random_gemv[shape4-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1024, 1536) {'max_absolute_error': 1.9018523289560108e-06, 'max_normalized_error': 0.0005103709580601131}
+______________________ test_random_gemv[shape4-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1024, 1536) {'max_absolute_error': 8.870522009374326e-06, 'max_normalized_error': 0.002307650085968451}
+_____________________ test_random_gemv[shape4-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1024, 1536) {'max_absolute_error': 7.916847692968076e-06, 'max_normalized_error': 0.002059553455813535}
+63 passed in 1.41s
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/sanitize
+ninja: no work to do.
+Test project ./build/sanitize
+    Start 1: native.format
+1/7 Test #1: native.format ....................   Passed    0.01 sec
+    Start 2: native.gemv
+2/7 Test #2: native.gemv ......................   Passed    0.02 sec
+    Start 3: native.validation
+3/7 Test #3: native.validation ................   Passed    0.02 sec
+    Start 4: native.bounds
+4/7 Test #4: native.bounds ....................   Passed    0.01 sec
+    Start 5: native.rmsnorm
+5/7 Test #5: native.rmsnorm ...................   Passed    0.01 sec
+    Start 6: native.swiglu
+6/7 Test #6: native.swiglu ....................   Passed    0.01 sec
+    Start 7: native.placement
+7/7 Test #7: native.placement .................   Passed    0.02 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   0.11 sec
+...............................................................          [100%]
+63 passed in 2.12s
+
+$ TIGER_HARDWARE_REPORTS=build/gguf-model-loading/hardware scripts/verify.sh
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/release
+[1/6] Building CXX object CMakeFiles/tiger_core.dir/csrc/mapped_file.cpp.o
+[2/6] Linking CXX static library libtiger_core.a
+[3/6] Linking CXX executable tiger_isa_check
+[4/6] Linking CXX shared module _tiger_core.cpython-314-x86_64-linux-gnu.so
+[5/6] Linking CXX executable tiger_native_tests
+[6/6] Linking CXX executable tiger_gguf_tests
+Test project ./build/release
+      Start  1: gguf.valid
+ 1/10 Test  #1: gguf.valid .......................   Passed    0.00 sec
+      Start  2: gguf.malformed
+ 2/10 Test  #2: gguf.malformed ...................   Passed    0.00 sec
+      Start  3: gguf.mutations
+ 3/10 Test  #3: gguf.mutations ...................   Passed    0.01 sec
+      Start  4: native.format
+ 4/10 Test  #4: native.format ....................   Passed    0.00 sec
+      Start  5: native.gemv
+ 5/10 Test  #5: native.gemv ......................   Passed    0.00 sec
+      Start  6: native.validation
+ 6/10 Test  #6: native.validation ................   Passed    0.00 sec
+      Start  7: native.bounds
+ 7/10 Test  #7: native.bounds ....................   Passed    0.01 sec
+      Start  8: native.rmsnorm
+ 8/10 Test  #8: native.rmsnorm ...................   Passed    0.00 sec
+      Start  9: native.swiglu
+ 9/10 Test  #9: native.swiglu ....................   Passed    0.00 sec
+      Start 10: native.placement
+10/10 Test #10: native.placement .................   Passed    0.00 sec
+
+100% tests passed out of 10
+
+Total Test time (real) =   0.04 sec
+........................................................................ [ 60%]
+...............................................                          [100%]
+==================================== PASSES ====================================
+_____________________ test_random_gemv[shape0-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+______________________ test_random_gemv[shape0-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape0-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape1-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (3, 96) {'max_absolute_error': 3.6493474908638746e-08, 'max_normalized_error': 0.0002742183898819235}
+______________________ test_random_gemv[shape1-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (3, 96) {'max_absolute_error': 1.5570276445942e-07, 'max_normalized_error': 0.0011699779611866832}
+_____________________ test_random_gemv[shape1-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (3, 96) {'max_absolute_error': 3.277928044553846e-07, 'max_normalized_error': 0.0015173007527275958}
+_____________________ test_random_gemv[shape2-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (9, 448) {'max_absolute_error': 2.3080458877444698e-07, 'max_normalized_error': 0.00028866336834626764}
+______________________ test_random_gemv[shape2-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (9, 448) {'max_absolute_error': 1.3465830477343843e-06, 'max_normalized_error': 0.001390616142057354}
+_____________________ test_random_gemv[shape2-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (9, 448) {'max_absolute_error': 1.6308916812590724e-06, 'max_normalized_error': 0.0017812053365930539}
+_____________________ test_random_gemv[shape3-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (4864, 896) {'max_absolute_error': 1.9060607030496612e-06, 'max_normalized_error': 0.0008473610049220666}
+______________________ test_random_gemv[shape3-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (4864, 896) {'max_absolute_error': 5.167292677299429e-06, 'max_normalized_error': 0.0022980576596285766}
+_____________________ test_random_gemv[shape3-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (4864, 896) {'max_absolute_error': 5.448532771623604e-06, 'max_normalized_error': 0.0023047204552537775}
+_____________________ test_random_gemv[shape4-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1024, 1536) {'max_absolute_error': 1.9018523289560108e-06, 'max_normalized_error': 0.0005103709580601131}
+______________________ test_random_gemv[shape4-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1024, 1536) {'max_absolute_error': 8.870522009374326e-06, 'max_normalized_error': 0.002307650085968451}
+_____________________ test_random_gemv[shape4-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1024, 1536) {'max_absolute_error': 7.916847692968076e-06, 'max_normalized_error': 0.002059553455813535}
+119 passed in 1.07s
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/sanitize
+[1/6] Building CXX object CMakeFiles/tiger_core.dir/csrc/mapped_file.cpp.o
+[2/6] Linking CXX static library libtiger_core.a
+[3/6] Linking CXX executable tiger_isa_check
+[4/6] Linking CXX executable tiger_native_tests
+[5/6] Linking CXX shared module _tiger_core.cpython-314-x86_64-linux-gnu.so
+[6/6] Linking CXX executable tiger_gguf_tests
+Test project ./build/sanitize
+      Start  1: gguf.valid
+ 1/10 Test  #1: gguf.valid .......................   Passed    0.02 sec
+      Start  2: gguf.malformed
+ 2/10 Test  #2: gguf.malformed ...................   Passed    0.01 sec
+      Start  3: gguf.mutations
+ 3/10 Test  #3: gguf.mutations ...................   Passed    0.07 sec
+      Start  4: native.format
+ 4/10 Test  #4: native.format ....................   Passed    0.01 sec
+      Start  5: native.gemv
+ 5/10 Test  #5: native.gemv ......................   Passed    0.01 sec
+      Start  6: native.validation
+ 6/10 Test  #6: native.validation ................   Passed    0.01 sec
+      Start  7: native.bounds
+ 7/10 Test  #7: native.bounds ....................   Passed    0.01 sec
+      Start  8: native.rmsnorm
+ 8/10 Test  #8: native.rmsnorm ...................   Passed    0.01 sec
+      Start  9: native.swiglu
+ 9/10 Test  #9: native.swiglu ....................   Passed    0.01 sec
+      Start 10: native.placement
+10/10 Test #10: native.placement .................   Passed    0.01 sec
+
+100% tests passed out of 10
+
+Total Test time (real) =   0.17 sec
+........................................................................ [ 60%]
+...............................................                          [100%]
+119 passed in 2.23s
+
+$ cmake -S . -B build/native -G Ninja -DCMAKE_BUILD_TYPE=Release -DTIGER_PYTHON=OFF
+$ cmake --build build/native --parallel 2
+$ .venv/bin/python py/hardware_probe.py run --check build/native/tiger_isa_check -- ctest --test-dir build/native --output-on-failure
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/native
+[1/9] Building CXX object CMakeFiles/tiger_core.dir/csrc/mapped_file.cpp.o
+[2/9] Building CXX object CMakeFiles/tiger_core.dir/csrc/gguf.cpp.o
+[3/9] Building CXX object CMakeFiles/tiger_core.dir/csrc/model_config.cpp.o
+[4/9] Building CXX object CMakeFiles/tiger_core.dir/csrc/tensor.cpp.o
+[5/9] Linking CXX static library libtiger_core.a
+[6/9] Linking CXX executable tiger_isa_check
+[7/9] Linking CXX executable tiger_native_tests
+[8/9] Building CXX object CMakeFiles/tiger_gguf_tests.dir/tests/native/test_gguf.cpp.o
+In file included from /usr/include/c++/16/bits/char_traits.h:59,
+                 from /usr/include/c++/16/string_view:51,
+                 from ./csrc/model_config.hpp:5,
+                 from ./csrc/gguf.hpp:3,
+                 from ./tests/native/test_gguf.cpp:1:
+In function ‘constexpr _Tp* std::construct_at(_Tp*, _Args&& ...) [with _Tp = unsigned char; _Args = {unsigned char}]’,
+    inlined from ‘static constexpr void std::allocator_traits<std::allocator<_CharT> >::construct(allocator_type&, _Up*, _Args&& ...) [with _Up = unsigned char; _Args = {unsigned char}; _Tp = unsigned char]’ at /usr/include/c++/16/bits/alloc_traits.h:716:21,
+    inlined from ‘constexpr std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {unsigned char}; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/16/bits/vector.tcc:121:30,
+    inlined from ‘constexpr void std::vector<_Tp, _Alloc>::push_back(value_type&&) [with _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/16/bits/stl_vector.h:1424:21,
+    inlined from ‘void {anonymous}::number(Buffer&, uint64_t, unsigned int)’ at ./tests/native/test_gguf.cpp:28:22,
+    inlined from ‘{anonymous}::Fixture {anonymous}::fixture()’ at ./tests/native/test_gguf.cpp:68:11:
+/usr/include/c++/16/bits/stl_construct.h:110:16: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  110 |         return ::new(__loc) _Tp(std::forward<_Args>(__args)...);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++allocator.h:33,
+                 from /usr/include/c++/16/bits/allocator.h:46,
+                 from /usr/include/c++/16/string:46,
+                 from /usr/include/c++/16/stdexcept:41,
+                 from /usr/include/c++/16/system_error:45,
+                 from /usr/include/c++/16/bits/fs_fwd.h:35,
+                 from /usr/include/c++/16/filesystem:54,
+                 from ./csrc/mapped_file.hpp:5,
+                 from ./csrc/tensor.hpp:3,
+                 from ./csrc/gguf.hpp:4:
+In member function ‘constexpr _Tp* std::__new_allocator<_Tp>::allocate(size_type, const void*) [with _Tp = unsigned char]’,
+    inlined from ‘constexpr _Tp* std::allocator< <template-parameter-1-1> >::allocate(std::size_t) [with _Tp = unsigned char]’ at /usr/include/c++/16/bits/allocator.h:206:40,
+    inlined from ‘static constexpr _Tp* std::allocator_traits<std::allocator<_CharT> >::allocate(allocator_type&, size_type) [with _Tp = unsigned char]’ at /usr/include/c++/16/bits/alloc_traits.h:638:28,
+    inlined from ‘constexpr std::_Vector_base<_Tp, _Alloc>::pointer std::_Vector_base<_Tp, _Alloc>::_M_allocate(std::size_t) [with _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/16/bits/stl_vector.h:389:33,
+    inlined from ‘constexpr void std::vector<_Tp, _Alloc>::_M_range_initialize_n(_Iterator, _Sentinel, size_type) [with _Iterator = const unsigned char*; _Sentinel = const unsigned char*; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/16/bits/stl_vector.h:1975:23,
+    inlined from ‘constexpr std::vector<_Tp, _Alloc>::vector(std::initializer_list<_Tp>, const allocator_type&) [with _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/16/bits/stl_vector.h:702:23,
+    inlined from ‘{anonymous}::Fixture {anonymous}::fixture()’ at ./tests/native/test_gguf.cpp:67:37:
+/usr/include/c++/16/bits/new_allocator.h:162:75: note: at offset 4 into destination object of size 4 allocated by ‘operator new’
+  162 |           return static_cast<_Tp*>(_GLIBCXX_OPERATOR_NEW(__n * sizeof(_Tp)));
+      |                                                                           ^
+[9/9] Linking CXX executable tiger_gguf_tests
+Test project ./build/native
+      Start  1: gguf.valid
+ 1/10 Test  #1: gguf.valid .......................   Passed    0.00 sec
+      Start  2: gguf.malformed
+ 2/10 Test  #2: gguf.malformed ...................   Passed    0.00 sec
+      Start  3: gguf.mutations
+ 3/10 Test  #3: gguf.mutations ...................   Passed    0.01 sec
+      Start  4: native.format
+ 4/10 Test  #4: native.format ....................   Passed    0.00 sec
+      Start  5: native.gemv
+ 5/10 Test  #5: native.gemv ......................   Passed    0.00 sec
+      Start  6: native.validation
+ 6/10 Test  #6: native.validation ................   Passed    0.00 sec
+      Start  7: native.bounds
+ 7/10 Test  #7: native.bounds ....................   Passed    0.00 sec
+      Start  8: native.rmsnorm
+ 8/10 Test  #8: native.rmsnorm ...................   Passed    0.00 sec
+      Start  9: native.swiglu
+ 9/10 Test  #9: native.swiglu ....................   Passed    0.00 sec
+      Start 10: native.placement
+10/10 Test #10: native.placement .................   Passed    0.00 sec
+
+100% tests passed out of 10
+
+Total Test time (real) =   0.03 sec
+
+$ ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1:print_stacktrace=1 .venv/bin/python py/hardware_probe.py run --check build/sanitize/tiger_isa_check -- ctest --preset sanitize -V -R gguf.mutations
+UpdateCTestConfiguration  from :./DartConfiguration.tcl
+Test project ./build/sanitize
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 3
+    Start 3: gguf.mutations
+
+3: Test command: ./build/sanitize/tiger_gguf_tests "mutations"
+3: Working Directory: ./build/sanitize
+3: Test timeout computed to be: 20
+3: 240 mutations, 237 controlled rejections
+1/1 Test #3: gguf.mutations ...................   Passed    0.08 sec
+
+The following tests passed:
+	gguf.mutations
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.08 sec
+
+$ .venv-reference/bin/python py/hardware_probe.py run -- .venv-reference/bin/python -m pytest -q tests/real
+..                                                                       [100%]
+2 passed in 3.91s

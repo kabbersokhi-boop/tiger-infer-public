@@ -1,0 +1,78 @@
+{
+  "version": 4,
+  "configurePresets": [
+    {
+      "name": "release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "Python_EXECUTABLE": "${sourceDir}/.venv/bin/python"
+      }
+    },
+    {
+      "name": "sanitize",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/sanitize",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "TIGER_SANITIZE": "ON",
+        "TIGER_PYTHON": "ON"
+      }
+    },
+    {
+      "name": "portable",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/portable",
+      "cacheVariables": {
+        "TIGER_PORTABLE": "ON"
+      }
+    },
+    {
+      "name": "portable-sanitize",
+      "inherits": "sanitize",
+      "binaryDir": "${sourceDir}/build/portable-sanitize",
+      "cacheVariables": {
+        "TIGER_PORTABLE": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "jobs": 2
+    },
+    {
+      "name": "sanitize",
+      "configurePreset": "sanitize",
+      "jobs": 2
+    },
+    {
+      "name": "portable",
+      "configurePreset": "portable",
+      "jobs": 2
+    },
+    {
+      "name": "portable-sanitize",
+      "configurePreset": "portable-sanitize",
+      "jobs": 2
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "sanitize",
+      "configurePreset": "sanitize",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

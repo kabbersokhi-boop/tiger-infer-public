@@ -1,0 +1,207 @@
+{
+  "status": "admitted",
+  "minimum_host_available_bytes": 2300263808,
+  "start_below_millicelsius": 76000,
+  "consecutive_samples_required": 6,
+  "sample_interval_ms": 500,
+  "samples": [
+    {
+      "package_millicelsius": 88000,
+      "host_available_bytes": 2940563456,
+      "host_swap_pages": {
+        "pswpin": 1316546,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 2.524158000596799
+    },
+    {
+      "package_millicelsius": 88000,
+      "host_available_bytes": 2936619008,
+      "host_swap_pages": {
+        "pswpin": 1316547,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 504.8959300002025
+    },
+    {
+      "package_millicelsius": 72050,
+      "host_available_bytes": 2936098816,
+      "host_swap_pages": {
+        "pswpin": 1316558,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 1010.3041040019889
+    },
+    {
+      "package_millicelsius": 68000,
+      "host_available_bytes": 2951135232,
+      "host_swap_pages": {
+        "pswpin": 1316558,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 1517.3207750012807
+    },
+    {
+      "package_millicelsius": 69000,
+      "host_available_bytes": 2955751424,
+      "host_swap_pages": {
+        "pswpin": 1316560,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 2022.2187459985435
+    },
+    {
+      "package_millicelsius": 78050,
+      "host_available_bytes": 2956124160,
+      "host_swap_pages": {
+        "pswpin": 1316560,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 2525.978313999076
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 2950402048,
+      "host_swap_pages": {
+        "pswpin": 1316561,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 3029.1878940006427
+    },
+    {
+      "package_millicelsius": 68000,
+      "host_available_bytes": 2957918208,
+      "host_swap_pages": {
+        "pswpin": 1316562,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 3532.6017789993784
+    },
+    {
+      "package_millicelsius": 68000,
+      "host_available_bytes": 2957664256,
+      "host_swap_pages": {
+        "pswpin": 1316562,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 4037.25020300044
+    },
+    {
+      "package_millicelsius": 68000,
+      "host_available_bytes": 2958213120,
+      "host_swap_pages": {
+        "pswpin": 1316562,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 4542.090103001101
+    },
+    {
+      "package_millicelsius": 80000,
+      "host_available_bytes": 2919116800,
+      "host_swap_pages": {
+        "pswpin": 1316569,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 5044.443542999943
+    },
+    {
+      "package_millicelsius": 80000,
+      "host_available_bytes": 2927628288,
+      "host_swap_pages": {
+        "pswpin": 1316569,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 5546.748320000916
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 2932588544,
+      "host_swap_pages": {
+        "pswpin": 1316571,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 6050.227398998686
+    },
+    {
+      "package_millicelsius": 67050,
+      "host_available_bytes": 2949992448,
+      "host_swap_pages": {
+        "pswpin": 1316571,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 6554.762883999501
+    },
+    {
+      "package_millicelsius": 95000,
+      "host_available_bytes": 2956058624,
+      "host_swap_pages": {
+        "pswpin": 1316572,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 7057.2846719987865
+    },
+    {
+      "package_millicelsius": 95000,
+      "host_available_bytes": 2970095616,
+      "host_swap_pages": {
+        "pswpin": 1316572,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 7559.6709700002975
+    },
+    {
+      "package_millicelsius": 68050,
+      "host_available_bytes": 2967056384,
+      "host_swap_pages": {
+        "pswpin": 1316572,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 8064.95866700061
+    },
+    {
+      "package_millicelsius": 68050,
+      "host_available_bytes": 2966331392,
+      "host_swap_pages": {
+        "pswpin": 1316572,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 8569.721130999824
+    },
+    {
+      "package_millicelsius": 66000,
+      "host_available_bytes": 2978689024,
+      "host_swap_pages": {
+        "pswpin": 1316572,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 9074.45768099933
+    },
+    {
+      "package_millicelsius": 66000,
+      "host_available_bytes": 2980147200,
+      "host_swap_pages": {
+        "pswpin": 1316573,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 9579.822832998616
+    },
+    {
+      "package_millicelsius": 66050,
+      "host_available_bytes": 2977738752,
+      "host_swap_pages": {
+        "pswpin": 1316575,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 10084.545878999052
+    },
+    {
+      "package_millicelsius": 66050,
+      "host_available_bytes": 2973270016,
+      "host_swap_pages": {
+        "pswpin": 1316577,
+        "pswpout": 2275803
+      },
+      "elapsed_ms": 10590.022323001904
+    }
+  ]
+}

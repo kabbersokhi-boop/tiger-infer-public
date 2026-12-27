@@ -1,0 +1,17 @@
+/build/
+/.venv/
+__pycache__/
+.pytest_cache/
+*.so
+*.a
+*.o
+*.gguf
+*.safetensors
+*.bin
+.env*
+*.pem
+*.key
+*.tmp
+/models/
+/.venv-reference/
+/wheelhouse/

@@ -1,0 +1,3979 @@
+{
+  "mode": "kernels",
+  "model": "target",
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "before": {
+    "process": {
+      "rss_bytes": 52383744,
+      "peak_rss_bytes": 52383744,
+      "anonymous_bytes": 29454336,
+      "file_backed_bytes": 22929408,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3131641856,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6466904064
+    },
+    "system_swap_pages": {
+      "pswpin": 1147164,
+      "pswpout": 1980956
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52375552,
+      "Pss": 43482112,
+      "Pss_Anon": 29446144,
+      "Pss_File": 14035968,
+      "Anonymous": 29446144,
+      "Swap": 0
+    },
+    "minor_faults": 11582,
+    "major_faults": 43
+  },
+  "page_cache": "unknown, reused files",
+  "model_sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "tensor_bytes": 1060276736,
+    "parser_owned_upper_bound_bytes": 97536,
+    "resident_mapping_bytes": 1066229760,
+    "native_gemv_scratch_heap_bytes": 0,
+    "mapping_ms": 0.016909,
+    "open_and_admission_ms": 0.064803,
+    "parsing_ms_including_config": 7.683681,
+    "integrity_ms": 107.101503
+  },
+  "workloads": [
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 1,
+      "policy": "avx2",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.5899679963476956,
+            "excluding_cooldown_ms": 0.5899679963476956,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1299971",
+                "1": "1162203",
+                "2": "778907",
+                "3": "1192565"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 69000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2257230",
+                "1": "1886322",
+                "2": "907389",
+                "3": "2150682"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 70000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.3955529973609373,
+            "excluding_cooldown_ms": 0.3955529973609373,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3799953",
+                "1": "2606657",
+                "2": "467853",
+                "3": "3670315"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 74000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4124455",
+                "1": "605145",
+                "2": "2163503",
+                "3": "400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 75000
+              }
+            }
+          },
+          "speedup": 1.4915017716560417,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.3519769961712882,
+            "excluding_cooldown_ms": 0.3519769961712882,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4126098",
+                "1": "3634011",
+                "2": "463472",
+                "3": "2595175"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3855959",
+                "1": "2631312",
+                "2": "3227842",
+                "3": "3439500"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.40681099926587194,
+            "excluding_cooldown_ms": 0.40681099926587194,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3751592",
+                "1": "3798750",
+                "2": "3742145",
+                "3": "1948017"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 76000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4200000",
+                "1": "2797526",
+                "2": "3742145",
+                "3": "398718"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "speedup": 1.1557885989455374,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.5047399938339368,
+            "excluding_cooldown_ms": 1.5047399938339368,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3694426",
+                "1": "400420",
+                "2": "578853",
+                "3": "1552725"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 85000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3577444",
+                "1": "1800950",
+                "2": "985151",
+                "3": "2329361"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.36323099629953504,
+            "excluding_cooldown_ms": 0.36323099629953504,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3799955",
+                "1": "3521920",
+                "2": "3602773",
+                "3": "622367"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3954224",
+                "1": "692732",
+                "2": "3602773",
+                "3": "1024676"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 4.142653047685025,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 1,
+      "policy": "avx512",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.3567129897419363,
+            "excluding_cooldown_ms": 0.3567129897419363,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3601699",
+                "1": "2892702",
+                "2": "3193714",
+                "3": "2930191"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3996325",
+                "1": "400000",
+                "2": "2409513",
+                "3": "2930191"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.39729800482746214,
+            "excluding_cooldown_ms": 0.39729800482746214,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4094947",
+                "1": "2959777",
+                "2": "2674597",
+                "3": "2223534"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4115060",
+                "1": "4061844",
+                "2": "2674597",
+                "3": "394432"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 0.897847422860452,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.3935200074920431,
+            "excluding_cooldown_ms": 0.3935200074920431,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "1487571",
+                "2": "3115526",
+                "3": "1717637"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3803456",
+                "1": "788035",
+                "2": "1521193",
+                "3": "2010406"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.48657000297680497,
+            "excluding_cooldown_ms": 0.48657000297680497,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3830079",
+                "1": "729001",
+                "2": "3860888",
+                "3": "2495054"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4200000",
+                "1": "400901",
+                "2": "3274843",
+                "3": "1083936"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.2364555644267803,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.563470006454736,
+            "excluding_cooldown_ms": 0.563470006454736,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3475285",
+                "1": "1622719",
+                "2": "2250844",
+                "3": "1440971"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3276954",
+                "1": "3798378",
+                "2": "2734167",
+                "3": "3562940"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.3786870074691251,
+            "excluding_cooldown_ms": 0.3786870074691251,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "3703873",
+                "2": "3323787",
+                "3": "2008202"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4133578",
+                "1": "400486",
+                "2": "2086547",
+                "3": "723735"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 85000
+              }
+            }
+          },
+          "speedup": 1.4879570604245684,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 2,
+      "policy": "avx2",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.6621970096603036,
+            "excluding_cooldown_ms": 0.6621970096603036,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3737779",
+                "1": "2548599",
+                "2": "445521",
+                "3": "400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800041",
+                "1": "3432313",
+                "2": "1215815",
+                "3": "2507296"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 1.0013150022132322,
+            "excluding_cooldown_ms": 1.0013150022132322,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3300036",
+                "1": "648013",
+                "2": "1743628",
+                "3": "2445372"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4083916",
+                "1": "3026836",
+                "2": "3762157",
+                "3": "2552520"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 0.6613273627146627,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.754491831680023e-07,
+            "cosine": 0.9999999999999488,
+            "normalized_max": 2.692539639063715e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.43558199831750244,
+            "excluding_cooldown_ms": 0.43558199831750244,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2897921",
+                "1": "1900953",
+                "2": "2096651",
+                "3": "468006"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4150930",
+                "1": "1082075",
+                "2": "2308924",
+                "3": "468006"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.6184700032463297,
+            "excluding_cooldown_ms": 0.6184700032463297,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "2958118",
+                "2": "3430385",
+                "3": "2628989"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3677776",
+                "1": "3339883",
+                "2": "3506868",
+                "3": "2684935"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 86000
+              }
+            }
+          },
+          "speedup": 1.419870439171633,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.754491831680023e-07,
+            "cosine": 0.9999999999999488,
+            "normalized_max": 2.692539639063715e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.746844001696445,
+            "excluding_cooldown_ms": 0.746844001696445,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3500000",
+                "1": "2295438",
+                "2": "2402823",
+                "3": "564228"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3438757",
+                "1": "400916",
+                "2": "1990624",
+                "3": "2721536"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5408959987107664,
+            "excluding_cooldown_ms": 0.5408959987107664,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3651112",
+                "1": "2465195",
+                "2": "2828147",
+                "3": "400120"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "1347857",
+                "2": "3799961",
+                "3": "3612778"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.3807534229806815,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.754491831680023e-07,
+            "cosine": 0.9999999999999488,
+            "normalized_max": 2.692539639063715e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 2,
+      "policy": "avx512",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.8280500042019412,
+            "excluding_cooldown_ms": 0.8280500042019412,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3700000",
+                "1": "3700000",
+                "2": "1125663",
+                "3": "3026344"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4021105",
+                "1": "1924343",
+                "2": "699234",
+                "3": "1004255"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.8662969921715558,
+            "excluding_cooldown_ms": 0.8662969921715558,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800043",
+                "1": "1327441",
+                "2": "3800038",
+                "3": "400254"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3068949",
+                "1": "1823135",
+                "2": "3111933",
+                "3": "3547459"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            }
+          },
+          "speedup": 0.9558500279751169,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0960125377337048e-07,
+            "cosine": 0.9999999999999691,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.40529799298383296,
+            "excluding_cooldown_ms": 0.40529799298383296,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3370170",
+                "1": "400000",
+                "2": "2511269",
+                "3": "2873594"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3783547",
+                "1": "1630766",
+                "2": "2710131",
+                "3": "1489141"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.7119539950508624,
+            "excluding_cooldown_ms": 0.7119539950508624,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3366160",
+                "1": "1121666",
+                "2": "2659484",
+                "3": "1317933"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4116993",
+                "1": "2128769",
+                "2": "3324504",
+                "3": "2339626"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.756618605015549,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0960125377337048e-07,
+            "cosine": 0.9999999999999691,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.7940829964354634,
+            "excluding_cooldown_ms": 0.7940829964354634,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4125634",
+                "1": "400606",
+                "2": "3261049",
+                "3": "1777018"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800044",
+                "1": "2053244",
+                "2": "2699829",
+                "3": "1679133"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.3620140050770715,
+            "excluding_cooldown_ms": 0.3620140050770715,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3000033",
+                "1": "2600733",
+                "2": "2999969",
+                "3": "2568257"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3797051",
+                "1": "3800694",
+                "2": "2548265",
+                "3": "2340592"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.193514574847473,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0960125377337048e-07,
+            "cosine": 0.9999999999999691,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 4,
+      "policy": "avx2",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.1707209923770279,
+            "excluding_cooldown_ms": 1.1707209923770279,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3960985",
+                "1": "2119322",
+                "2": "419670",
+                "3": "770575"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3564485",
+                "1": "2013667",
+                "2": "400200",
+                "3": "399172"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.538937994861044,
+            "excluding_cooldown_ms": 0.538937994861044,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3399962",
+                "1": "399856",
+                "2": "930272",
+                "3": "470338"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3853569",
+                "1": "2853576",
+                "2": "612372",
+                "3": "3196959"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.1722739972691634,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.757137099564818e-07,
+            "cosine": 0.9999999999999436,
+            "normalized_max": 2.692539639063715e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.4292550001991913,
+            "excluding_cooldown_ms": 0.4292550001991913,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3882347",
+                "1": "1839481",
+                "2": "2858207",
+                "3": "563551"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4022568",
+                "1": "797175",
+                "2": "3178446",
+                "3": "2626163"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 1.1265950015513226,
+            "excluding_cooldown_ms": 1.1265950015513226,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3699958",
+                "1": "399906",
+                "2": "1038786",
+                "3": "3156178"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4094872",
+                "1": "401564",
+                "2": "486016",
+                "3": "400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.624535534888442,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.757137099564818e-07,
+            "cosine": 0.9999999999999436,
+            "normalized_max": 2.692539639063715e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.4478290104307234,
+            "excluding_cooldown_ms": 1.4478290104307234,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3332712",
+                "1": "1350287",
+                "2": "1386663",
+                "3": "821776"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3799958",
+                "1": "730824",
+                "2": "538711",
+                "3": "400298"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.45584100007545203,
+            "excluding_cooldown_ms": 0.45584100007545203,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3400038",
+                "1": "769583",
+                "2": "3300000",
+                "3": "2603464"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4147306",
+                "1": "939511",
+                "2": "2121199",
+                "3": "947358"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 3.1761710995524206,
+          "error": {
+            "max_absolute": 4.76837158203125e-07,
+            "relative_l2": 2.757137099564818e-07,
+            "cosine": 0.9999999999999436,
+            "normalized_max": 2.692539639063715e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 4,
+      "policy": "avx512",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.919277998036705,
+            "excluding_cooldown_ms": 0.919277998036705,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3300000",
+                "1": "1161185",
+                "2": "1839803",
+                "3": "2183542"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4087910",
+                "1": "2667022",
+                "2": "3666994",
+                "3": "2998951"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.36975101102143526,
+            "excluding_cooldown_ms": 0.36975101102143526,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3500000",
+                "1": "2606069",
+                "2": "3101867",
+                "3": "2191955"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 76000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4138312",
+                "1": "394210",
+                "2": "400872",
+                "3": "2191955"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.486208206698892,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0899174065545377e-07,
+            "cosine": 0.9999999999999608,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.4037199978483841,
+            "excluding_cooldown_ms": 0.4037199978483841,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3658193",
+                "1": "3374112",
+                "2": "886995",
+                "3": "3227307"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4049173",
+                "1": "623953",
+                "2": "2775434",
+                "3": "599853"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 2.240439993329346,
+            "excluding_cooldown_ms": 2.240439993329346,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3696502",
+                "1": "399769",
+                "2": "1677143",
+                "3": "400519"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3843892",
+                "1": "2288735",
+                "2": "1052331",
+                "3": "3020173"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 5.549489758420977,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0899174065545377e-07,
+            "cosine": 0.9999999999999608,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.2772600020980462,
+            "excluding_cooldown_ms": 1.2772600020980462,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4151014",
+                "1": "2113877",
+                "2": "1052331",
+                "3": "1710221"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3799956",
+                "1": "2915435",
+                "2": "3627866",
+                "3": "2894120"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.4454329900909215,
+            "excluding_cooldown_ms": 0.4454329900909215,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4004573",
+                "1": "552762",
+                "2": "3758572",
+                "3": "2703888"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3534731",
+                "1": "2085274",
+                "2": "1916243",
+                "3": "589542"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.86745712713675,
+          "error": {
+            "max_absolute": 4.172325134277344e-07,
+            "relative_l2": 2.0899174065545377e-07,
+            "cosine": 0.9999999999999608,
+            "normalized_max": 2.3559723427694737e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 8,
+      "policy": "avx2",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.497478995588608,
+            "excluding_cooldown_ms": 1.497478995588608,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4146603",
+                "1": "466894",
+                "2": "2541551",
+                "3": "466105"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4148220",
+                "1": "2108313",
+                "2": "3732432",
+                "3": "400998"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.9431400103494525,
+            "excluding_cooldown_ms": 0.9431400103494525,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3032407",
+                "1": "2924156",
+                "2": "3018863",
+                "3": "3013304"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3608688",
+                "1": "996228",
+                "2": "401565",
+                "3": "446282"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 1.5877589532372418,
+          "error": {
+            "max_absolute": 5.960464477539062e-07,
+            "relative_l2": 2.714307248616605e-07,
+            "cosine": 0.999999999999928,
+            "normalized_max": 2.8156247803812673e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.6133749993750826,
+            "excluding_cooldown_ms": 0.6133749993750826,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4136441",
+                "1": "2272535",
+                "2": "1795029",
+                "3": "395379"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4120806",
+                "1": "1888396",
+                "2": "3214347",
+                "3": "2248385"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 1.6864799981703982,
+            "excluding_cooldown_ms": 1.6864799981703982,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3988524",
+                "1": "1596615",
+                "2": "3001532",
+                "3": "2165343"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4130872",
+                "1": "2763946",
+                "2": "464044",
+                "3": "666067"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "speedup": 2.749508864705301,
+          "error": {
+            "max_absolute": 5.960464477539062e-07,
+            "relative_l2": 2.714307248616605e-07,
+            "cosine": 0.999999999999928,
+            "normalized_max": 2.8156247803812673e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.9048569956794381,
+            "excluding_cooldown_ms": 1.9048569956794381,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3596341",
+                "1": "908628",
+                "2": "2767341",
+                "3": "552091"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4129642",
+                "1": "608535",
+                "2": "3730861",
+                "3": "2835672"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.8031259931158274,
+            "excluding_cooldown_ms": 0.8031259931158274,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2905640",
+                "1": "2714955",
+                "2": "3014905",
+                "3": "1223005"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "495192",
+                "2": "3330629",
+                "3": "400978"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.371803443055439,
+          "error": {
+            "max_absolute": 5.960464477539062e-07,
+            "relative_l2": 2.714307248616605e-07,
+            "cosine": 0.999999999999928,
+            "normalized_max": 2.8156247803812673e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "blk.0.ffn_gate.weight",
+      "type": "Q4_0",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 8,
+      "policy": "avx512",
+      "packed_bytes_once": 3538944,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.9814180122921243,
+            "excluding_cooldown_ms": 1.9814180122921243,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4126303",
+                "1": "400192",
+                "2": "2310028",
+                "3": "905512"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "3096638",
+                "2": "2153451",
+                "3": "1205357"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.8776829927228391,
+            "excluding_cooldown_ms": 0.8776829927228391,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3555679",
+                "1": "2412749",
+                "2": "1247082",
+                "3": "2944441"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3466500",
+                "1": "988258",
+                "2": "1819136",
+                "3": "399708"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "speedup": 2.257555437123333,
+          "error": {
+            "max_absolute": 4.917383193969727e-07,
+            "relative_l2": 2.0704765267221953e-07,
+            "cosine": 0.9999999999999373,
+            "normalized_max": 2.3228907054300906e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.8081289997790009,
+            "excluding_cooldown_ms": 0.8081289997790009,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3812773",
+                "1": "400492",
+                "2": "2405187",
+                "3": "1867933"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4142043",
+                "1": "2600563",
+                "2": "1014256",
+                "3": "544180"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 2.26524900062941,
+            "excluding_cooldown_ms": 2.26524900062941,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800043",
+                "1": "754652",
+                "2": "2475566",
+                "3": "2835796"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2942044",
+                "1": "2351846",
+                "2": "2113487",
+                "3": "2788680"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "speedup": 2.8030784704532175,
+          "error": {
+            "max_absolute": 4.917383193969727e-07,
+            "relative_l2": 2.0704765267221953e-07,
+            "cosine": 0.9999999999999373,
+            "normalized_max": 2.3228907054300906e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.6749089991208166,
+            "excluding_cooldown_ms": 1.6749089991208166,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3925978",
+                "1": "400717",
+                "2": "1277844",
+                "3": "3154536"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3823451",
+                "1": "564156",
+                "2": "2872866",
+                "3": "674103"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5917130038142204,
+            "excluding_cooldown_ms": 0.5917130038142204,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3497409",
+                "1": "912449",
+                "2": "883580",
+                "3": "400173"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3799956",
+                "1": "3800076",
+                "2": "2650116",
+                "3": "2773524"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.830610428238427,
+          "error": {
+            "max_absolute": 4.917383193969727e-07,
+            "relative_l2": 2.0704765267221953e-07,
+            "cosine": 0.9999999999999373,
+            "normalized_max": 2.3228907054300906e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 1,
+      "policy": "avx2",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.1317330063320696,
+            "excluding_cooldown_ms": 1.1317330063320696,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "392171",
+                "2": "3800038",
+                "3": "1841555"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 83000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "3561431",
+                "2": "3799944",
+                "3": "2565904"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 85000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5080099945189431,
+            "excluding_cooldown_ms": 0.5080099945189431,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3000000",
+                "1": "399123",
+                "2": "624275",
+                "3": "968975"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3375602",
+                "1": "1773222",
+                "2": "2646060",
+                "3": "3372273"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.227777048764084,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.3987499949289486,
+            "excluding_cooldown_ms": 0.3987499949289486,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3499957",
+                "1": "773543",
+                "2": "644448",
+                "3": "725288"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "2420056",
+                "2": "915445",
+                "3": "740544"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 1.2334610073594376,
+            "excluding_cooldown_ms": 1.2334610073594376,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3461252",
+                "1": "3200464",
+                "2": "2641295",
+                "3": "3400742"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3997571",
+                "1": "528042",
+                "2": "1917544",
+                "3": "2759023"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            }
+          },
+          "speedup": 3.093319180052209,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.43233600445091724,
+            "excluding_cooldown_ms": 0.43233600445091724,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4055226",
+                "1": "3016689",
+                "2": "3275203",
+                "3": "4044694"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4156241",
+                "1": "1651424",
+                "2": "2890617",
+                "3": "3577778"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.783330004196614,
+            "excluding_cooldown_ms": 0.783330004196614,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3234162",
+                "1": "399827",
+                "2": "2612675",
+                "3": "400227"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 76000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4089809",
+                "1": "3776937",
+                "2": "2245699",
+                "3": "2294901"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 0.5519206491960212,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 1,
+      "policy": "avx512",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.5475010111695156,
+            "excluding_cooldown_ms": 0.5475010111695156,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4076856",
+                "1": "884694",
+                "2": "1318613",
+                "3": "797764"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3799954",
+                "1": "1897975",
+                "2": "2249201",
+                "3": "3022075"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5531429924303666,
+            "excluding_cooldown_ms": 0.5531429924303666,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4045616",
+                "1": "2132706",
+                "2": "2076071",
+                "3": "2781319"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3802325",
+                "1": "535115",
+                "2": "2455663",
+                "3": "451647"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 0.9898001396780575,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.589325005421415,
+            "excluding_cooldown_ms": 0.589325005421415,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3841405",
+                "1": "475277",
+                "2": "2679079",
+                "3": "2599928"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3850638",
+                "1": "1296796",
+                "2": "2667016",
+                "3": "3352004"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 83000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.5163519963389263,
+            "excluding_cooldown_ms": 0.5163519963389263,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2800585",
+                "1": "569925",
+                "2": "2264936",
+                "3": "2278857"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 76050,
+                "thermal_zone4/x86_pkg_temp": 76000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3976069",
+                "1": "1154798",
+                "2": "2646115",
+                "3": "3306489"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            }
+          },
+          "speedup": 0.8761752710114394,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.6073260010452941,
+            "excluding_cooldown_ms": 0.6073260010452941,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2963429",
+                "1": "1518286",
+                "2": "1461043",
+                "3": "400490"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3981114",
+                "1": "1944485",
+                "2": "2051420",
+                "3": "2928027"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5586379993474111,
+            "excluding_cooldown_ms": 0.5586379993474111,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4108944",
+                "1": "3400000",
+                "2": "3400000",
+                "3": "516012"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4139953",
+                "1": "3876071",
+                "2": "2857601",
+                "3": "2848662"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.0871548332815872,
+          "error": {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 2,
+      "policy": "avx2",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.90579000627622,
+            "excluding_cooldown_ms": 1.90579000627622,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3599540",
+                "1": "2930945",
+                "2": "3011255",
+                "3": "635752"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4144030",
+                "1": "3958740",
+                "2": "2442724",
+                "3": "406633"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 83000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.6683100073132664,
+            "excluding_cooldown_ms": 0.6683100073132664,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3099968",
+                "1": "2842632",
+                "2": "2329935",
+                "3": "2181707"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3799958",
+                "1": "3369648",
+                "2": "2224708",
+                "3": "1794163"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 2.8516556469621923,
+          "error": {
+            "max_absolute": 8.344650268554688e-07,
+            "relative_l2": 2.822665170154562e-07,
+            "cosine": 0.9999999999999478,
+            "normalized_max": 3.526842089776874e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.42285599920433015,
+            "excluding_cooldown_ms": 0.42285599920433015,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3199964",
+                "1": "2444260",
+                "2": "845253",
+                "3": "2394275"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4128389",
+                "1": "450795",
+                "2": "1297975",
+                "3": "551411"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.6764080026187003,
+            "excluding_cooldown_ms": 0.6764080026187003,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3584896",
+                "1": "2041085",
+                "2": "1052839",
+                "3": "1721332"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4145648",
+                "1": "918848",
+                "2": "1123101",
+                "3": "1967738"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 1.599617846007785,
+          "error": {
+            "max_absolute": 8.344650268554688e-07,
+            "relative_l2": 2.822665170154562e-07,
+            "cosine": 0.9999999999999478,
+            "normalized_max": 3.526842089776874e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.6800510018365458,
+            "excluding_cooldown_ms": 0.6800510018365458,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3950670",
+                "1": "1956588",
+                "2": "841625",
+                "3": "529555"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3827973",
+                "1": "827904",
+                "2": "1030649",
+                "3": "2865060"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.6368890026351437,
+            "excluding_cooldown_ms": 0.6368890026351437,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3618707",
+                "1": "3182725",
+                "2": "3296343",
+                "3": "400897"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3241520",
+                "1": "1837733",
+                "2": "3751519",
+                "3": "3231520"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.0677700494478917,
+          "error": {
+            "max_absolute": 8.344650268554688e-07,
+            "relative_l2": 2.822665170154562e-07,
+            "cosine": 0.9999999999999478,
+            "normalized_max": 3.526842089776874e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 2,
+      "policy": "avx512",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 0.9458769927732646,
+            "excluding_cooldown_ms": 0.9458769927732646,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4078431",
+                "1": "636962",
+                "2": "2597197",
+                "3": "943291"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "3411175",
+                "2": "3206105",
+                "3": "2678435"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5972880026092753,
+            "excluding_cooldown_ms": 0.5972880026092753,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3600000",
+                "1": "2657254",
+                "2": "3611428",
+                "3": "2168116"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3855980",
+                "1": "451799",
+                "2": "2961451",
+                "3": "2811171"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 1.5836196083650855,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.1376194783029595e-07,
+            "cosine": 0.9999999999999721,
+            "normalized_max": 2.2042763061105463e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.795824991655536,
+            "excluding_cooldown_ms": 0.795824991655536,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4066406",
+                "1": "401173",
+                "2": "1285207",
+                "3": "1873693"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2489609",
+                "1": "692436",
+                "2": "2575316",
+                "3": "1954759"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 0.8639169973321259,
+            "excluding_cooldown_ms": 0.8639169973321259,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3794857",
+                "1": "3206428",
+                "2": "3110553",
+                "3": "2378432"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3772367",
+                "1": "3800450",
+                "2": "3467057",
+                "3": "3616964"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "speedup": 1.0855615322345429,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.1376194783029595e-07,
+            "cosine": 0.9999999999999721,
+            "normalized_max": 2.2042763061105463e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 0.8423469989793375,
+            "excluding_cooldown_ms": 0.8423469989793375,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800044",
+                "1": "846816",
+                "2": "2274657",
+                "3": "2336854"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3803385",
+                "1": "1094616",
+                "2": "2274657",
+                "3": "1132756"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.9396079985890538,
+            "excluding_cooldown_ms": 0.9396079985890538,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3681955",
+                "1": "1245979",
+                "2": "2610235",
+                "3": "2416272"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4131064",
+                "1": "1005136",
+                "2": "1024402",
+                "3": "525748"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 0.8964876844856935,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.1376194783029595e-07,
+            "cosine": 0.9999999999999721,
+            "normalized_max": 2.2042763061105463e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 4,
+      "policy": "avx2",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 3.049400998861529,
+            "excluding_cooldown_ms": 3.049400998861529,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3795483",
+                "1": "3570364",
+                "2": "2155430",
+                "3": "3799849"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3743332",
+                "1": "1467373",
+                "2": "608302",
+                "3": "3800038"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 1.1259939929004759,
+            "excluding_cooldown_ms": 1.1259939929004759,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2856300",
+                "1": "3649041",
+                "2": "1982892",
+                "3": "3210385"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3708978",
+                "1": "398779",
+                "2": "652518",
+                "3": "1088369"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.708185850091883,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.784886599695787e-07,
+            "cosine": 0.9999999999999383,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 0.5754539888584986,
+            "excluding_cooldown_ms": 0.5754539888584986,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3500000",
+                "1": "2375976",
+                "2": "2670172",
+                "3": "1264150"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3826743",
+                "1": "2442132",
+                "2": "2093403",
+                "3": "2578800"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 1.6044710064306855,
+            "excluding_cooldown_ms": 1.6044710064306855,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3874112",
+                "1": "583031",
+                "2": "450132",
+                "3": "2818476"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "399778",
+                "2": "1071423",
+                "3": "401156"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 2.7881829607496513,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.784886599695787e-07,
+            "cosine": 0.9999999999999383,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.4888150035403669,
+            "excluding_cooldown_ms": 1.4888150035403669,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4133745",
+                "1": "400394",
+                "2": "2127836",
+                "3": "400592"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4149824",
+                "1": "3630976",
+                "2": "581868",
+                "3": "3040455"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5712860001949593,
+            "excluding_cooldown_ms": 0.5712860001949593,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3302330",
+                "1": "3038508",
+                "2": "483969",
+                "3": "3465470"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4125993",
+                "1": "399153",
+                "2": "1796766",
+                "3": "504913"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "speedup": 2.606076471386115,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.784886599695787e-07,
+            "cosine": 0.9999999999999383,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 4,
+      "policy": "avx512",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 1.422956003807485,
+            "excluding_cooldown_ms": 1.422956003807485,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3550604",
+                "1": "632034",
+                "2": "2147878",
+                "3": "566224"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3121485",
+                "1": "2461893",
+                "2": "3360734",
+                "3": "2623041"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.7338790019275621,
+            "excluding_cooldown_ms": 0.7338790019275621,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3500040",
+                "1": "2468618",
+                "2": "858740",
+                "3": "1794792"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4130768",
+                "1": "400735",
+                "2": "801471",
+                "3": "3015907"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "speedup": 1.9389517891505754,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.094853222329461e-07,
+            "cosine": 0.9999999999999613,
+            "normalized_max": 1.9614244523411518e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 1.0663239954737946,
+            "excluding_cooldown_ms": 1.0663239954737946,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3400000",
+                "1": "966600",
+                "2": "2931814",
+                "3": "3262793"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3050369",
+                "1": "2470824",
+                "2": "2900000",
+                "3": "3550354"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 1.214623000123538,
+            "excluding_cooldown_ms": 1.214623000123538,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "651473",
+                "2": "3343927",
+                "3": "2473757"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3143006",
+                "1": "400082",
+                "2": "2613076",
+                "3": "400502"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 1.1390749952915111,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.094853222329461e-07,
+            "cosine": 0.9999999999999613,
+            "normalized_max": 1.9614244523411518e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 1.6526600084034726,
+            "excluding_cooldown_ms": 1.6526600084034726,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4145816",
+                "1": "400277",
+                "2": "2422518",
+                "3": "2667151"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3602127",
+                "1": "1291703",
+                "2": "552452",
+                "3": "824162"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 0.5856219941051677,
+            "excluding_cooldown_ms": 0.5856219941051677,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "3802457",
+                "1": "3090370",
+                "2": "2055965",
+                "3": "2351843"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4200045",
+                "1": "2461614",
+                "2": "2091821",
+                "3": "3086539"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 81000
+              }
+            }
+          },
+          "speedup": 2.8220593233161306,
+          "error": {
+            "max_absolute": 5.21540641784668e-07,
+            "relative_l2": 2.094853222329461e-07,
+            "cosine": 0.9999999999999613,
+            "normalized_max": 1.9614244523411518e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 8,
+      "policy": "avx2",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 2.758798989816569,
+            "excluding_cooldown_ms": 2.758798989816569,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2725411",
+                "1": "2752363",
+                "2": "988231",
+                "3": "2443944"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 75000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3800042",
+                "1": "3260663",
+                "2": "3799500",
+                "3": "3552405"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 1.1982840078417212,
+            "excluding_cooldown_ms": 1.1982840078417212,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1699981",
+                "1": "1636770",
+                "2": "1513346",
+                "3": "667585"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2799938",
+                "1": "2200026",
+                "2": "1899136",
+                "3": "2206926"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 75000
+              }
+            }
+          },
+          "speedup": 2.3022914198659428,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.799150986216572e-07,
+            "cosine": 0.9999999999999223,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 1.4933189959265292,
+            "excluding_cooldown_ms": 1.4933189959265292,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1400029",
+                "1": "1153482",
+                "2": "430540",
+                "3": "1216627"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2689057",
+                "1": "1731321",
+                "2": "802393",
+                "3": "1715353"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 4.341402003774419,
+            "excluding_cooldown_ms": 4.341402003774419,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1400045",
+                "1": "400000",
+                "2": "602074",
+                "3": "1400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3282211",
+                "1": "2761821",
+                "2": "401382",
+                "3": "1809698"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 74000
+              }
+            }
+          },
+          "speedup": 2.907216753832826,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.799150986216572e-07,
+            "cosine": 0.9999999999999223,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 2.7314390026731417,
+            "excluding_cooldown_ms": 2.7314390026731417,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "4170052",
+                "1": "1299171",
+                "2": "4022914",
+                "3": "1039826"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 78000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "4128549",
+                "1": "400796",
+                "2": "1280312",
+                "3": "394342"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 2.0861640077782795,
+            "excluding_cooldown_ms": 2.0861640077782795,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1800018",
+                "1": "1124147",
+                "2": "1800044",
+                "3": "1800000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3192504",
+                "1": "1270193",
+                "2": "400000",
+                "3": "2660329"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            }
+          },
+          "speedup": 1.309311728363134,
+          "error": {
+            "max_absolute": 1.1026859283447266e-06,
+            "relative_l2": 2.799150986216572e-07,
+            "cosine": 0.9999999999999223,
+            "normalized_max": 4.1470113273933187e-07
+          }
+        }
+      ]
+    },
+    {
+      "tensor": "output.weight",
+      "type": "Q6_K",
+      "rows": 4096,
+      "columns": 1536,
+      "batch": 8,
+      "policy": "avx512",
+      "packed_bytes_once": 5160960,
+      "pairs": [
+        {
+          "serial": {
+            "wall_ms": 3.051640000194311,
+            "excluding_cooldown_ms": 3.051640000194311,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2000000",
+                "1": "1874700",
+                "2": "1721467",
+                "3": "1716561"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3613866",
+                "1": "3575232",
+                "2": "401027",
+                "3": "401503"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 75000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 1.3483429938787594,
+            "excluding_cooldown_ms": 1.3483429938787594,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1500000",
+                "1": "660765",
+                "2": "1451950",
+                "3": "759890"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2876024",
+                "1": "1152101",
+                "2": "1343660",
+                "3": "1639724"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            }
+          },
+          "speedup": 2.2632520167703776,
+          "error": {
+            "max_absolute": 5.364418029785156e-07,
+            "relative_l2": 2.117898522596546e-07,
+            "cosine": 0.9999999999999518,
+            "normalized_max": 2.0174651509794703e-07
+          }
+        },
+        {
+          "batch": {
+            "wall_ms": 1.0513489978620782,
+            "excluding_cooldown_ms": 1.0513489978620782,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1900021",
+                "1": "518863",
+                "2": "1016928",
+                "3": "859767"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 72000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3000000",
+                "1": "2999184",
+                "2": "1227269",
+                "3": "3001749"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            }
+          },
+          "serial": {
+            "wall_ms": 4.442546007339843,
+            "excluding_cooldown_ms": 4.442546007339843,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1400014",
+                "1": "1141326",
+                "2": "1353247",
+                "3": "994231"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 71000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3400038",
+                "1": "643072",
+                "2": "400759",
+                "3": "651777"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 74000
+              }
+            }
+          },
+          "speedup": 4.225567358102566,
+          "error": {
+            "max_absolute": 5.364418029785156e-07,
+            "relative_l2": 2.117898522596546e-07,
+            "cosine": 0.9999999999999518,
+            "normalized_max": 2.0174651509794703e-07
+          }
+        },
+        {
+          "serial": {
+            "wall_ms": 3.4766169992508367,
+            "excluding_cooldown_ms": 3.4766169992508367,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "2600000",
+                "1": "936136",
+                "2": "1644481",
+                "3": "2312819"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "3358342",
+                "1": "2245014",
+                "2": "2983266",
+                "3": "3336187"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 75000
+              }
+            }
+          },
+          "batch": {
+            "wall_ms": 1.079965993994847,
+            "excluding_cooldown_ms": 1.079965993994847,
+            "start_sensors": {
+              "frequency_khz": {
+                "0": "1600000",
+                "1": "1600000",
+                "2": "400000",
+                "3": "1029276"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 71000
+              }
+            },
+            "end_sensors": {
+              "frequency_khz": {
+                "0": "2924877",
+                "1": "2300000",
+                "2": "2154322",
+                "3": "1217565"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 75050,
+                "thermal_zone4/x86_pkg_temp": 73000
+              }
+            }
+          },
+          "speedup": 3.219191176928322,
+          "error": {
+            "max_absolute": 5.364418029785156e-07,
+            "relative_l2": 2.117898522596546e-07,
+            "cosine": 0.9999999999999518,
+            "normalized_max": 2.0174651509794703e-07
+          }
+        }
+      ]
+    }
+  ],
+  "guard": {
+    "peak_millicelsius": 91050,
+    "cooldown_ms": 3677.0014350000006,
+    "thermal_samples": 203,
+    "thermal_pauses": 2,
+    "paced_waits": 107,
+    "host_swapout_pages": 0
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 56242176,
+      "peak_rss_bytes": 1123553280,
+      "anonymous_bytes": 30683136,
+      "file_backed_bytes": 25559040,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3130941440,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6466912256
+    },
+    "system_swap_pages": {
+      "pswpin": 1147166,
+      "pswpout": 1980956
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 56242176,
+      "Pss": 47152128,
+      "Pss_Anon": 30683136,
+      "Pss_File": 16468992,
+      "Anonymous": 30683136,
+      "Swap": 0
+    },
+    "minor_faults": 26166,
+    "major_faults": 43
+  },
+  "system_swap_delta_pages": {
+    "pswpin": 2,
+    "pswpout": 0
+  }
+}

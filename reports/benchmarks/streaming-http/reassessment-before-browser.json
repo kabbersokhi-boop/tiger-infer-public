@@ -1,0 +1,26 @@
+[
+  {
+    "seconds": 0.0,
+    "available_bytes": 2170548224,
+    "host_swapout_pages": 1477845,
+    "package_millicelsius": 81000
+  },
+  {
+    "seconds": 2.0,
+    "available_bytes": 2057183232,
+    "host_swapout_pages": 1477845,
+    "package_millicelsius": 64000
+  },
+  {
+    "seconds": 4.0,
+    "available_bytes": 2126729216,
+    "host_swapout_pages": 1477845,
+    "package_millicelsius": 69000
+  },
+  {
+    "seconds": 6.0,
+    "available_bytes": 2132480000,
+    "host_swapout_pages": 1477845,
+    "package_millicelsius": 66000
+  }
+]

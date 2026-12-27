@@ -1,0 +1,8 @@
+Initial real target startup used a fresh user and network namespace,
+the target profile, eight-token pages and an 84 C configured pause.
+Native startup returned thermal_guard. GET /health returned HTTP 503.
+The client was not issued a browser scope. No inference ran.
+The first harness polled for HTTP 200 only and observed repeated 503
+responses. The revised harness captures a terminal health response
+and stops without retrying startup. The initial attempt did not
+capture a native peak temperature.

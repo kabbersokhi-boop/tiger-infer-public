@@ -1,0 +1,53 @@
+{
+  "catalog": {
+    "error": {
+      "code": "service_not_ready",
+      "message": "The local inference runtime is unavailable."
+    }
+  },
+  "jobs": [
+    {
+      "request": {
+        "messages": [
+          {
+            "role": "system",
+            "content": "Answer briefly."
+          },
+          {
+            "role": "user",
+            "content": "What is 2 + 2? Reply with just the number."
+          }
+        ],
+        "max_new_tokens": 2,
+        "prefix_cache": true
+      },
+      "events": []
+    }
+  ],
+  "network": "fresh user/network namespace with loopback only",
+  "metrics": {
+    "api_version": 1,
+    "ready": false,
+    "worker_busy": false,
+    "system": {
+      "process": {
+        "rss_bytes": 75079680,
+        "peak_rss_bytes": 75079680,
+        "anonymous_bytes": 48349184,
+        "file_backed_bytes": 26730496,
+        "swap_bytes": 0
+      },
+      "host_available_bytes": 2669109248,
+      "host_swap_pages": {
+        "pswpin": 462455,
+        "pswpout": 953372
+      },
+      "package_millicelsius": 80050,
+      "rss_limit_bytes": 2000000000,
+      "age_ms": 727.7985229993646,
+      "source": "Linux procfs and thermal sysfs"
+    },
+    "cache": null,
+    "request": null
+  }
+}

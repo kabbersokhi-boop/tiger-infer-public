@@ -1,0 +1,1222 @@
+[
+  {
+    "source": "../../benchmarks/speculative-decoding/avx2-arithmetic-eager.json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 2 + 2? Answer with only the number."
+      }
+    ],
+    "raw": false,
+    "prompt_ids": [
+      151644,
+      8948,
+      198,
+      2610,
+      525,
+      1207,
+      16948,
+      11,
+      3465,
+      553,
+      54364,
+      14817,
+      13,
+      1446,
+      525,
+      264,
+      10950,
+      17847,
+      13,
+      151645,
+      198,
+      151644,
+      872,
+      198,
+      3838,
+      374,
+      220,
+      17,
+      488,
+      220,
+      17,
+      30,
+      21806,
+      448,
+      1172,
+      279,
+      1372,
+      13,
+      151645,
+      198,
+      151644,
+      77091,
+      198
+    ],
+    "runs": [
+      {
+        "label": "serial",
+        "kernel": "avx2",
+        "text": "4",
+        "generated_ids": [
+          19,
+          151645
+        ],
+        "stop": "official_eog",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              19
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              151645
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "eager",
+        "kernel": "avx2",
+        "text": "4",
+        "generated_ids": [
+          19,
+          151645
+        ],
+        "stop": "official_eog",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              19,
+              151645
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              19,
+              151645
+            ],
+            "pending": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "../../benchmarks/speculative-decoding/avx2-code-k2.json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write Python code that adds two numbers."
+      }
+    ],
+    "raw": true,
+    "prompt_ids": [
+      7985,
+      13027,
+      2038,
+      429,
+      11367,
+      1378,
+      5109,
+      13
+    ],
+    "runs": [
+      {
+        "label": "serial",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              912
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              23241
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "eager",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              1946
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              1946
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 32964,
+            "emitted_ids": [
+              912,
+              23241,
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "delayed",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              1946
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              1946
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": 707
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 32964,
+            "emitted_ids": [
+              912,
+              23241,
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "adaptive",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              912
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              23241
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "lookup",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              912
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              23241
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "strict",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              1946
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              1946
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 32964,
+            "emitted_ids": [
+              912,
+              23241,
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "../../benchmarks/speculative-decoding/avx512-code-k4.json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write Python code that adds two numbers."
+      }
+    ],
+    "raw": true,
+    "prompt_ids": [
+      7985,
+      13027,
+      2038,
+      429,
+      11367,
+      1378,
+      5109,
+      13
+    ],
+    "runs": [
+      {
+        "label": "serial",
+        "kernel": "avx512",
+        "text": " def add_two_numbers(num",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964,
+          8068
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              912
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              23241
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              32964
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              8068
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "eager",
+        "kernel": "avx512",
+        "text": " def add_two_numbers(num",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964,
+          8068
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              1946,
+              686,
+              387
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              1946,
+              686,
+              387
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241,
+              32964,
+              2877
+            ],
+            "accepted": 3,
+            "first_rejected": 3,
+            "rejected_ids": [
+              2877
+            ],
+            "correction": 8068,
+            "bonus": null,
+            "emitted_ids": [
+              912,
+              23241,
+              32964,
+              8068
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "delayed",
+        "kernel": "avx512",
+        "text": " def add_two_numbers(num",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964,
+          8068
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              1946,
+              686,
+              387
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              1946,
+              686,
+              387
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": 707
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241,
+              32964,
+              2877
+            ],
+            "accepted": 3,
+            "first_rejected": 3,
+            "rejected_ids": [
+              2877
+            ],
+            "correction": 8068,
+            "bonus": null,
+            "emitted_ids": [
+              912,
+              23241,
+              32964,
+              8068
+            ],
+            "pending": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "../../benchmarks/speculative-decoding/avx2-repeat-adaptive.json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Continue the sequence exactly: one two one two one two"
+      }
+    ],
+    "raw": true,
+    "prompt_ids": [
+      23526,
+      279,
+      8500,
+      6896,
+      25,
+      825,
+      1378,
+      825,
+      1378,
+      825,
+      1378
+    ],
+    "runs": [
+      {
+        "label": "serial",
+        "kernel": "avx2",
+        "text": " one two one two one two one two one",
+        "generated_ids": [
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "adaptive",
+        "kernel": "avx2",
+        "text": " one two one two one two one two one",
+        "generated_ids": [
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              13,
+              3555
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              13,
+              3555
+            ],
+            "correction": 825,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": 825
+          },
+          {
+            "candidate_ids": [
+              1378,
+              13,
+              3555,
+              374
+            ],
+            "accepted": 1,
+            "first_rejected": 1,
+            "rejected_ids": [
+              13,
+              3555,
+              374
+            ],
+            "correction": 825,
+            "bonus": null,
+            "emitted_ids": [
+              1378,
+              825
+            ],
+            "pending": 825
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              1378
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              825
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "lookup",
+        "kernel": "avx2",
+        "text": " one two one two one two one two one",
+        "generated_ids": [
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825,
+          1378,
+          825
+        ],
+        "stop": "limit",
+        "temperature": 0.0,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              825,
+              1378
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 825,
+            "emitted_ids": [
+              825,
+              1378,
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              1378
+            ],
+            "accepted": 1,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 825,
+            "emitted_ids": [
+              1378,
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              1378
+            ],
+            "accepted": 1,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 825,
+            "emitted_ids": [
+              1378,
+              825
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [
+              1378
+            ],
+            "accepted": 1,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 825,
+            "emitted_ids": [
+              1378,
+              825
+            ],
+            "pending": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "../../benchmarks/speculative-decoding/avx2-code-temperature.json",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write Python code that adds two numbers."
+      }
+    ],
+    "raw": true,
+    "prompt_ids": [
+      7985,
+      13027,
+      2038,
+      429,
+      11367,
+      1378,
+      5109,
+      13
+    ],
+    "runs": [
+      {
+        "label": "serial",
+        "kernel": "avx2",
+        "text": " def sum_two_numbers",
+        "generated_ids": [
+          707,
+          2629,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.8,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              2629
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              23241
+            ],
+            "pending": null
+          },
+          {
+            "candidate_ids": [],
+            "accepted": 0,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": null,
+            "emitted_ids": [
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      },
+      {
+        "label": "delayed",
+        "kernel": "avx2",
+        "text": " def add_two_numbers",
+        "generated_ids": [
+          707,
+          912,
+          23241,
+          32964
+        ],
+        "stop": "limit",
+        "temperature": 0.8,
+        "seed": 78343,
+        "rounds": [
+          {
+            "candidate_ids": [
+              576,
+              25780
+            ],
+            "accepted": 0,
+            "first_rejected": 0,
+            "rejected_ids": [
+              576,
+              25780
+            ],
+            "correction": 707,
+            "bonus": null,
+            "emitted_ids": [
+              707
+            ],
+            "pending": 707
+          },
+          {
+            "candidate_ids": [
+              912,
+              23241
+            ],
+            "accepted": 2,
+            "first_rejected": null,
+            "rejected_ids": [],
+            "correction": null,
+            "bonus": 32964,
+            "emitted_ids": [
+              912,
+              23241,
+              32964
+            ],
+            "pending": null
+          }
+        ]
+      }
+    ]
+  }
+]

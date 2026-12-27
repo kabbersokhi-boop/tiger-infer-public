@@ -1,0 +1,12 @@
+{"tiger_lake":true,"avx2":true,"avx512":true,"vnni":true,"tigerlake_isa":true,"xcr0":743}
+Release VNNI object disassembly
+ 283:	62 f2 7d 48 50 cb    	vpdpbusd %zmm3,%zmm0,%zmm1
+ 396:	62 d2 7d 28 50 0b    	vpdpbusd (%r11),%ymm0,%ymm1
+GDB single-step checks on the unaligned three-block mapping
+Executed vpdpbusd %zmm3,%zmm0,%zmm1
+Executed vpdpbusd (%r11),%ymm0,%ymm1
+Guard-page fixture exited normally.
+No VPDPBUSD in kernels_scalar.cpp.o
+No VPDPBUSD in kernels_avx2.cpp.o
+No VPDPBUSD in kernels_avx512.cpp.o
+No VPDPBUSD in activation_quant.cpp.o

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TigerInfer — Inference Workbench</title>
+  <link rel="stylesheet" href="/workbench.css">
+  <script type="module" src="/workbench.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>TigerInfer</strong><span class="brand-tail">Inference Workbench</span></div>
+  <div class="connection"><span class="status-dot" id="connection-dot"></span><span id="connection">Connecting</span></div>
+</header>
+<main>
+  <div class="heading"><div><h1>Inference workbench</h1><p>Run the native engine and inspect each stage of execution.</p></div><span class="machine" id="machine">Intel Tiger Lake</span></div>
+  <nav class="tabs" aria-label="Workbench views">
+    <button type="button" data-tab="live" aria-current="page">Live inference</button>
+    <button type="button" data-tab="cache">KV cache</button>
+    <button type="button" data-tab="lab">Performance lab</button>
+    <button type="button" data-tab="evidence">Recorded evidence</button>
+  </nav>
+  <div id="notice" class="notice" role="alert" hidden></div>
+  <div class="work-grid">
+    <div class="primary">
+      <div id="live" class="live-grid">
+        <section class="panel controls" aria-labelledby="configure">
+          <div class="panel-head"><h2 id="configure">Run configuration</h2><button type="button" class="tiny" id="preset" aria-controls="prompt">Load preset</button></div>
+          <form id="generate-form">
+            <div id="coding-source" hidden><label for="source">Source code <span class="quiet">optional</span></label><textarea id="source" rows="9" spellcheck="false" placeholder="Paste a small source excerpt or traceback"></textarea></div>
+            <label for="prompt" id="task-label">Prompt</label><textarea id="prompt" maxlength="2048" rows="5">What is 2 + 2? Answer with only the number.</textarea>
+            <label class="system-input"><span id="system-label">System message</span> <span class="quiet">optional</span><input id="system-message" maxlength="512" value=""></label>
+            <div class="fields">
+              <label>Model<select id="model"><option value="target">Qwen2.5 1.5B</option></select></label>
+              <label>Decoding<select id="mode"><option value="serial">Target-only</option><option value="speculative">Speculative</option><option value="adaptive">Adaptive</option><option value="lookup">Prompt lookup</option></select></label>
+              <label>SIMD<select id="kernel"><option value="auto">Auto (AVX2)</option><option value="avx2">AVX2</option><option value="avx512">AVX-512</option><option value="scalar">Scalar reference</option></select></label>
+              <label id="activation-control" hidden>Activations<select id="activation"><option value="fp32">FP32</option><option value="int8_vnni">Experimental INT8/VNNI</option></select></label>
+              <label>Proposal K<input id="k" type="number" min="1" max="8" value="4"></label>
+              <label>KV backend<select id="kv"><option value="paged">Paged</option><option value="contiguous">Contiguous</option></select></label>
+              <label>Prefill<select id="prefill"><option value="batched">Batched</option><option value="serial">Serial</option></select></label>
+              <label>Temperature<input id="temperature" type="number" min="0" max="2" step="0.05" value="0"></label>
+              <label>Seed<input id="seed" type="number" min="0" max="9007199254740991" value="0"></label>
+              <label>Max output<input id="limit" type="number" min="1" max="64" value="4"></label>
+              <label>Context<input id="context" type="number" min="2" max="1024" value="1024"></label>
+            </div>
+            <dl id="context-usage" class="context-usage" hidden>
+              <div><dt>Prompt tokens</dt><dd id="context-used">—</dd></div>
+              <div><dt>Output budget</dt><dd id="context-output">—</dd></div>
+              <div><dt>Remaining</dt><dd id="context-left">—</dd></div>
+            </dl>
+            <p class="quiet" id="activation-note" hidden>Approximate Q4_0 body projections. Select Target-only decoding and Serial prefill.</p>
+            <label class="check"><input type="checkbox" id="prefix" checked> Reuse this browser’s prompt prefixes</label>
+            <div class="actions"><button id="run" class="button primary-button" type="submit" disabled>Run inference</button><button id="cancel" class="button" type="button" disabled>Cancel</button></div>
+          </form>
+        </section>
+        <div class="signal">
+          <section class="panel output" aria-labelledby="output-title">
+            <div class="panel-head"><h2 id="output-title">Output stream</h2><button type="button" class="tiny" id="copy-code" hidden disabled>Copy output</button><span class="state" id="state" role="status">Idle</span></div>
+            <div class="transcript"><pre id="output" aria-label="Generated text"></pre><p id="empty">Committed output will appear here.</p></div>
+            <p id="delivery-time" class="delivery-time quiet"></p>
+            <div class="stats">
+              <div><span>Server first token</span><strong id="ttft">—</strong></div>
+              <div><span>Decode rate</span><strong id="rate">—</strong></div>
+              <div><span>Prefix reuse</span><strong id="reuse">—</strong></div>
+            </div>
+          </section>
+          <section class="panel verify" aria-labelledby="verification">
+            <div class="panel-head"><h2 id="verification">Verification inspector</h2><span class="quiet" id="round-count">0 rounds</span></div>
+            <div class="trace-legend"><span class="accepted">Accepted</span><span class="rejected">Rejected</span><span class="discarded">Unevaluated suffix</span><span class="corrected">Correction / bonus</span></div>
+            <p class="panel-empty" id="trace-empty">Native round records will appear during inference.</p>
+            <div id="trace" class="trace-list"></div>
+          </section>
+        </div>
+      </div>
+      <section class="panel exploration" id="cache" hidden aria-labelledby="cache-title">
+        <div class="panel-head"><h2 id="cache-title">KV cache explorer</h2><button type="button" class="button" id="clear-cache">Clear my prefixes</button></div>
+        <p class="section-note">Whole-pool occupancy. Pages are grouped by native state. Clearing releases this browser’s cached ownership.</p>
+        <div id="cache-pools"></div>
+      </section>
+      <section class="panel exploration" id="lab" hidden aria-labelledby="lab-title">
+        <div class="panel-head"><h2 id="lab-title">Performance lab</h2><span class="quiet">Sequential · single trial per variant</span></div>
+        <p class="section-note">Run the same prompt and output budget twice. Each pair isolates one execution setting.</p>
+        <div class="lab-actions">
+          <label>Comparison<select id="comparison"><option value="prefix">Cold vs warm prefix</option><option value="prefill">Serial vs batched prefill</option><option value="kv">Contiguous vs paged KV</option><option value="decode">Target-only vs speculative</option></select></label>
+          <button type="button" class="button primary-button" id="compare" disabled>Run comparison</button>
+          <button type="button" class="button" id="lab-cancel" disabled>Cancel</button>
+        </div>
+        <div id="comparison-progress" class="quiet lab-status" role="status">Ready</div>
+        <div id="comparison-result"></div>
+      </section>
+      <section class="panel exploration" id="evidence" hidden aria-labelledby="evidence-title">
+        <div class="panel-head"><h2 id="evidence-title">Recorded native execution</h2><span class="quiet">Historical evidence</span></div>
+        <div id="evidence-content" class="evidence-content"></div>
+      </section>
+    </div>
+    <aside class="panel hardware" aria-labelledby="hardware-title">
+      <div class="panel-head"><h2 id="hardware-title">Hardware telemetry</h2><span id="sample-age" class="quiet">—</span></div>
+      <div class="hardware-content">
+        <div class="meter-label"><span>Process RSS</span><strong id="rss">—</strong></div>
+        <div class="meter" id="rss-meter" role="meter" aria-label="Process RSS as percentage of limit" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+        <div class="meter-caption">2.00 GB exclusive ceiling</div>
+        <div class="meter-label"><span>Package temperature</span><strong id="temperature-live">—</strong></div>
+        <div class="meter heat" id="temp-meter" role="meter" aria-label="Package temperature in Celsius" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+        <div id="thresholds" class="meter-caption">Guard thresholds unavailable</div>
+        <dl class="hardware-rows">
+          <div><dt>Process-lifetime peak RSS</dt><dd id="peak-rss">—</dd></div>
+          <div><dt>Anonymous / file-backed</dt><dd id="resident">—</dd></div>
+          <div><dt>Host available</dt><dd id="host-memory">—</dd></div>
+          <div><dt>Process swap</dt><dd id="process-swap">—</dd></div>
+          <div><dt>Host swap in / out</dt><dd id="host-swap">—</dd></div>
+          <div><dt>Native trial peak temperature</dt><dd id="native-temp">—</dd></div>
+          <div><dt>Guard waits / pacing</dt><dd id="cooldown">—</dd></div>
+          <div><dt>Execution ISA</dt><dd id="isa">—</dd></div>
+        </dl>
+        <div class="core-plate"><div class="core-label">Verified inference workers</div><div id="cores" class="cores"></div></div>
+      </div>
+    </aside>
+  </div>
+  <footer><span>Native C++20 · CPU-only · Loopback</span><span>SSE v1</span></footer>
+</main>
+</body>
+</html>

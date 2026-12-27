@@ -1,0 +1,63 @@
+Accepted paged cache Release and sanitizer baseline
+100% tests passed out of 22
+263 passed in 4.18s
+100% tests passed out of 22
+263 passed in 31.53s
+
+Final Release and ASan/UBSan native and Python regressions
+100% tests passed out of 22
+263 passed in 9.71s
+100% tests passed out of 22
+263 passed in 44.11s
+
+Final native-only Release
+100% tests passed out of 22
+
+Final Release service pytest
+36 passed in 3.20s
+
+Final ASan/UBSan service pytest
+36 passed in 21.98s
+
+Final real-model regressions, individually launched
+
+test_batch_real.py
+..                                                                       [100%]
+2 passed in 54.21s
+
+test_inference_real.py::test_real_inference_replay[draft]
+.                                                                        [100%]
+1 passed in 11.15s
+
+test_inference_real.py::test_real_inference_replay[target]
+.                                                                        [100%]
+1 passed in 13.32s
+
+test_inference_real.py::test_official_incremental_utf8_and_chat_boundaries
+.                                                                        [100%]
+1 passed in 1.17s
+
+test_model_weights.py
+..                                                                       [100%]
+2 passed in 2.33s
+
+test_speculative_real.py
+.                                                                        [100%]
+1 passed in 23.10s
+
+test_paged_real.py
+.                                                                        [100%]
+1 passed in 25.17s
+
+Browser lifecycle fixture
+Browser checks passed fixture
+
+Guarded native draft Chromium retry
+output "4"
+Browser checks passed draft
+
+Real target HTTP loopback retry
+completed reports/benchmarks/streaming-http/http-target-retry.json
+
+Native synthetic screenshot attempt
+startup failed (thermal_guard)

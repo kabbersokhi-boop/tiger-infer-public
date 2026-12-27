@@ -1,0 +1,6 @@
+$ .venv/bin/python py/hardware_probe.py run -- gdb -nx -q -batch -x scripts/trace_simd.gdb build/release/tiger_native_tests
+vfmadd231ps -0x80(%rsi),%ymm9,%ymm4
+vfmadd231ps -0x80(%rsi),%zmm0,%zmm3
+Executed YMM FMA in avx2_row.
+Executed ZMM FMA in avx512_row.
+Native GEMV test exited normally.

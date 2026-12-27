@@ -1,0 +1,3794 @@
+{
+  "tokenizers_version": "0.23.1",
+  "jinja2_version": "3.1.6",
+  "compatible": true,
+  "differing_fields": [],
+  "models": {
+    "draft": {
+      "official_repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "official_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "assets": {
+        "tokenizer.json": {
+          "bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        "tokenizer_config.json": {
+          "bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        },
+        "config.json": {
+          "bytes": 659,
+          "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+        }
+      },
+      "official_mapping_size": 151665,
+      "gguf_size": 151936,
+      "ids_to_tokens_sha256": "6d4c47353b3353c011a161d2e3cf72f4971c66a5369143dd9da115ca7f758fc5",
+      "gguf_tokens_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "gguf_token_types_sha256": "17ccfa7767a8721474dc0fd21ca1308fdfd04e0f64036efbfa97f3e16e5f18f1",
+      "merge_count": 151387,
+      "merge_sha256": "24fa2ae2a398e50784a1fff678482094af4f63e6783d35686726abacda8dc371",
+      "padding": [
+        {
+          "id": 151665,
+          "token": "[PAD151665]",
+          "type": 5
+        },
+        {
+          "id": 151666,
+          "token": "[PAD151666]",
+          "type": 5
+        },
+        {
+          "id": 151667,
+          "token": "[PAD151667]",
+          "type": 5
+        },
+        {
+          "id": 151668,
+          "token": "[PAD151668]",
+          "type": 5
+        },
+        {
+          "id": 151669,
+          "token": "[PAD151669]",
+          "type": 5
+        },
+        {
+          "id": 151670,
+          "token": "[PAD151670]",
+          "type": 5
+        },
+        {
+          "id": 151671,
+          "token": "[PAD151671]",
+          "type": 5
+        },
+        {
+          "id": 151672,
+          "token": "[PAD151672]",
+          "type": 5
+        },
+        {
+          "id": 151673,
+          "token": "[PAD151673]",
+          "type": 5
+        },
+        {
+          "id": 151674,
+          "token": "[PAD151674]",
+          "type": 5
+        },
+        {
+          "id": 151675,
+          "token": "[PAD151675]",
+          "type": 5
+        },
+        {
+          "id": 151676,
+          "token": "[PAD151676]",
+          "type": 5
+        },
+        {
+          "id": 151677,
+          "token": "[PAD151677]",
+          "type": 5
+        },
+        {
+          "id": 151678,
+          "token": "[PAD151678]",
+          "type": 5
+        },
+        {
+          "id": 151679,
+          "token": "[PAD151679]",
+          "type": 5
+        },
+        {
+          "id": 151680,
+          "token": "[PAD151680]",
+          "type": 5
+        },
+        {
+          "id": 151681,
+          "token": "[PAD151681]",
+          "type": 5
+        },
+        {
+          "id": 151682,
+          "token": "[PAD151682]",
+          "type": 5
+        },
+        {
+          "id": 151683,
+          "token": "[PAD151683]",
+          "type": 5
+        },
+        {
+          "id": 151684,
+          "token": "[PAD151684]",
+          "type": 5
+        },
+        {
+          "id": 151685,
+          "token": "[PAD151685]",
+          "type": 5
+        },
+        {
+          "id": 151686,
+          "token": "[PAD151686]",
+          "type": 5
+        },
+        {
+          "id": 151687,
+          "token": "[PAD151687]",
+          "type": 5
+        },
+        {
+          "id": 151688,
+          "token": "[PAD151688]",
+          "type": 5
+        },
+        {
+          "id": 151689,
+          "token": "[PAD151689]",
+          "type": 5
+        },
+        {
+          "id": 151690,
+          "token": "[PAD151690]",
+          "type": 5
+        },
+        {
+          "id": 151691,
+          "token": "[PAD151691]",
+          "type": 5
+        },
+        {
+          "id": 151692,
+          "token": "[PAD151692]",
+          "type": 5
+        },
+        {
+          "id": 151693,
+          "token": "[PAD151693]",
+          "type": 5
+        },
+        {
+          "id": 151694,
+          "token": "[PAD151694]",
+          "type": 5
+        },
+        {
+          "id": 151695,
+          "token": "[PAD151695]",
+          "type": 5
+        },
+        {
+          "id": 151696,
+          "token": "[PAD151696]",
+          "type": 5
+        },
+        {
+          "id": 151697,
+          "token": "[PAD151697]",
+          "type": 5
+        },
+        {
+          "id": 151698,
+          "token": "[PAD151698]",
+          "type": 5
+        },
+        {
+          "id": 151699,
+          "token": "[PAD151699]",
+          "type": 5
+        },
+        {
+          "id": 151700,
+          "token": "[PAD151700]",
+          "type": 5
+        },
+        {
+          "id": 151701,
+          "token": "[PAD151701]",
+          "type": 5
+        },
+        {
+          "id": 151702,
+          "token": "[PAD151702]",
+          "type": 5
+        },
+        {
+          "id": 151703,
+          "token": "[PAD151703]",
+          "type": 5
+        },
+        {
+          "id": 151704,
+          "token": "[PAD151704]",
+          "type": 5
+        },
+        {
+          "id": 151705,
+          "token": "[PAD151705]",
+          "type": 5
+        },
+        {
+          "id": 151706,
+          "token": "[PAD151706]",
+          "type": 5
+        },
+        {
+          "id": 151707,
+          "token": "[PAD151707]",
+          "type": 5
+        },
+        {
+          "id": 151708,
+          "token": "[PAD151708]",
+          "type": 5
+        },
+        {
+          "id": 151709,
+          "token": "[PAD151709]",
+          "type": 5
+        },
+        {
+          "id": 151710,
+          "token": "[PAD151710]",
+          "type": 5
+        },
+        {
+          "id": 151711,
+          "token": "[PAD151711]",
+          "type": 5
+        },
+        {
+          "id": 151712,
+          "token": "[PAD151712]",
+          "type": 5
+        },
+        {
+          "id": 151713,
+          "token": "[PAD151713]",
+          "type": 5
+        },
+        {
+          "id": 151714,
+          "token": "[PAD151714]",
+          "type": 5
+        },
+        {
+          "id": 151715,
+          "token": "[PAD151715]",
+          "type": 5
+        },
+        {
+          "id": 151716,
+          "token": "[PAD151716]",
+          "type": 5
+        },
+        {
+          "id": 151717,
+          "token": "[PAD151717]",
+          "type": 5
+        },
+        {
+          "id": 151718,
+          "token": "[PAD151718]",
+          "type": 5
+        },
+        {
+          "id": 151719,
+          "token": "[PAD151719]",
+          "type": 5
+        },
+        {
+          "id": 151720,
+          "token": "[PAD151720]",
+          "type": 5
+        },
+        {
+          "id": 151721,
+          "token": "[PAD151721]",
+          "type": 5
+        },
+        {
+          "id": 151722,
+          "token": "[PAD151722]",
+          "type": 5
+        },
+        {
+          "id": 151723,
+          "token": "[PAD151723]",
+          "type": 5
+        },
+        {
+          "id": 151724,
+          "token": "[PAD151724]",
+          "type": 5
+        },
+        {
+          "id": 151725,
+          "token": "[PAD151725]",
+          "type": 5
+        },
+        {
+          "id": 151726,
+          "token": "[PAD151726]",
+          "type": 5
+        },
+        {
+          "id": 151727,
+          "token": "[PAD151727]",
+          "type": 5
+        },
+        {
+          "id": 151728,
+          "token": "[PAD151728]",
+          "type": 5
+        },
+        {
+          "id": 151729,
+          "token": "[PAD151729]",
+          "type": 5
+        },
+        {
+          "id": 151730,
+          "token": "[PAD151730]",
+          "type": 5
+        },
+        {
+          "id": 151731,
+          "token": "[PAD151731]",
+          "type": 5
+        },
+        {
+          "id": 151732,
+          "token": "[PAD151732]",
+          "type": 5
+        },
+        {
+          "id": 151733,
+          "token": "[PAD151733]",
+          "type": 5
+        },
+        {
+          "id": 151734,
+          "token": "[PAD151734]",
+          "type": 5
+        },
+        {
+          "id": 151735,
+          "token": "[PAD151735]",
+          "type": 5
+        },
+        {
+          "id": 151736,
+          "token": "[PAD151736]",
+          "type": 5
+        },
+        {
+          "id": 151737,
+          "token": "[PAD151737]",
+          "type": 5
+        },
+        {
+          "id": 151738,
+          "token": "[PAD151738]",
+          "type": 5
+        },
+        {
+          "id": 151739,
+          "token": "[PAD151739]",
+          "type": 5
+        },
+        {
+          "id": 151740,
+          "token": "[PAD151740]",
+          "type": 5
+        },
+        {
+          "id": 151741,
+          "token": "[PAD151741]",
+          "type": 5
+        },
+        {
+          "id": 151742,
+          "token": "[PAD151742]",
+          "type": 5
+        },
+        {
+          "id": 151743,
+          "token": "[PAD151743]",
+          "type": 5
+        },
+        {
+          "id": 151744,
+          "token": "[PAD151744]",
+          "type": 5
+        },
+        {
+          "id": 151745,
+          "token": "[PAD151745]",
+          "type": 5
+        },
+        {
+          "id": 151746,
+          "token": "[PAD151746]",
+          "type": 5
+        },
+        {
+          "id": 151747,
+          "token": "[PAD151747]",
+          "type": 5
+        },
+        {
+          "id": 151748,
+          "token": "[PAD151748]",
+          "type": 5
+        },
+        {
+          "id": 151749,
+          "token": "[PAD151749]",
+          "type": 5
+        },
+        {
+          "id": 151750,
+          "token": "[PAD151750]",
+          "type": 5
+        },
+        {
+          "id": 151751,
+          "token": "[PAD151751]",
+          "type": 5
+        },
+        {
+          "id": 151752,
+          "token": "[PAD151752]",
+          "type": 5
+        },
+        {
+          "id": 151753,
+          "token": "[PAD151753]",
+          "type": 5
+        },
+        {
+          "id": 151754,
+          "token": "[PAD151754]",
+          "type": 5
+        },
+        {
+          "id": 151755,
+          "token": "[PAD151755]",
+          "type": 5
+        },
+        {
+          "id": 151756,
+          "token": "[PAD151756]",
+          "type": 5
+        },
+        {
+          "id": 151757,
+          "token": "[PAD151757]",
+          "type": 5
+        },
+        {
+          "id": 151758,
+          "token": "[PAD151758]",
+          "type": 5
+        },
+        {
+          "id": 151759,
+          "token": "[PAD151759]",
+          "type": 5
+        },
+        {
+          "id": 151760,
+          "token": "[PAD151760]",
+          "type": 5
+        },
+        {
+          "id": 151761,
+          "token": "[PAD151761]",
+          "type": 5
+        },
+        {
+          "id": 151762,
+          "token": "[PAD151762]",
+          "type": 5
+        },
+        {
+          "id": 151763,
+          "token": "[PAD151763]",
+          "type": 5
+        },
+        {
+          "id": 151764,
+          "token": "[PAD151764]",
+          "type": 5
+        },
+        {
+          "id": 151765,
+          "token": "[PAD151765]",
+          "type": 5
+        },
+        {
+          "id": 151766,
+          "token": "[PAD151766]",
+          "type": 5
+        },
+        {
+          "id": 151767,
+          "token": "[PAD151767]",
+          "type": 5
+        },
+        {
+          "id": 151768,
+          "token": "[PAD151768]",
+          "type": 5
+        },
+        {
+          "id": 151769,
+          "token": "[PAD151769]",
+          "type": 5
+        },
+        {
+          "id": 151770,
+          "token": "[PAD151770]",
+          "type": 5
+        },
+        {
+          "id": 151771,
+          "token": "[PAD151771]",
+          "type": 5
+        },
+        {
+          "id": 151772,
+          "token": "[PAD151772]",
+          "type": 5
+        },
+        {
+          "id": 151773,
+          "token": "[PAD151773]",
+          "type": 5
+        },
+        {
+          "id": 151774,
+          "token": "[PAD151774]",
+          "type": 5
+        },
+        {
+          "id": 151775,
+          "token": "[PAD151775]",
+          "type": 5
+        },
+        {
+          "id": 151776,
+          "token": "[PAD151776]",
+          "type": 5
+        },
+        {
+          "id": 151777,
+          "token": "[PAD151777]",
+          "type": 5
+        },
+        {
+          "id": 151778,
+          "token": "[PAD151778]",
+          "type": 5
+        },
+        {
+          "id": 151779,
+          "token": "[PAD151779]",
+          "type": 5
+        },
+        {
+          "id": 151780,
+          "token": "[PAD151780]",
+          "type": 5
+        },
+        {
+          "id": 151781,
+          "token": "[PAD151781]",
+          "type": 5
+        },
+        {
+          "id": 151782,
+          "token": "[PAD151782]",
+          "type": 5
+        },
+        {
+          "id": 151783,
+          "token": "[PAD151783]",
+          "type": 5
+        },
+        {
+          "id": 151784,
+          "token": "[PAD151784]",
+          "type": 5
+        },
+        {
+          "id": 151785,
+          "token": "[PAD151785]",
+          "type": 5
+        },
+        {
+          "id": 151786,
+          "token": "[PAD151786]",
+          "type": 5
+        },
+        {
+          "id": 151787,
+          "token": "[PAD151787]",
+          "type": 5
+        },
+        {
+          "id": 151788,
+          "token": "[PAD151788]",
+          "type": 5
+        },
+        {
+          "id": 151789,
+          "token": "[PAD151789]",
+          "type": 5
+        },
+        {
+          "id": 151790,
+          "token": "[PAD151790]",
+          "type": 5
+        },
+        {
+          "id": 151791,
+          "token": "[PAD151791]",
+          "type": 5
+        },
+        {
+          "id": 151792,
+          "token": "[PAD151792]",
+          "type": 5
+        },
+        {
+          "id": 151793,
+          "token": "[PAD151793]",
+          "type": 5
+        },
+        {
+          "id": 151794,
+          "token": "[PAD151794]",
+          "type": 5
+        },
+        {
+          "id": 151795,
+          "token": "[PAD151795]",
+          "type": 5
+        },
+        {
+          "id": 151796,
+          "token": "[PAD151796]",
+          "type": 5
+        },
+        {
+          "id": 151797,
+          "token": "[PAD151797]",
+          "type": 5
+        },
+        {
+          "id": 151798,
+          "token": "[PAD151798]",
+          "type": 5
+        },
+        {
+          "id": 151799,
+          "token": "[PAD151799]",
+          "type": 5
+        },
+        {
+          "id": 151800,
+          "token": "[PAD151800]",
+          "type": 5
+        },
+        {
+          "id": 151801,
+          "token": "[PAD151801]",
+          "type": 5
+        },
+        {
+          "id": 151802,
+          "token": "[PAD151802]",
+          "type": 5
+        },
+        {
+          "id": 151803,
+          "token": "[PAD151803]",
+          "type": 5
+        },
+        {
+          "id": 151804,
+          "token": "[PAD151804]",
+          "type": 5
+        },
+        {
+          "id": 151805,
+          "token": "[PAD151805]",
+          "type": 5
+        },
+        {
+          "id": 151806,
+          "token": "[PAD151806]",
+          "type": 5
+        },
+        {
+          "id": 151807,
+          "token": "[PAD151807]",
+          "type": 5
+        },
+        {
+          "id": 151808,
+          "token": "[PAD151808]",
+          "type": 5
+        },
+        {
+          "id": 151809,
+          "token": "[PAD151809]",
+          "type": 5
+        },
+        {
+          "id": 151810,
+          "token": "[PAD151810]",
+          "type": 5
+        },
+        {
+          "id": 151811,
+          "token": "[PAD151811]",
+          "type": 5
+        },
+        {
+          "id": 151812,
+          "token": "[PAD151812]",
+          "type": 5
+        },
+        {
+          "id": 151813,
+          "token": "[PAD151813]",
+          "type": 5
+        },
+        {
+          "id": 151814,
+          "token": "[PAD151814]",
+          "type": 5
+        },
+        {
+          "id": 151815,
+          "token": "[PAD151815]",
+          "type": 5
+        },
+        {
+          "id": 151816,
+          "token": "[PAD151816]",
+          "type": 5
+        },
+        {
+          "id": 151817,
+          "token": "[PAD151817]",
+          "type": 5
+        },
+        {
+          "id": 151818,
+          "token": "[PAD151818]",
+          "type": 5
+        },
+        {
+          "id": 151819,
+          "token": "[PAD151819]",
+          "type": 5
+        },
+        {
+          "id": 151820,
+          "token": "[PAD151820]",
+          "type": 5
+        },
+        {
+          "id": 151821,
+          "token": "[PAD151821]",
+          "type": 5
+        },
+        {
+          "id": 151822,
+          "token": "[PAD151822]",
+          "type": 5
+        },
+        {
+          "id": 151823,
+          "token": "[PAD151823]",
+          "type": 5
+        },
+        {
+          "id": 151824,
+          "token": "[PAD151824]",
+          "type": 5
+        },
+        {
+          "id": 151825,
+          "token": "[PAD151825]",
+          "type": 5
+        },
+        {
+          "id": 151826,
+          "token": "[PAD151826]",
+          "type": 5
+        },
+        {
+          "id": 151827,
+          "token": "[PAD151827]",
+          "type": 5
+        },
+        {
+          "id": 151828,
+          "token": "[PAD151828]",
+          "type": 5
+        },
+        {
+          "id": 151829,
+          "token": "[PAD151829]",
+          "type": 5
+        },
+        {
+          "id": 151830,
+          "token": "[PAD151830]",
+          "type": 5
+        },
+        {
+          "id": 151831,
+          "token": "[PAD151831]",
+          "type": 5
+        },
+        {
+          "id": 151832,
+          "token": "[PAD151832]",
+          "type": 5
+        },
+        {
+          "id": 151833,
+          "token": "[PAD151833]",
+          "type": 5
+        },
+        {
+          "id": 151834,
+          "token": "[PAD151834]",
+          "type": 5
+        },
+        {
+          "id": 151835,
+          "token": "[PAD151835]",
+          "type": 5
+        },
+        {
+          "id": 151836,
+          "token": "[PAD151836]",
+          "type": 5
+        },
+        {
+          "id": 151837,
+          "token": "[PAD151837]",
+          "type": 5
+        },
+        {
+          "id": 151838,
+          "token": "[PAD151838]",
+          "type": 5
+        },
+        {
+          "id": 151839,
+          "token": "[PAD151839]",
+          "type": 5
+        },
+        {
+          "id": 151840,
+          "token": "[PAD151840]",
+          "type": 5
+        },
+        {
+          "id": 151841,
+          "token": "[PAD151841]",
+          "type": 5
+        },
+        {
+          "id": 151842,
+          "token": "[PAD151842]",
+          "type": 5
+        },
+        {
+          "id": 151843,
+          "token": "[PAD151843]",
+          "type": 5
+        },
+        {
+          "id": 151844,
+          "token": "[PAD151844]",
+          "type": 5
+        },
+        {
+          "id": 151845,
+          "token": "[PAD151845]",
+          "type": 5
+        },
+        {
+          "id": 151846,
+          "token": "[PAD151846]",
+          "type": 5
+        },
+        {
+          "id": 151847,
+          "token": "[PAD151847]",
+          "type": 5
+        },
+        {
+          "id": 151848,
+          "token": "[PAD151848]",
+          "type": 5
+        },
+        {
+          "id": 151849,
+          "token": "[PAD151849]",
+          "type": 5
+        },
+        {
+          "id": 151850,
+          "token": "[PAD151850]",
+          "type": 5
+        },
+        {
+          "id": 151851,
+          "token": "[PAD151851]",
+          "type": 5
+        },
+        {
+          "id": 151852,
+          "token": "[PAD151852]",
+          "type": 5
+        },
+        {
+          "id": 151853,
+          "token": "[PAD151853]",
+          "type": 5
+        },
+        {
+          "id": 151854,
+          "token": "[PAD151854]",
+          "type": 5
+        },
+        {
+          "id": 151855,
+          "token": "[PAD151855]",
+          "type": 5
+        },
+        {
+          "id": 151856,
+          "token": "[PAD151856]",
+          "type": 5
+        },
+        {
+          "id": 151857,
+          "token": "[PAD151857]",
+          "type": 5
+        },
+        {
+          "id": 151858,
+          "token": "[PAD151858]",
+          "type": 5
+        },
+        {
+          "id": 151859,
+          "token": "[PAD151859]",
+          "type": 5
+        },
+        {
+          "id": 151860,
+          "token": "[PAD151860]",
+          "type": 5
+        },
+        {
+          "id": 151861,
+          "token": "[PAD151861]",
+          "type": 5
+        },
+        {
+          "id": 151862,
+          "token": "[PAD151862]",
+          "type": 5
+        },
+        {
+          "id": 151863,
+          "token": "[PAD151863]",
+          "type": 5
+        },
+        {
+          "id": 151864,
+          "token": "[PAD151864]",
+          "type": 5
+        },
+        {
+          "id": 151865,
+          "token": "[PAD151865]",
+          "type": 5
+        },
+        {
+          "id": 151866,
+          "token": "[PAD151866]",
+          "type": 5
+        },
+        {
+          "id": 151867,
+          "token": "[PAD151867]",
+          "type": 5
+        },
+        {
+          "id": 151868,
+          "token": "[PAD151868]",
+          "type": 5
+        },
+        {
+          "id": 151869,
+          "token": "[PAD151869]",
+          "type": 5
+        },
+        {
+          "id": 151870,
+          "token": "[PAD151870]",
+          "type": 5
+        },
+        {
+          "id": 151871,
+          "token": "[PAD151871]",
+          "type": 5
+        },
+        {
+          "id": 151872,
+          "token": "[PAD151872]",
+          "type": 5
+        },
+        {
+          "id": 151873,
+          "token": "[PAD151873]",
+          "type": 5
+        },
+        {
+          "id": 151874,
+          "token": "[PAD151874]",
+          "type": 5
+        },
+        {
+          "id": 151875,
+          "token": "[PAD151875]",
+          "type": 5
+        },
+        {
+          "id": 151876,
+          "token": "[PAD151876]",
+          "type": 5
+        },
+        {
+          "id": 151877,
+          "token": "[PAD151877]",
+          "type": 5
+        },
+        {
+          "id": 151878,
+          "token": "[PAD151878]",
+          "type": 5
+        },
+        {
+          "id": 151879,
+          "token": "[PAD151879]",
+          "type": 5
+        },
+        {
+          "id": 151880,
+          "token": "[PAD151880]",
+          "type": 5
+        },
+        {
+          "id": 151881,
+          "token": "[PAD151881]",
+          "type": 5
+        },
+        {
+          "id": 151882,
+          "token": "[PAD151882]",
+          "type": 5
+        },
+        {
+          "id": 151883,
+          "token": "[PAD151883]",
+          "type": 5
+        },
+        {
+          "id": 151884,
+          "token": "[PAD151884]",
+          "type": 5
+        },
+        {
+          "id": 151885,
+          "token": "[PAD151885]",
+          "type": 5
+        },
+        {
+          "id": 151886,
+          "token": "[PAD151886]",
+          "type": 5
+        },
+        {
+          "id": 151887,
+          "token": "[PAD151887]",
+          "type": 5
+        },
+        {
+          "id": 151888,
+          "token": "[PAD151888]",
+          "type": 5
+        },
+        {
+          "id": 151889,
+          "token": "[PAD151889]",
+          "type": 5
+        },
+        {
+          "id": 151890,
+          "token": "[PAD151890]",
+          "type": 5
+        },
+        {
+          "id": 151891,
+          "token": "[PAD151891]",
+          "type": 5
+        },
+        {
+          "id": 151892,
+          "token": "[PAD151892]",
+          "type": 5
+        },
+        {
+          "id": 151893,
+          "token": "[PAD151893]",
+          "type": 5
+        },
+        {
+          "id": 151894,
+          "token": "[PAD151894]",
+          "type": 5
+        },
+        {
+          "id": 151895,
+          "token": "[PAD151895]",
+          "type": 5
+        },
+        {
+          "id": 151896,
+          "token": "[PAD151896]",
+          "type": 5
+        },
+        {
+          "id": 151897,
+          "token": "[PAD151897]",
+          "type": 5
+        },
+        {
+          "id": 151898,
+          "token": "[PAD151898]",
+          "type": 5
+        },
+        {
+          "id": 151899,
+          "token": "[PAD151899]",
+          "type": 5
+        },
+        {
+          "id": 151900,
+          "token": "[PAD151900]",
+          "type": 5
+        },
+        {
+          "id": 151901,
+          "token": "[PAD151901]",
+          "type": 5
+        },
+        {
+          "id": 151902,
+          "token": "[PAD151902]",
+          "type": 5
+        },
+        {
+          "id": 151903,
+          "token": "[PAD151903]",
+          "type": 5
+        },
+        {
+          "id": 151904,
+          "token": "[PAD151904]",
+          "type": 5
+        },
+        {
+          "id": 151905,
+          "token": "[PAD151905]",
+          "type": 5
+        },
+        {
+          "id": 151906,
+          "token": "[PAD151906]",
+          "type": 5
+        },
+        {
+          "id": 151907,
+          "token": "[PAD151907]",
+          "type": 5
+        },
+        {
+          "id": 151908,
+          "token": "[PAD151908]",
+          "type": 5
+        },
+        {
+          "id": 151909,
+          "token": "[PAD151909]",
+          "type": 5
+        },
+        {
+          "id": 151910,
+          "token": "[PAD151910]",
+          "type": 5
+        },
+        {
+          "id": 151911,
+          "token": "[PAD151911]",
+          "type": 5
+        },
+        {
+          "id": 151912,
+          "token": "[PAD151912]",
+          "type": 5
+        },
+        {
+          "id": 151913,
+          "token": "[PAD151913]",
+          "type": 5
+        },
+        {
+          "id": 151914,
+          "token": "[PAD151914]",
+          "type": 5
+        },
+        {
+          "id": 151915,
+          "token": "[PAD151915]",
+          "type": 5
+        },
+        {
+          "id": 151916,
+          "token": "[PAD151916]",
+          "type": 5
+        },
+        {
+          "id": 151917,
+          "token": "[PAD151917]",
+          "type": 5
+        },
+        {
+          "id": 151918,
+          "token": "[PAD151918]",
+          "type": 5
+        },
+        {
+          "id": 151919,
+          "token": "[PAD151919]",
+          "type": 5
+        },
+        {
+          "id": 151920,
+          "token": "[PAD151920]",
+          "type": 5
+        },
+        {
+          "id": 151921,
+          "token": "[PAD151921]",
+          "type": 5
+        },
+        {
+          "id": 151922,
+          "token": "[PAD151922]",
+          "type": 5
+        },
+        {
+          "id": 151923,
+          "token": "[PAD151923]",
+          "type": 5
+        },
+        {
+          "id": 151924,
+          "token": "[PAD151924]",
+          "type": 5
+        },
+        {
+          "id": 151925,
+          "token": "[PAD151925]",
+          "type": 5
+        },
+        {
+          "id": 151926,
+          "token": "[PAD151926]",
+          "type": 5
+        },
+        {
+          "id": 151927,
+          "token": "[PAD151927]",
+          "type": 5
+        },
+        {
+          "id": 151928,
+          "token": "[PAD151928]",
+          "type": 5
+        },
+        {
+          "id": 151929,
+          "token": "[PAD151929]",
+          "type": 5
+        },
+        {
+          "id": 151930,
+          "token": "[PAD151930]",
+          "type": 5
+        },
+        {
+          "id": 151931,
+          "token": "[PAD151931]",
+          "type": 5
+        },
+        {
+          "id": 151932,
+          "token": "[PAD151932]",
+          "type": 5
+        },
+        {
+          "id": 151933,
+          "token": "[PAD151933]",
+          "type": 5
+        },
+        {
+          "id": 151934,
+          "token": "[PAD151934]",
+          "type": 5
+        },
+        {
+          "id": 151935,
+          "token": "[PAD151935]",
+          "type": 5
+        }
+      ],
+      "pre_tokenizer": {
+        "type": "Sequence",
+        "pretokenizers": [
+          {
+            "type": "Split",
+            "pattern": {
+              "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+            },
+            "behavior": "Isolated",
+            "invert": false
+          },
+          {
+            "type": "ByteLevel",
+            "add_prefix_space": false,
+            "trim_offsets": false,
+            "use_regex": false
+          }
+        ]
+      },
+      "post_processor": {
+        "type": "ByteLevel",
+        "add_prefix_space": false,
+        "trim_offsets": false,
+        "use_regex": false
+      },
+      "decoder": {
+        "type": "ByteLevel",
+        "add_prefix_space": false,
+        "trim_offsets": false,
+        "use_regex": false
+      },
+      "added_tokens": [
+        {
+          "id": 151643,
+          "content": "<|endoftext|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151644,
+          "content": "<|im_start|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151645,
+          "content": "<|im_end|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151646,
+          "content": "<|object_ref_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151647,
+          "content": "<|object_ref_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151648,
+          "content": "<|box_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151649,
+          "content": "<|box_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151650,
+          "content": "<|quad_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151651,
+          "content": "<|quad_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151652,
+          "content": "<|vision_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151653,
+          "content": "<|vision_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151654,
+          "content": "<|vision_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151655,
+          "content": "<|image_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151656,
+          "content": "<|video_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151657,
+          "content": "<tool_call>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151658,
+          "content": "</tool_call>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151659,
+          "content": "<|fim_prefix|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151660,
+          "content": "<|fim_middle|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151661,
+          "content": "<|fim_suffix|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151662,
+          "content": "<|fim_pad|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151663,
+          "content": "<|repo_name|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151664,
+          "content": "<|file_sep|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        }
+      ],
+      "special_ids": {
+        "gguf_bos_metadata": 151643,
+        "eos": 151645,
+        "pad": 151643,
+        "add_bos": false,
+        "add_eos": false,
+        "official_bos_text": null
+      },
+      "official_chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+      "gguf_chat_template_sha256": "71672240b1a3b068067b6a332bc38d3fc05aaade9d41b4b27d7510ff4335504b",
+      "fixtures": {
+        "english": {
+          "text": "The CPU executes vector instructions. What does it read?",
+          "ids": [
+            785,
+            13940,
+            51435,
+            4621,
+            11221,
+            13,
+            3555,
+            1558,
+            432,
+            1349,
+            30
+          ]
+        },
+        "code": {
+          "text": "def square(x: int) -> int:\n    return x * x",
+          "ids": [
+            750,
+            9334,
+            2075,
+            25,
+            526,
+            8,
+            1464,
+            526,
+            510,
+            262,
+            470,
+            856,
+            353,
+            856
+          ]
+        },
+        "json": {
+          "text": "{\"city\":\"Pune\",\"ok\":true,\"score\":1.25,\"ids\":[1,2]}",
+          "ids": [
+            4913,
+            8926,
+            3252,
+            47,
+            2886,
+            2198,
+            562,
+            788,
+            1866,
+            1335,
+            12338,
+            788,
+            16,
+            13,
+            17,
+            20,
+            1335,
+            3365,
+            8899,
+            16,
+            11,
+            17,
+            13989
+          ]
+        },
+        "multilingual": {
+          "text": "こんにちは世界。 नमस्ते दुनिया! مرحبا بالعالم 🌍 café é",
+          "ids": [
+            89015,
+            99489,
+            1773,
+            14925,
+            101,
+            87244,
+            78368,
+            30484,
+            97,
+            34370,
+            14925,
+            99,
+            72653,
+            60096,
+            42311,
+            107,
+            23868,
+            0,
+            23364,
+            126860,
+            124671,
+            124476,
+            129634,
+            11162,
+            234,
+            235,
+            51950,
+            3958
+          ]
+        },
+        "whitespace": {
+          "text": "   start\t\t\r\n\nend   ",
+          "ids": [
+            256,
+            1191,
+            298,
+            80823,
+            408,
+            256,
+            4102
+          ]
+        },
+        "special": {
+          "text": "<|endoftext|><|im_start|>user\nhello<|im_end|>",
+          "ids": [
+            151643,
+            151644,
+            872,
+            198,
+            14990,
+            151645
+          ]
+        },
+        "added_special": {
+          "text": "<|object_ref_start|>hi<|object_ref_end|><|vision_pad|>",
+          "ids": [
+            151646,
+            6023,
+            151647,
+            151654
+          ]
+        },
+        "chat_generation_false": {
+          "text": "<|im_start|>system\nYou explain systems.<|im_end|>\n<|im_start|>user\nWhat is a page fault?<|im_end|>\n<|im_start|>assistant\nAn access needs the kernel's help.<|im_end|>\n<|im_start|>user\nGive an example in 日本語.<|im_end|>\n",
+          "ids": [
+            151644,
+            8948,
+            198,
+            2610,
+            10339,
+            5942,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            3838,
+            374,
+            264,
+            2150,
+            14527,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            2082,
+            2615,
+            3880,
+            279,
+            10001,
+            594,
+            1492,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            35127,
+            458,
+            3110,
+            304,
+            75402,
+            21894,
+            102819,
+            13,
+            151645,
+            198
+          ]
+        },
+        "chat_generation_true": {
+          "text": "<|im_start|>system\nYou explain systems.<|im_end|>\n<|im_start|>user\nWhat is a page fault?<|im_end|>\n<|im_start|>assistant\nAn access needs the kernel's help.<|im_end|>\n<|im_start|>user\nGive an example in 日本語.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            151644,
+            8948,
+            198,
+            2610,
+            10339,
+            5942,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            3838,
+            374,
+            264,
+            2150,
+            14527,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            2082,
+            2615,
+            3880,
+            279,
+            10001,
+            594,
+            1492,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            35127,
+            458,
+            3110,
+            304,
+            75402,
+            21894,
+            102819,
+            13,
+            151645,
+            198,
+            151644,
+            77091,
+            198
+          ]
+        }
+      }
+    },
+    "target": {
+      "official_repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "official_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "assets": {
+        "tokenizer.json": {
+          "bytes": 7031645,
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+        },
+        "tokenizer_config.json": {
+          "bytes": 7305,
+          "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+        },
+        "config.json": {
+          "bytes": 660,
+          "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+        }
+      },
+      "official_mapping_size": 151665,
+      "gguf_size": 151936,
+      "ids_to_tokens_sha256": "6d4c47353b3353c011a161d2e3cf72f4971c66a5369143dd9da115ca7f758fc5",
+      "gguf_tokens_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "gguf_token_types_sha256": "17ccfa7767a8721474dc0fd21ca1308fdfd04e0f64036efbfa97f3e16e5f18f1",
+      "merge_count": 151387,
+      "merge_sha256": "24fa2ae2a398e50784a1fff678482094af4f63e6783d35686726abacda8dc371",
+      "padding": [
+        {
+          "id": 151665,
+          "token": "[PAD151665]",
+          "type": 5
+        },
+        {
+          "id": 151666,
+          "token": "[PAD151666]",
+          "type": 5
+        },
+        {
+          "id": 151667,
+          "token": "[PAD151667]",
+          "type": 5
+        },
+        {
+          "id": 151668,
+          "token": "[PAD151668]",
+          "type": 5
+        },
+        {
+          "id": 151669,
+          "token": "[PAD151669]",
+          "type": 5
+        },
+        {
+          "id": 151670,
+          "token": "[PAD151670]",
+          "type": 5
+        },
+        {
+          "id": 151671,
+          "token": "[PAD151671]",
+          "type": 5
+        },
+        {
+          "id": 151672,
+          "token": "[PAD151672]",
+          "type": 5
+        },
+        {
+          "id": 151673,
+          "token": "[PAD151673]",
+          "type": 5
+        },
+        {
+          "id": 151674,
+          "token": "[PAD151674]",
+          "type": 5
+        },
+        {
+          "id": 151675,
+          "token": "[PAD151675]",
+          "type": 5
+        },
+        {
+          "id": 151676,
+          "token": "[PAD151676]",
+          "type": 5
+        },
+        {
+          "id": 151677,
+          "token": "[PAD151677]",
+          "type": 5
+        },
+        {
+          "id": 151678,
+          "token": "[PAD151678]",
+          "type": 5
+        },
+        {
+          "id": 151679,
+          "token": "[PAD151679]",
+          "type": 5
+        },
+        {
+          "id": 151680,
+          "token": "[PAD151680]",
+          "type": 5
+        },
+        {
+          "id": 151681,
+          "token": "[PAD151681]",
+          "type": 5
+        },
+        {
+          "id": 151682,
+          "token": "[PAD151682]",
+          "type": 5
+        },
+        {
+          "id": 151683,
+          "token": "[PAD151683]",
+          "type": 5
+        },
+        {
+          "id": 151684,
+          "token": "[PAD151684]",
+          "type": 5
+        },
+        {
+          "id": 151685,
+          "token": "[PAD151685]",
+          "type": 5
+        },
+        {
+          "id": 151686,
+          "token": "[PAD151686]",
+          "type": 5
+        },
+        {
+          "id": 151687,
+          "token": "[PAD151687]",
+          "type": 5
+        },
+        {
+          "id": 151688,
+          "token": "[PAD151688]",
+          "type": 5
+        },
+        {
+          "id": 151689,
+          "token": "[PAD151689]",
+          "type": 5
+        },
+        {
+          "id": 151690,
+          "token": "[PAD151690]",
+          "type": 5
+        },
+        {
+          "id": 151691,
+          "token": "[PAD151691]",
+          "type": 5
+        },
+        {
+          "id": 151692,
+          "token": "[PAD151692]",
+          "type": 5
+        },
+        {
+          "id": 151693,
+          "token": "[PAD151693]",
+          "type": 5
+        },
+        {
+          "id": 151694,
+          "token": "[PAD151694]",
+          "type": 5
+        },
+        {
+          "id": 151695,
+          "token": "[PAD151695]",
+          "type": 5
+        },
+        {
+          "id": 151696,
+          "token": "[PAD151696]",
+          "type": 5
+        },
+        {
+          "id": 151697,
+          "token": "[PAD151697]",
+          "type": 5
+        },
+        {
+          "id": 151698,
+          "token": "[PAD151698]",
+          "type": 5
+        },
+        {
+          "id": 151699,
+          "token": "[PAD151699]",
+          "type": 5
+        },
+        {
+          "id": 151700,
+          "token": "[PAD151700]",
+          "type": 5
+        },
+        {
+          "id": 151701,
+          "token": "[PAD151701]",
+          "type": 5
+        },
+        {
+          "id": 151702,
+          "token": "[PAD151702]",
+          "type": 5
+        },
+        {
+          "id": 151703,
+          "token": "[PAD151703]",
+          "type": 5
+        },
+        {
+          "id": 151704,
+          "token": "[PAD151704]",
+          "type": 5
+        },
+        {
+          "id": 151705,
+          "token": "[PAD151705]",
+          "type": 5
+        },
+        {
+          "id": 151706,
+          "token": "[PAD151706]",
+          "type": 5
+        },
+        {
+          "id": 151707,
+          "token": "[PAD151707]",
+          "type": 5
+        },
+        {
+          "id": 151708,
+          "token": "[PAD151708]",
+          "type": 5
+        },
+        {
+          "id": 151709,
+          "token": "[PAD151709]",
+          "type": 5
+        },
+        {
+          "id": 151710,
+          "token": "[PAD151710]",
+          "type": 5
+        },
+        {
+          "id": 151711,
+          "token": "[PAD151711]",
+          "type": 5
+        },
+        {
+          "id": 151712,
+          "token": "[PAD151712]",
+          "type": 5
+        },
+        {
+          "id": 151713,
+          "token": "[PAD151713]",
+          "type": 5
+        },
+        {
+          "id": 151714,
+          "token": "[PAD151714]",
+          "type": 5
+        },
+        {
+          "id": 151715,
+          "token": "[PAD151715]",
+          "type": 5
+        },
+        {
+          "id": 151716,
+          "token": "[PAD151716]",
+          "type": 5
+        },
+        {
+          "id": 151717,
+          "token": "[PAD151717]",
+          "type": 5
+        },
+        {
+          "id": 151718,
+          "token": "[PAD151718]",
+          "type": 5
+        },
+        {
+          "id": 151719,
+          "token": "[PAD151719]",
+          "type": 5
+        },
+        {
+          "id": 151720,
+          "token": "[PAD151720]",
+          "type": 5
+        },
+        {
+          "id": 151721,
+          "token": "[PAD151721]",
+          "type": 5
+        },
+        {
+          "id": 151722,
+          "token": "[PAD151722]",
+          "type": 5
+        },
+        {
+          "id": 151723,
+          "token": "[PAD151723]",
+          "type": 5
+        },
+        {
+          "id": 151724,
+          "token": "[PAD151724]",
+          "type": 5
+        },
+        {
+          "id": 151725,
+          "token": "[PAD151725]",
+          "type": 5
+        },
+        {
+          "id": 151726,
+          "token": "[PAD151726]",
+          "type": 5
+        },
+        {
+          "id": 151727,
+          "token": "[PAD151727]",
+          "type": 5
+        },
+        {
+          "id": 151728,
+          "token": "[PAD151728]",
+          "type": 5
+        },
+        {
+          "id": 151729,
+          "token": "[PAD151729]",
+          "type": 5
+        },
+        {
+          "id": 151730,
+          "token": "[PAD151730]",
+          "type": 5
+        },
+        {
+          "id": 151731,
+          "token": "[PAD151731]",
+          "type": 5
+        },
+        {
+          "id": 151732,
+          "token": "[PAD151732]",
+          "type": 5
+        },
+        {
+          "id": 151733,
+          "token": "[PAD151733]",
+          "type": 5
+        },
+        {
+          "id": 151734,
+          "token": "[PAD151734]",
+          "type": 5
+        },
+        {
+          "id": 151735,
+          "token": "[PAD151735]",
+          "type": 5
+        },
+        {
+          "id": 151736,
+          "token": "[PAD151736]",
+          "type": 5
+        },
+        {
+          "id": 151737,
+          "token": "[PAD151737]",
+          "type": 5
+        },
+        {
+          "id": 151738,
+          "token": "[PAD151738]",
+          "type": 5
+        },
+        {
+          "id": 151739,
+          "token": "[PAD151739]",
+          "type": 5
+        },
+        {
+          "id": 151740,
+          "token": "[PAD151740]",
+          "type": 5
+        },
+        {
+          "id": 151741,
+          "token": "[PAD151741]",
+          "type": 5
+        },
+        {
+          "id": 151742,
+          "token": "[PAD151742]",
+          "type": 5
+        },
+        {
+          "id": 151743,
+          "token": "[PAD151743]",
+          "type": 5
+        },
+        {
+          "id": 151744,
+          "token": "[PAD151744]",
+          "type": 5
+        },
+        {
+          "id": 151745,
+          "token": "[PAD151745]",
+          "type": 5
+        },
+        {
+          "id": 151746,
+          "token": "[PAD151746]",
+          "type": 5
+        },
+        {
+          "id": 151747,
+          "token": "[PAD151747]",
+          "type": 5
+        },
+        {
+          "id": 151748,
+          "token": "[PAD151748]",
+          "type": 5
+        },
+        {
+          "id": 151749,
+          "token": "[PAD151749]",
+          "type": 5
+        },
+        {
+          "id": 151750,
+          "token": "[PAD151750]",
+          "type": 5
+        },
+        {
+          "id": 151751,
+          "token": "[PAD151751]",
+          "type": 5
+        },
+        {
+          "id": 151752,
+          "token": "[PAD151752]",
+          "type": 5
+        },
+        {
+          "id": 151753,
+          "token": "[PAD151753]",
+          "type": 5
+        },
+        {
+          "id": 151754,
+          "token": "[PAD151754]",
+          "type": 5
+        },
+        {
+          "id": 151755,
+          "token": "[PAD151755]",
+          "type": 5
+        },
+        {
+          "id": 151756,
+          "token": "[PAD151756]",
+          "type": 5
+        },
+        {
+          "id": 151757,
+          "token": "[PAD151757]",
+          "type": 5
+        },
+        {
+          "id": 151758,
+          "token": "[PAD151758]",
+          "type": 5
+        },
+        {
+          "id": 151759,
+          "token": "[PAD151759]",
+          "type": 5
+        },
+        {
+          "id": 151760,
+          "token": "[PAD151760]",
+          "type": 5
+        },
+        {
+          "id": 151761,
+          "token": "[PAD151761]",
+          "type": 5
+        },
+        {
+          "id": 151762,
+          "token": "[PAD151762]",
+          "type": 5
+        },
+        {
+          "id": 151763,
+          "token": "[PAD151763]",
+          "type": 5
+        },
+        {
+          "id": 151764,
+          "token": "[PAD151764]",
+          "type": 5
+        },
+        {
+          "id": 151765,
+          "token": "[PAD151765]",
+          "type": 5
+        },
+        {
+          "id": 151766,
+          "token": "[PAD151766]",
+          "type": 5
+        },
+        {
+          "id": 151767,
+          "token": "[PAD151767]",
+          "type": 5
+        },
+        {
+          "id": 151768,
+          "token": "[PAD151768]",
+          "type": 5
+        },
+        {
+          "id": 151769,
+          "token": "[PAD151769]",
+          "type": 5
+        },
+        {
+          "id": 151770,
+          "token": "[PAD151770]",
+          "type": 5
+        },
+        {
+          "id": 151771,
+          "token": "[PAD151771]",
+          "type": 5
+        },
+        {
+          "id": 151772,
+          "token": "[PAD151772]",
+          "type": 5
+        },
+        {
+          "id": 151773,
+          "token": "[PAD151773]",
+          "type": 5
+        },
+        {
+          "id": 151774,
+          "token": "[PAD151774]",
+          "type": 5
+        },
+        {
+          "id": 151775,
+          "token": "[PAD151775]",
+          "type": 5
+        },
+        {
+          "id": 151776,
+          "token": "[PAD151776]",
+          "type": 5
+        },
+        {
+          "id": 151777,
+          "token": "[PAD151777]",
+          "type": 5
+        },
+        {
+          "id": 151778,
+          "token": "[PAD151778]",
+          "type": 5
+        },
+        {
+          "id": 151779,
+          "token": "[PAD151779]",
+          "type": 5
+        },
+        {
+          "id": 151780,
+          "token": "[PAD151780]",
+          "type": 5
+        },
+        {
+          "id": 151781,
+          "token": "[PAD151781]",
+          "type": 5
+        },
+        {
+          "id": 151782,
+          "token": "[PAD151782]",
+          "type": 5
+        },
+        {
+          "id": 151783,
+          "token": "[PAD151783]",
+          "type": 5
+        },
+        {
+          "id": 151784,
+          "token": "[PAD151784]",
+          "type": 5
+        },
+        {
+          "id": 151785,
+          "token": "[PAD151785]",
+          "type": 5
+        },
+        {
+          "id": 151786,
+          "token": "[PAD151786]",
+          "type": 5
+        },
+        {
+          "id": 151787,
+          "token": "[PAD151787]",
+          "type": 5
+        },
+        {
+          "id": 151788,
+          "token": "[PAD151788]",
+          "type": 5
+        },
+        {
+          "id": 151789,
+          "token": "[PAD151789]",
+          "type": 5
+        },
+        {
+          "id": 151790,
+          "token": "[PAD151790]",
+          "type": 5
+        },
+        {
+          "id": 151791,
+          "token": "[PAD151791]",
+          "type": 5
+        },
+        {
+          "id": 151792,
+          "token": "[PAD151792]",
+          "type": 5
+        },
+        {
+          "id": 151793,
+          "token": "[PAD151793]",
+          "type": 5
+        },
+        {
+          "id": 151794,
+          "token": "[PAD151794]",
+          "type": 5
+        },
+        {
+          "id": 151795,
+          "token": "[PAD151795]",
+          "type": 5
+        },
+        {
+          "id": 151796,
+          "token": "[PAD151796]",
+          "type": 5
+        },
+        {
+          "id": 151797,
+          "token": "[PAD151797]",
+          "type": 5
+        },
+        {
+          "id": 151798,
+          "token": "[PAD151798]",
+          "type": 5
+        },
+        {
+          "id": 151799,
+          "token": "[PAD151799]",
+          "type": 5
+        },
+        {
+          "id": 151800,
+          "token": "[PAD151800]",
+          "type": 5
+        },
+        {
+          "id": 151801,
+          "token": "[PAD151801]",
+          "type": 5
+        },
+        {
+          "id": 151802,
+          "token": "[PAD151802]",
+          "type": 5
+        },
+        {
+          "id": 151803,
+          "token": "[PAD151803]",
+          "type": 5
+        },
+        {
+          "id": 151804,
+          "token": "[PAD151804]",
+          "type": 5
+        },
+        {
+          "id": 151805,
+          "token": "[PAD151805]",
+          "type": 5
+        },
+        {
+          "id": 151806,
+          "token": "[PAD151806]",
+          "type": 5
+        },
+        {
+          "id": 151807,
+          "token": "[PAD151807]",
+          "type": 5
+        },
+        {
+          "id": 151808,
+          "token": "[PAD151808]",
+          "type": 5
+        },
+        {
+          "id": 151809,
+          "token": "[PAD151809]",
+          "type": 5
+        },
+        {
+          "id": 151810,
+          "token": "[PAD151810]",
+          "type": 5
+        },
+        {
+          "id": 151811,
+          "token": "[PAD151811]",
+          "type": 5
+        },
+        {
+          "id": 151812,
+          "token": "[PAD151812]",
+          "type": 5
+        },
+        {
+          "id": 151813,
+          "token": "[PAD151813]",
+          "type": 5
+        },
+        {
+          "id": 151814,
+          "token": "[PAD151814]",
+          "type": 5
+        },
+        {
+          "id": 151815,
+          "token": "[PAD151815]",
+          "type": 5
+        },
+        {
+          "id": 151816,
+          "token": "[PAD151816]",
+          "type": 5
+        },
+        {
+          "id": 151817,
+          "token": "[PAD151817]",
+          "type": 5
+        },
+        {
+          "id": 151818,
+          "token": "[PAD151818]",
+          "type": 5
+        },
+        {
+          "id": 151819,
+          "token": "[PAD151819]",
+          "type": 5
+        },
+        {
+          "id": 151820,
+          "token": "[PAD151820]",
+          "type": 5
+        },
+        {
+          "id": 151821,
+          "token": "[PAD151821]",
+          "type": 5
+        },
+        {
+          "id": 151822,
+          "token": "[PAD151822]",
+          "type": 5
+        },
+        {
+          "id": 151823,
+          "token": "[PAD151823]",
+          "type": 5
+        },
+        {
+          "id": 151824,
+          "token": "[PAD151824]",
+          "type": 5
+        },
+        {
+          "id": 151825,
+          "token": "[PAD151825]",
+          "type": 5
+        },
+        {
+          "id": 151826,
+          "token": "[PAD151826]",
+          "type": 5
+        },
+        {
+          "id": 151827,
+          "token": "[PAD151827]",
+          "type": 5
+        },
+        {
+          "id": 151828,
+          "token": "[PAD151828]",
+          "type": 5
+        },
+        {
+          "id": 151829,
+          "token": "[PAD151829]",
+          "type": 5
+        },
+        {
+          "id": 151830,
+          "token": "[PAD151830]",
+          "type": 5
+        },
+        {
+          "id": 151831,
+          "token": "[PAD151831]",
+          "type": 5
+        },
+        {
+          "id": 151832,
+          "token": "[PAD151832]",
+          "type": 5
+        },
+        {
+          "id": 151833,
+          "token": "[PAD151833]",
+          "type": 5
+        },
+        {
+          "id": 151834,
+          "token": "[PAD151834]",
+          "type": 5
+        },
+        {
+          "id": 151835,
+          "token": "[PAD151835]",
+          "type": 5
+        },
+        {
+          "id": 151836,
+          "token": "[PAD151836]",
+          "type": 5
+        },
+        {
+          "id": 151837,
+          "token": "[PAD151837]",
+          "type": 5
+        },
+        {
+          "id": 151838,
+          "token": "[PAD151838]",
+          "type": 5
+        },
+        {
+          "id": 151839,
+          "token": "[PAD151839]",
+          "type": 5
+        },
+        {
+          "id": 151840,
+          "token": "[PAD151840]",
+          "type": 5
+        },
+        {
+          "id": 151841,
+          "token": "[PAD151841]",
+          "type": 5
+        },
+        {
+          "id": 151842,
+          "token": "[PAD151842]",
+          "type": 5
+        },
+        {
+          "id": 151843,
+          "token": "[PAD151843]",
+          "type": 5
+        },
+        {
+          "id": 151844,
+          "token": "[PAD151844]",
+          "type": 5
+        },
+        {
+          "id": 151845,
+          "token": "[PAD151845]",
+          "type": 5
+        },
+        {
+          "id": 151846,
+          "token": "[PAD151846]",
+          "type": 5
+        },
+        {
+          "id": 151847,
+          "token": "[PAD151847]",
+          "type": 5
+        },
+        {
+          "id": 151848,
+          "token": "[PAD151848]",
+          "type": 5
+        },
+        {
+          "id": 151849,
+          "token": "[PAD151849]",
+          "type": 5
+        },
+        {
+          "id": 151850,
+          "token": "[PAD151850]",
+          "type": 5
+        },
+        {
+          "id": 151851,
+          "token": "[PAD151851]",
+          "type": 5
+        },
+        {
+          "id": 151852,
+          "token": "[PAD151852]",
+          "type": 5
+        },
+        {
+          "id": 151853,
+          "token": "[PAD151853]",
+          "type": 5
+        },
+        {
+          "id": 151854,
+          "token": "[PAD151854]",
+          "type": 5
+        },
+        {
+          "id": 151855,
+          "token": "[PAD151855]",
+          "type": 5
+        },
+        {
+          "id": 151856,
+          "token": "[PAD151856]",
+          "type": 5
+        },
+        {
+          "id": 151857,
+          "token": "[PAD151857]",
+          "type": 5
+        },
+        {
+          "id": 151858,
+          "token": "[PAD151858]",
+          "type": 5
+        },
+        {
+          "id": 151859,
+          "token": "[PAD151859]",
+          "type": 5
+        },
+        {
+          "id": 151860,
+          "token": "[PAD151860]",
+          "type": 5
+        },
+        {
+          "id": 151861,
+          "token": "[PAD151861]",
+          "type": 5
+        },
+        {
+          "id": 151862,
+          "token": "[PAD151862]",
+          "type": 5
+        },
+        {
+          "id": 151863,
+          "token": "[PAD151863]",
+          "type": 5
+        },
+        {
+          "id": 151864,
+          "token": "[PAD151864]",
+          "type": 5
+        },
+        {
+          "id": 151865,
+          "token": "[PAD151865]",
+          "type": 5
+        },
+        {
+          "id": 151866,
+          "token": "[PAD151866]",
+          "type": 5
+        },
+        {
+          "id": 151867,
+          "token": "[PAD151867]",
+          "type": 5
+        },
+        {
+          "id": 151868,
+          "token": "[PAD151868]",
+          "type": 5
+        },
+        {
+          "id": 151869,
+          "token": "[PAD151869]",
+          "type": 5
+        },
+        {
+          "id": 151870,
+          "token": "[PAD151870]",
+          "type": 5
+        },
+        {
+          "id": 151871,
+          "token": "[PAD151871]",
+          "type": 5
+        },
+        {
+          "id": 151872,
+          "token": "[PAD151872]",
+          "type": 5
+        },
+        {
+          "id": 151873,
+          "token": "[PAD151873]",
+          "type": 5
+        },
+        {
+          "id": 151874,
+          "token": "[PAD151874]",
+          "type": 5
+        },
+        {
+          "id": 151875,
+          "token": "[PAD151875]",
+          "type": 5
+        },
+        {
+          "id": 151876,
+          "token": "[PAD151876]",
+          "type": 5
+        },
+        {
+          "id": 151877,
+          "token": "[PAD151877]",
+          "type": 5
+        },
+        {
+          "id": 151878,
+          "token": "[PAD151878]",
+          "type": 5
+        },
+        {
+          "id": 151879,
+          "token": "[PAD151879]",
+          "type": 5
+        },
+        {
+          "id": 151880,
+          "token": "[PAD151880]",
+          "type": 5
+        },
+        {
+          "id": 151881,
+          "token": "[PAD151881]",
+          "type": 5
+        },
+        {
+          "id": 151882,
+          "token": "[PAD151882]",
+          "type": 5
+        },
+        {
+          "id": 151883,
+          "token": "[PAD151883]",
+          "type": 5
+        },
+        {
+          "id": 151884,
+          "token": "[PAD151884]",
+          "type": 5
+        },
+        {
+          "id": 151885,
+          "token": "[PAD151885]",
+          "type": 5
+        },
+        {
+          "id": 151886,
+          "token": "[PAD151886]",
+          "type": 5
+        },
+        {
+          "id": 151887,
+          "token": "[PAD151887]",
+          "type": 5
+        },
+        {
+          "id": 151888,
+          "token": "[PAD151888]",
+          "type": 5
+        },
+        {
+          "id": 151889,
+          "token": "[PAD151889]",
+          "type": 5
+        },
+        {
+          "id": 151890,
+          "token": "[PAD151890]",
+          "type": 5
+        },
+        {
+          "id": 151891,
+          "token": "[PAD151891]",
+          "type": 5
+        },
+        {
+          "id": 151892,
+          "token": "[PAD151892]",
+          "type": 5
+        },
+        {
+          "id": 151893,
+          "token": "[PAD151893]",
+          "type": 5
+        },
+        {
+          "id": 151894,
+          "token": "[PAD151894]",
+          "type": 5
+        },
+        {
+          "id": 151895,
+          "token": "[PAD151895]",
+          "type": 5
+        },
+        {
+          "id": 151896,
+          "token": "[PAD151896]",
+          "type": 5
+        },
+        {
+          "id": 151897,
+          "token": "[PAD151897]",
+          "type": 5
+        },
+        {
+          "id": 151898,
+          "token": "[PAD151898]",
+          "type": 5
+        },
+        {
+          "id": 151899,
+          "token": "[PAD151899]",
+          "type": 5
+        },
+        {
+          "id": 151900,
+          "token": "[PAD151900]",
+          "type": 5
+        },
+        {
+          "id": 151901,
+          "token": "[PAD151901]",
+          "type": 5
+        },
+        {
+          "id": 151902,
+          "token": "[PAD151902]",
+          "type": 5
+        },
+        {
+          "id": 151903,
+          "token": "[PAD151903]",
+          "type": 5
+        },
+        {
+          "id": 151904,
+          "token": "[PAD151904]",
+          "type": 5
+        },
+        {
+          "id": 151905,
+          "token": "[PAD151905]",
+          "type": 5
+        },
+        {
+          "id": 151906,
+          "token": "[PAD151906]",
+          "type": 5
+        },
+        {
+          "id": 151907,
+          "token": "[PAD151907]",
+          "type": 5
+        },
+        {
+          "id": 151908,
+          "token": "[PAD151908]",
+          "type": 5
+        },
+        {
+          "id": 151909,
+          "token": "[PAD151909]",
+          "type": 5
+        },
+        {
+          "id": 151910,
+          "token": "[PAD151910]",
+          "type": 5
+        },
+        {
+          "id": 151911,
+          "token": "[PAD151911]",
+          "type": 5
+        },
+        {
+          "id": 151912,
+          "token": "[PAD151912]",
+          "type": 5
+        },
+        {
+          "id": 151913,
+          "token": "[PAD151913]",
+          "type": 5
+        },
+        {
+          "id": 151914,
+          "token": "[PAD151914]",
+          "type": 5
+        },
+        {
+          "id": 151915,
+          "token": "[PAD151915]",
+          "type": 5
+        },
+        {
+          "id": 151916,
+          "token": "[PAD151916]",
+          "type": 5
+        },
+        {
+          "id": 151917,
+          "token": "[PAD151917]",
+          "type": 5
+        },
+        {
+          "id": 151918,
+          "token": "[PAD151918]",
+          "type": 5
+        },
+        {
+          "id": 151919,
+          "token": "[PAD151919]",
+          "type": 5
+        },
+        {
+          "id": 151920,
+          "token": "[PAD151920]",
+          "type": 5
+        },
+        {
+          "id": 151921,
+          "token": "[PAD151921]",
+          "type": 5
+        },
+        {
+          "id": 151922,
+          "token": "[PAD151922]",
+          "type": 5
+        },
+        {
+          "id": 151923,
+          "token": "[PAD151923]",
+          "type": 5
+        },
+        {
+          "id": 151924,
+          "token": "[PAD151924]",
+          "type": 5
+        },
+        {
+          "id": 151925,
+          "token": "[PAD151925]",
+          "type": 5
+        },
+        {
+          "id": 151926,
+          "token": "[PAD151926]",
+          "type": 5
+        },
+        {
+          "id": 151927,
+          "token": "[PAD151927]",
+          "type": 5
+        },
+        {
+          "id": 151928,
+          "token": "[PAD151928]",
+          "type": 5
+        },
+        {
+          "id": 151929,
+          "token": "[PAD151929]",
+          "type": 5
+        },
+        {
+          "id": 151930,
+          "token": "[PAD151930]",
+          "type": 5
+        },
+        {
+          "id": 151931,
+          "token": "[PAD151931]",
+          "type": 5
+        },
+        {
+          "id": 151932,
+          "token": "[PAD151932]",
+          "type": 5
+        },
+        {
+          "id": 151933,
+          "token": "[PAD151933]",
+          "type": 5
+        },
+        {
+          "id": 151934,
+          "token": "[PAD151934]",
+          "type": 5
+        },
+        {
+          "id": 151935,
+          "token": "[PAD151935]",
+          "type": 5
+        }
+      ],
+      "pre_tokenizer": {
+        "type": "Sequence",
+        "pretokenizers": [
+          {
+            "type": "Split",
+            "pattern": {
+              "Regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+"
+            },
+            "behavior": "Isolated",
+            "invert": false
+          },
+          {
+            "type": "ByteLevel",
+            "add_prefix_space": false,
+            "trim_offsets": false,
+            "use_regex": false
+          }
+        ]
+      },
+      "post_processor": {
+        "type": "ByteLevel",
+        "add_prefix_space": false,
+        "trim_offsets": false,
+        "use_regex": false
+      },
+      "decoder": {
+        "type": "ByteLevel",
+        "add_prefix_space": false,
+        "trim_offsets": false,
+        "use_regex": false
+      },
+      "added_tokens": [
+        {
+          "id": 151643,
+          "content": "<|endoftext|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151644,
+          "content": "<|im_start|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151645,
+          "content": "<|im_end|>",
+          "single_word": false,
+          "lstrip": false,
+          "rstrip": false,
+          "normalized": false,
+          "special": true
+        },
+        {
+          "id": 151646,
+          "content": "<|object_ref_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151647,
+          "content": "<|object_ref_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151648,
+          "content": "<|box_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151649,
+          "content": "<|box_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151650,
+          "content": "<|quad_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151651,
+          "content": "<|quad_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151652,
+          "content": "<|vision_start|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151653,
+          "content": "<|vision_end|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151654,
+          "content": "<|vision_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151655,
+          "content": "<|image_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151656,
+          "content": "<|video_pad|>",
+          "normalized": false,
+          "lstrip": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": true
+        },
+        {
+          "id": 151657,
+          "content": "<tool_call>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151658,
+          "content": "</tool_call>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151659,
+          "content": "<|fim_prefix|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151660,
+          "content": "<|fim_middle|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151661,
+          "content": "<|fim_suffix|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151662,
+          "content": "<|fim_pad|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151663,
+          "content": "<|repo_name|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        },
+        {
+          "id": 151664,
+          "content": "<|file_sep|>",
+          "lstrip": false,
+          "normalized": false,
+          "rstrip": false,
+          "single_word": false,
+          "special": false
+        }
+      ],
+      "special_ids": {
+        "gguf_bos_metadata": 151643,
+        "eos": 151645,
+        "pad": 151643,
+        "add_bos": false,
+        "add_eos": false,
+        "official_bos_text": null
+      },
+      "official_chat_template_sha256": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+      "gguf_chat_template_sha256": "71672240b1a3b068067b6a332bc38d3fc05aaade9d41b4b27d7510ff4335504b",
+      "fixtures": {
+        "english": {
+          "text": "The CPU executes vector instructions. What does it read?",
+          "ids": [
+            785,
+            13940,
+            51435,
+            4621,
+            11221,
+            13,
+            3555,
+            1558,
+            432,
+            1349,
+            30
+          ]
+        },
+        "code": {
+          "text": "def square(x: int) -> int:\n    return x * x",
+          "ids": [
+            750,
+            9334,
+            2075,
+            25,
+            526,
+            8,
+            1464,
+            526,
+            510,
+            262,
+            470,
+            856,
+            353,
+            856
+          ]
+        },
+        "json": {
+          "text": "{\"city\":\"Pune\",\"ok\":true,\"score\":1.25,\"ids\":[1,2]}",
+          "ids": [
+            4913,
+            8926,
+            3252,
+            47,
+            2886,
+            2198,
+            562,
+            788,
+            1866,
+            1335,
+            12338,
+            788,
+            16,
+            13,
+            17,
+            20,
+            1335,
+            3365,
+            8899,
+            16,
+            11,
+            17,
+            13989
+          ]
+        },
+        "multilingual": {
+          "text": "こんにちは世界。 नमस्ते दुनिया! مرحبا بالعالم 🌍 café é",
+          "ids": [
+            89015,
+            99489,
+            1773,
+            14925,
+            101,
+            87244,
+            78368,
+            30484,
+            97,
+            34370,
+            14925,
+            99,
+            72653,
+            60096,
+            42311,
+            107,
+            23868,
+            0,
+            23364,
+            126860,
+            124671,
+            124476,
+            129634,
+            11162,
+            234,
+            235,
+            51950,
+            3958
+          ]
+        },
+        "whitespace": {
+          "text": "   start\t\t\r\n\nend   ",
+          "ids": [
+            256,
+            1191,
+            298,
+            80823,
+            408,
+            256,
+            4102
+          ]
+        },
+        "special": {
+          "text": "<|endoftext|><|im_start|>user\nhello<|im_end|>",
+          "ids": [
+            151643,
+            151644,
+            872,
+            198,
+            14990,
+            151645
+          ]
+        },
+        "added_special": {
+          "text": "<|object_ref_start|>hi<|object_ref_end|><|vision_pad|>",
+          "ids": [
+            151646,
+            6023,
+            151647,
+            151654
+          ]
+        },
+        "chat_generation_false": {
+          "text": "<|im_start|>system\nYou explain systems.<|im_end|>\n<|im_start|>user\nWhat is a page fault?<|im_end|>\n<|im_start|>assistant\nAn access needs the kernel's help.<|im_end|>\n<|im_start|>user\nGive an example in 日本語.<|im_end|>\n",
+          "ids": [
+            151644,
+            8948,
+            198,
+            2610,
+            10339,
+            5942,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            3838,
+            374,
+            264,
+            2150,
+            14527,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            2082,
+            2615,
+            3880,
+            279,
+            10001,
+            594,
+            1492,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            35127,
+            458,
+            3110,
+            304,
+            75402,
+            21894,
+            102819,
+            13,
+            151645,
+            198
+          ]
+        },
+        "chat_generation_true": {
+          "text": "<|im_start|>system\nYou explain systems.<|im_end|>\n<|im_start|>user\nWhat is a page fault?<|im_end|>\n<|im_start|>assistant\nAn access needs the kernel's help.<|im_end|>\n<|im_start|>user\nGive an example in 日本語.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            151644,
+            8948,
+            198,
+            2610,
+            10339,
+            5942,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            3838,
+            374,
+            264,
+            2150,
+            14527,
+            30,
+            151645,
+            198,
+            151644,
+            77091,
+            198,
+            2082,
+            2615,
+            3880,
+            279,
+            10001,
+            594,
+            1492,
+            13,
+            151645,
+            198,
+            151644,
+            872,
+            198,
+            35127,
+            458,
+            3110,
+            304,
+            75402,
+            21894,
+            102819,
+            13,
+            151645,
+            198,
+            151644,
+            77091,
+            198
+          ]
+        }
+      }
+    }
+  },
+  "thermal": [
+    {
+      "stage": "draft/tokenizer_model_load",
+      "readings_c": {
+        "TCPU": 87.05,
+        "x86_pkg_temp": 86.0,
+        "Package id 0": 86.0
+      },
+      "trips_c": {
+        "TCPU/passive/trip_point_2_type": 110.05,
+        "TCPU/hot/trip_point_1_type": 110.05,
+        "TCPU/critical/trip_point_0_type": 110.05,
+        "Package id 0/critical": 100.0
+      },
+      "max_c": 87.05,
+      "stop_c": 95.0,
+      "resume_below_c": 85.0
+    },
+    {
+      "stage": "draft/tokenizer_comparison",
+      "readings_c": {
+        "TCPU": 87.05,
+        "x86_pkg_temp": 92.0,
+        "Package id 0": 86.0
+      },
+      "trips_c": {
+        "TCPU/passive/trip_point_2_type": 110.05,
+        "TCPU/hot/trip_point_1_type": 110.05,
+        "TCPU/critical/trip_point_0_type": 110.05,
+        "Package id 0/critical": 100.0
+      },
+      "max_c": 92.0,
+      "stop_c": 95.0,
+      "resume_below_c": 85.0
+    },
+    {
+      "stage": "target/tokenizer_model_load",
+      "readings_c": {
+        "TCPU": 69.05,
+        "x86_pkg_temp": 84.0,
+        "Package id 0": 84.0
+      },
+      "trips_c": {
+        "TCPU/passive/trip_point_2_type": 110.05,
+        "TCPU/hot/trip_point_1_type": 110.05,
+        "TCPU/critical/trip_point_0_type": 110.05,
+        "Package id 0/critical": 100.0
+      },
+      "max_c": 84.0,
+      "stop_c": 95.0,
+      "resume_below_c": 85.0
+    },
+    {
+      "stage": "target/tokenizer_comparison",
+      "readings_c": {
+        "TCPU": 83.05,
+        "x86_pkg_temp": 86.0,
+        "Package id 0": 84.0
+      },
+      "trips_c": {
+        "TCPU/passive/trip_point_2_type": 110.05,
+        "TCPU/hot/trip_point_1_type": 110.05,
+        "TCPU/critical/trip_point_0_type": 110.05,
+        "Package id 0/critical": 100.0
+      },
+      "max_c": 86.0,
+      "stop_c": 95.0,
+      "resume_below_c": 85.0
+    }
+  ]
+}

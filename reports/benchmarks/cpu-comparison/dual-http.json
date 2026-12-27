@@ -1,0 +1,42 @@
+{
+  "profile": "dual",
+  "isolated_network": true,
+  "browser_client": false,
+  "jobs": [],
+  "verdict": "aborted",
+  "health": {
+    "ready": false,
+    "api_version": 1,
+    "error": {
+      "code": "thermal_guard",
+      "message": "Inference stopped at the thermal guard or lost sensor telemetry."
+    }
+  },
+  "startup_observation": {
+    "api_version": 1,
+    "ready": false,
+    "worker_busy": false,
+    "system": {
+      "process": {
+        "rss_bytes": 71925760,
+        "peak_rss_bytes": 969953280,
+        "anonymous_bytes": 47824896,
+        "file_backed_bytes": 24100864,
+        "swap_bytes": 0
+      },
+      "host_available_bytes": 3787862016,
+      "host_swap_pages": {
+        "pswpin": 1327215,
+        "pswpout": 2524059
+      },
+      "package_millicelsius": 99000,
+      "rss_limit_bytes": 2000000000,
+      "service_sampled_peak_millicelsius": 99000,
+      "age_ms": 745.4445119983575,
+      "source": "Linux procfs and thermal sysfs"
+    },
+    "cache": null,
+    "request": null
+  },
+  "error": "RuntimeError"
+}

@@ -1,0 +1,930 @@
+{
+  "model": "draft",
+  "mode": "benchmark",
+  "before": {
+    "process": {
+      "rss_bytes": 52088832,
+      "peak_rss_bytes": 52088832,
+      "anonymous_bytes": 29323264,
+      "file_backed_bytes": 22765568,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2814734336,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5797629952
+    },
+    "system_swap_pages": {
+      "pswpin": 796426,
+      "pswpout": 1673136
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52084736,
+      "Pss": 43240448,
+      "Pss_Anon": 29319168,
+      "Pss_File": 13921280,
+      "Anonymous": 29319168,
+      "Swap": 0
+    },
+    "minor_faults": 11576,
+    "major_faults": 2
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 7.382334704001551,
+  "mapping": {
+    "mapped_bytes": 428730208,
+    "mapped_rss_bytes": 419786752,
+    "parser_owned_upper_bound_bytes": 85248,
+    "model_extra_reservation_bytes": 252032,
+    "tensor_bytes": 422782464
+  },
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 99000,
+      "cooldown_ms": 5553.927687,
+      "thermal_samples": 24,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 199631
+    },
+    "native_integrity": {
+      "peak_millicelsius": 93000,
+      "cooldown_ms": 6080.1537020000005,
+      "thermal_samples": 177,
+      "thermal_pauses": 10,
+      "host_swapout_pages": 86046
+    }
+  },
+  "runs": [
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.3443543759931345,
+          "cooldown_seconds": 1.263451674,
+          "output_head_ms": 12.605222999999999,
+          "attention_ms": 9.078972999999976,
+          "ffn_ms": 28.317692999999963
+        },
+        {
+          "wall_seconds": 0.5694316269946285,
+          "cooldown_seconds": 0.505645066,
+          "output_head_ms": 12.295581999999996,
+          "attention_ms": 8.812275999999997,
+          "ffn_ms": 21.110501999999997
+        },
+        {
+          "wall_seconds": 1.333669326006202,
+          "cooldown_seconds": 1.267198781,
+          "output_head_ms": 12.444417000000016,
+          "attention_ms": 10.522073000000006,
+          "ffn_ms": 22.77596699999995
+        },
+        {
+          "wall_seconds": 0.049134290995425545,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.905868999999996,
+          "attention_ms": 8.943775000000016,
+          "ffn_ms": 15.531237999999973
+        },
+        {
+          "wall_seconds": 0.313023125010659,
+          "cooldown_seconds": 0.2536989130000002,
+          "output_head_ms": 13.069256999999979,
+          "attention_ms": 7.773747999999998,
+          "ffn_ms": 20.920854000000077
+        }
+      ],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 576155648,
+        "peak_rss_bytes": 576155648,
+        "anonymous_bytes": 130396160,
+        "file_backed_bytes": 445759488,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 810268,
+        "pswpout": 1887516
+      },
+      "time_to_first_token_seconds": 2.9206190740078455,
+      "prefill": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 2529.7431370000004,
+        "thermal_samples": 85,
+        "thermal_pauses": 3,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 64.41712899999999,
+        "ffn_ms": 187.0484030000001,
+        "output_ms": 14.947815000000002,
+        "guarded_wall_ms": 2920.363103
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 5819.737571000001,
+        "thermal_samples": 163,
+        "thermal_pauses": 7,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 109.54797399999998,
+        "ffn_ms": 295.70465700000005,
+        "output_ms": 74.26816299999999,
+        "guarded_wall_ms": 6529.013178
+      },
+      "process_after": {
+        "rss_bytes": 583135232,
+        "peak_rss_bytes": 583143424,
+        "anonymous_bytes": 130396160,
+        "file_backed_bytes": 452739072,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 817397,
+        "pswpout": 1887516
+      },
+      "summary": {
+        "ttft_wall_seconds": 2.9206190740078455,
+        "prefill_wall_tps": 3.0815384587794497,
+        "prefill_excluding_cooldown_tps": 23.025208634982736,
+        "decode_wall_tps": 1.3851901445455284,
+        "decode_excluding_cooldown_tps": 15.643659414742437,
+        "decode_median_ms": 569.4316269946285,
+        "decode_p95_ms": 1342.217365995748,
+        "head_median_ms": 12.444417000000016
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.056916673987871036,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.114962000000002,
+          "attention_ms": 6.734669999999966,
+          "ffn_ms": 19.565543000000076
+        },
+        {
+          "wall_seconds": 0.06640145900018979,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.360516999999998,
+          "attention_ms": 11.191940999999986,
+          "ffn_ms": 20.574523999999883
+        },
+        {
+          "wall_seconds": 0.049055504001444206,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.433751999999991,
+          "attention_ms": 6.748153000000016,
+          "ffn_ms": 15.805302999999867
+        },
+        {
+          "wall_seconds": 0.3180313150078291,
+          "cooldown_seconds": 0.25440882599999987,
+          "output_head_ms": 11.95576400000001,
+          "attention_ms": 8.228972999999996,
+          "ffn_ms": 20.585617999999954
+        },
+        {
+          "wall_seconds": 0.06651785600115545,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.594897999999993,
+          "attention_ms": 9.780443000000005,
+          "ffn_ms": 20.275562000000036
+        }
+      ],
+      "kernel": "avx512",
+      "process_before": {
+        "rss_bytes": 583806976,
+        "peak_rss_bytes": 583806976,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453341184,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 817397,
+        "pswpout": 1887516
+      },
+      "time_to_first_token_seconds": 3.5107509900117293,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 3034.667895,
+        "thermal_samples": 95,
+        "thermal_pauses": 3,
+        "host_swapout_pages": 7845,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 81.43694700000002,
+        "ffn_ms": 227.47139200000012,
+        "output_ms": 14.525621000000001,
+        "guarded_wall_ms": 3510.533278
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 3289.076721,
+        "thermal_samples": 156,
+        "thermal_pauses": 4,
+        "host_swapout_pages": 7845,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 124.12112699999999,
+        "ffn_ms": 324.27794199999994,
+        "output_ms": 73.985514,
+        "guarded_wall_ms": 4066.482669
+      },
+      "process_after": {
+        "rss_bytes": 583675904,
+        "peak_rss_bytes": 583675904,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453210112,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 819320,
+        "pswpout": 1895361
+      },
+      "summary": {
+        "ttft_wall_seconds": 3.5107509900117293,
+        "prefill_wall_tps": 2.5635540730759523,
+        "prefill_excluding_cooldown_tps": 18.904262920275016,
+        "decode_wall_tps": 8.97790488769776,
+        "decode_excluding_cooldown_tps": 16.528161663697787,
+        "decode_median_ms": 66.40145900018979,
+        "decode_p95_ms": 267.7286232064943,
+        "head_median_ms": 12.114962000000002
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.055658117998973466,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.566225000000005,
+          "attention_ms": 5.960654000000005,
+          "ffn_ms": 17.378779000000037
+        },
+        {
+          "wall_seconds": 2.366147809996619,
+          "cooldown_seconds": 2.2732865429999998,
+          "output_head_ms": 14.075566999999996,
+          "attention_ms": 19.30573999999998,
+          "ffn_ms": 28.725811999999962
+        },
+        {
+          "wall_seconds": 0.04826996500196401,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.014230000000005,
+          "attention_ms": 6.635029000000017,
+          "ffn_ms": 17.85226399999999
+        },
+        {
+          "wall_seconds": 0.04697122400102671,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.551272000000004,
+          "attention_ms": 6.054844999999972,
+          "ffn_ms": 15.550869000000063
+        },
+        {
+          "wall_seconds": 0.30450295700575225,
+          "cooldown_seconds": 0.25288861799999995,
+          "output_head_ms": 13.309658000000006,
+          "attention_ms": 7.3201939999999865,
+          "ffn_ms": 14.717153000000025
+        }
+      ],
+      "kernel": "avx512",
+      "process_before": {
+        "rss_bytes": 583675904,
+        "peak_rss_bytes": 583675904,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453210112,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 819320,
+        "pswpout": 1895361
+      },
+      "time_to_first_token_seconds": 2.8495021339913364,
+      "prefill": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 2529.132472,
+        "thermal_samples": 71,
+        "thermal_pauses": 3,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 50.45793599999997,
+        "ffn_ms": 158.39055300000015,
+        "output_ms": 10.883449,
+        "guarded_wall_ms": 2849.32865
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 5055.307632999999,
+        "thermal_samples": 139,
+        "thermal_pauses": 5,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 95.73439799999993,
+        "ffn_ms": 252.61543000000023,
+        "output_ms": 70.40040100000002,
+        "guarded_wall_ms": 5669.732456
+      },
+      "process_after": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 820703,
+        "pswpout": 1895361
+      },
+      "summary": {
+        "ttft_wall_seconds": 2.8495021339913364,
+        "prefill_wall_tps": 3.1584464853141125,
+        "prefill_excluding_cooldown_tps": 28.092547665276033,
+        "decode_wall_tps": 1.7720755857095298,
+        "decode_excluding_cooldown_tps": 16.927639348730374,
+        "decode_median_ms": 55.65811799897347,
+        "decode_p95_ms": 1953.818839398445,
+        "head_median_ms": 13.309658000000006
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.31138578499667346,
+          "cooldown_seconds": 0.2543184660000002,
+          "output_head_ms": 8.617923999999999,
+          "attention_ms": 7.638782000000013,
+          "ffn_ms": 20.222067000000038
+        },
+        {
+          "wall_seconds": 0.04196939500980079,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.349056000000001,
+          "attention_ms": 4.2053570000000065,
+          "ffn_ms": 13.229843999999986
+        },
+        {
+          "wall_seconds": 0.3162443949986482,
+          "cooldown_seconds": 0.25414168299999984,
+          "output_head_ms": 9.609045999999996,
+          "attention_ms": 10.970804999999999,
+          "ffn_ms": 21.110359000000102
+        },
+        {
+          "wall_seconds": 0.04410386100062169,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.661894999999994,
+          "attention_ms": 5.137149000000008,
+          "ffn_ms": 13.81822100000008
+        },
+        {
+          "wall_seconds": 0.29383419899386354,
+          "cooldown_seconds": 0.25317244500000013,
+          "output_head_ms": 10.397052000000002,
+          "attention_ms": 5.396544999999989,
+          "ffn_ms": 12.899361000000027
+        }
+      ],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 820703,
+        "pswpout": 1895361
+      },
+      "time_to_first_token_seconds": 2.576991132009425,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 2276.663924,
+        "thermal_samples": 67,
+        "thermal_pauses": 3,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 44.59137800000001,
+        "ffn_ms": 153.1521480000001,
+        "output_ms": 9.380191,
+        "guarded_wall_ms": 2576.798087
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 3038.296518,
+        "thermal_samples": 122,
+        "thermal_pauses": 6,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 77.94001600000003,
+        "ffn_ms": 234.43200000000033,
+        "output_ms": 59.01516399999999,
+        "guarded_wall_ms": 3583.415089
+      },
+      "process_after": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 822357,
+        "pswpout": 1895361
+      },
+      "summary": {
+        "ttft_wall_seconds": 2.576991132009425,
+        "prefill_wall_tps": 3.492445079926291,
+        "prefill_excluding_cooldown_tps": 29.967314848535324,
+        "decode_wall_tps": 4.962593779439263,
+        "decode_excluding_cooldown_tps": 20.333052058123446,
+        "decode_median_ms": 293.83419899386354,
+        "decode_p95_ms": 315.27267299825326,
+        "head_median_ms": 9.661894999999994
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.30815240400261246,
+          "cooldown_seconds": 0.25439264100000003,
+          "output_head_ms": 12.649349000000003,
+          "attention_ms": 6.515253999999985,
+          "ffn_ms": 16.105719000000022
+        },
+        {
+          "wall_seconds": 0.03849014500156045,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.583601999999999,
+          "attention_ms": 4.488926000000021,
+          "ffn_ms": 13.573120999999958
+        },
+        {
+          "wall_seconds": 0.30287130799843,
+          "cooldown_seconds": 0.25626146000000005,
+          "output_head_ms": 8.501403,
+          "attention_ms": 7.147623000000003,
+          "ffn_ms": 16.895736999999997
+        },
+        {
+          "wall_seconds": 0.037015304013038985,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.607780000000005,
+          "attention_ms": 4.548869000000025,
+          "ffn_ms": 12.564168999999964
+        },
+        {
+          "wall_seconds": 0.30431459000101313,
+          "cooldown_seconds": 0.25391054499999993,
+          "output_head_ms": 8.807807000000004,
+          "attention_ms": 7.113890000000012,
+          "ffn_ms": 16.423392999999976
+        }
+      ],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 822357,
+        "pswpout": 1895361
+      },
+      "time_to_first_token_seconds": 1.0413882230059244,
+      "prefill": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 763.095928,
+        "thermal_samples": 57,
+        "thermal_pauses": 3,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 43.273823000000014,
+        "ffn_ms": 141.72204100000005,
+        "output_ms": 10.355216,
+        "guarded_wall_ms": 1041.171187
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 1527.660574,
+        "thermal_samples": 108,
+        "thermal_pauses": 6,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 73.08838500000006,
+        "ffn_ms": 217.28417999999996,
+        "output_ms": 57.50515700000001,
+        "guarded_wall_ms": 2031.053182
+      },
+      "process_after": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 822492,
+        "pswpout": 1895361
+      },
+      "summary": {
+        "ttft_wall_seconds": 1.0413882230059244,
+        "prefill_wall_tps": 8.64231014061391,
+        "prefill_excluding_cooldown_tps": 32.34009766532847,
+        "decode_wall_tps": 5.046204303019271,
+        "decode_excluding_cooldown_tps": 22.096604985387316,
+        "decode_median_ms": 302.87130799843,
+        "decode_p95_ms": 307.3848412022926,
+        "head_median_ms": 8.607780000000005
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        9707,
+        0,
+        2585,
+        646,
+        358,
+        1492
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.045970543011208065,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.888463999999999,
+          "attention_ms": 5.140782000000009,
+          "ffn_ms": 14.02052900000001
+        },
+        {
+          "wall_seconds": 0.06400462699821219,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.943694,
+          "attention_ms": 8.431209999999993,
+          "ffn_ms": 19.097611
+        },
+        {
+          "wall_seconds": 0.31576149798638653,
+          "cooldown_seconds": 0.254903851,
+          "output_head_ms": 12.126546000000012,
+          "attention_ms": 7.2131709999999885,
+          "ffn_ms": 19.640204000000097
+        },
+        {
+          "wall_seconds": 0.05577468499541283,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.116977999999996,
+          "attention_ms": 6.977935000000016,
+          "ffn_ms": 18.065364999999986
+        },
+        {
+          "wall_seconds": 0.05408941399946343,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.187858000000034,
+          "attention_ms": 6.379289999999983,
+          "ffn_ms": 18.15237300000001
+        }
+      ],
+      "kernel": "avx512",
+      "process_before": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 822492,
+        "pswpout": 1895361
+      },
+      "time_to_first_token_seconds": 1.542445247003343,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 1270.031324,
+        "thermal_samples": 59,
+        "thermal_pauses": 4,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 9,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 9,
+        "output_calls": 1,
+        "attention_ms": 40.772042999999975,
+        "ffn_ms": 131.2883,
+        "output_ms": 13.036059000000002,
+        "guarded_wall_ms": 1542.213546
+      },
+      "stop": "limit",
+      "text": "Hello! How can I help",
+      "session": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 1524.935175,
+        "thermal_samples": 118,
+        "thermal_pauses": 5,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 14,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 14,
+        "output_calls": 6,
+        "attention_ms": 74.91443099999996,
+        "ffn_ms": 220.2643820000001,
+        "output_ms": 73.29959900000004,
+        "guarded_wall_ms": 2076.8511080000003
+      },
+      "process_after": {
+        "rss_bytes": 583544832,
+        "peak_rss_bytes": 583598080,
+        "anonymous_bytes": 130465792,
+        "file_backed_bytes": 453079040,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 822969,
+        "pswpout": 1895361
+      },
+      "summary": {
+        "ttft_wall_seconds": 1.542445247003343,
+        "prefill_wall_tps": 5.834891071488707,
+        "prefill_excluding_cooldown_tps": 33.0379589294691,
+        "decode_wall_tps": 9.335311500939238,
+        "decode_excluding_cooldown_tps": 17.812807035492906,
+        "decode_median_ms": 55.77468499541283,
+        "decode_p95_ms": 265.4101237887516,
+        "head_median_ms": 12.126546000000012
+      }
+    }
+  ],
+  "after": {
+    "process": {
+      "rss_bytes": 157040640,
+      "peak_rss_bytes": 583598080,
+      "anonymous_bytes": 130465792,
+      "file_backed_bytes": 26574848,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3178541056,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5006446592
+    },
+    "system_swap_pages": {
+      "pswpin": 822970,
+      "pswpout": 1895361
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 157040640,
+      "Pss": 147872768,
+      "Pss_Anon": 130465792,
+      "Pss_File": 17406976,
+      "Anonymous": 130465792,
+      "Swap": 0
+    },
+    "minor_faults": 44661,
+    "major_faults": 234
+  },
+  "guard": {
+    "peak_millicelsius": 90000,
+    "cooldown_ms": 254.462265,
+    "thermal_samples": 7,
+    "thermal_pauses": 1,
+    "host_swapout_pages": 222225
+  }
+}

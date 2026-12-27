@@ -1,0 +1,438 @@
+{
+  "start": {
+    "package_millicelsius": 73000,
+    "host_available_bytes": 3027337216,
+    "host_swap_pages": {
+      "pswpin": 1310866,
+      "pswpout": 2242817
+    }
+  },
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "samples": [
+    {
+      "package_millicelsius": 72000,
+      "host_available_bytes": 3026870272,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 876544,
+        "VmRSS": 876544,
+        "RssAnon": 94208,
+        "RssFile": 782336,
+        "VmSwap": 0
+      },
+      "wall_ms": 2.844025002559647
+    },
+    {
+      "package_millicelsius": 69050,
+      "host_available_bytes": 3023495168,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 10088448,
+        "VmRSS": 10088448,
+        "RssAnon": 4104192,
+        "RssFile": 5984256,
+        "VmSwap": 0
+      },
+      "wall_ms": 57.707474999915576
+    },
+    {
+      "package_millicelsius": 93000,
+      "host_available_bytes": 3003478016,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 26435584,
+        "VmRSS": 26435584,
+        "RssAnon": 20230144,
+        "RssFile": 6205440,
+        "VmSwap": 0
+      },
+      "wall_ms": 110.64005500156782
+    },
+    {
+      "package_millicelsius": 81000,
+      "host_available_bytes": 2979733504,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 47177728,
+        "VmRSS": 47177728,
+        "RssAnon": 40792064,
+        "RssFile": 6385664,
+        "VmSwap": 0
+      },
+      "wall_ms": 164.6440850017825
+    },
+    {
+      "package_millicelsius": 80000,
+      "host_available_bytes": 2964623360,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 54181888,
+        "VmRSS": 54181888,
+        "RssAnon": 47472640,
+        "RssFile": 6709248,
+        "VmSwap": 0
+      },
+      "wall_ms": 217.55407599994214
+    },
+    {
+      "package_millicelsius": 87000,
+      "host_available_bytes": 2957262848,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 59129856,
+        "VmRSS": 59129856,
+        "RssAnon": 52420608,
+        "RssFile": 6709248,
+        "VmSwap": 0
+      },
+      "wall_ms": 270.18113400117727
+    },
+    {
+      "package_millicelsius": 70000,
+      "host_available_bytes": 2956369920,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 179847168,
+        "VmRSS": 179847168,
+        "RssAnon": 52678656,
+        "RssFile": 127168512,
+        "VmSwap": 0
+      },
+      "wall_ms": 323.7106760025199
+    },
+    {
+      "package_millicelsius": 74000,
+      "host_available_bytes": 2992312320,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2242965
+      },
+      "process_bytes": {
+        "VmHWM": 251412480,
+        "VmRSS": 251412480,
+        "RssAnon": 52678656,
+        "RssFile": 198733824,
+        "VmSwap": 0
+      },
+      "wall_ms": 377.98812400069437
+    },
+    {
+      "package_millicelsius": 76000,
+      "host_available_bytes": 3012919296,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2243351
+      },
+      "process_bytes": {
+        "VmHWM": 309608448,
+        "VmRSS": 309608448,
+        "RssAnon": 52678656,
+        "RssFile": 256929792,
+        "VmSwap": 0
+      },
+      "wall_ms": 430.6940130009025
+    },
+    {
+      "package_millicelsius": 82000,
+      "host_available_bytes": 3020513280,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2245670
+      },
+      "process_bytes": {
+        "VmHWM": 334839808,
+        "VmRSS": 334839808,
+        "RssAnon": 52678656,
+        "RssFile": 282161152,
+        "VmSwap": 0
+      },
+      "wall_ms": 483.4079920001386
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 3027361792,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2248151
+      },
+      "process_bytes": {
+        "VmHWM": 358629376,
+        "VmRSS": 358629376,
+        "RssAnon": 52678656,
+        "RssFile": 305950720,
+        "VmSwap": 0
+      },
+      "wall_ms": 536.1515600015991
+    },
+    {
+      "package_millicelsius": 87000,
+      "host_available_bytes": 3039129600,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2251172
+      },
+      "process_bytes": {
+        "VmHWM": 372785152,
+        "VmRSS": 372785152,
+        "RssAnon": 52678656,
+        "RssFile": 320106496,
+        "VmSwap": 0
+      },
+      "wall_ms": 588.8050720022875
+    },
+    {
+      "package_millicelsius": 89000,
+      "host_available_bytes": 3043790848,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2254113
+      },
+      "process_bytes": {
+        "VmHWM": 387428352,
+        "VmRSS": 387428352,
+        "RssAnon": 52678656,
+        "RssFile": 334749696,
+        "VmSwap": 0
+      },
+      "wall_ms": 641.4671540005656
+    },
+    {
+      "package_millicelsius": 88000,
+      "host_available_bytes": 3057283072,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2257098
+      },
+      "process_bytes": {
+        "VmHWM": 406302720,
+        "VmRSS": 406302720,
+        "RssAnon": 52678656,
+        "RssFile": 353624064,
+        "VmSwap": 0
+      },
+      "wall_ms": 694.980486001441
+    },
+    {
+      "package_millicelsius": 86000,
+      "host_available_bytes": 3080261632,
+      "host_swap_pages": {
+        "pswpin": 1310867,
+        "pswpout": 2262109
+      },
+      "process_bytes": {
+        "VmHWM": 430403584,
+        "VmRSS": 430403584,
+        "RssAnon": 52678656,
+        "RssFile": 377724928,
+        "VmSwap": 0
+      },
+      "wall_ms": 747.9073960021196
+    },
+    {
+      "package_millicelsius": 89000,
+      "host_available_bytes": 3086921728,
+      "host_swap_pages": {
+        "pswpin": 1310868,
+        "pswpout": 2264727
+      },
+      "process_bytes": {
+        "VmHWM": 441741312,
+        "VmRSS": 441741312,
+        "RssAnon": 52678656,
+        "RssFile": 389062656,
+        "VmSwap": 0
+      },
+      "wall_ms": 801.2415160010278
+    },
+    {
+      "package_millicelsius": 88000,
+      "host_available_bytes": 3097485312,
+      "host_swap_pages": {
+        "pswpin": 1310868,
+        "pswpout": 2267948
+      },
+      "process_bytes": {
+        "VmHWM": 456421376,
+        "VmRSS": 456421376,
+        "RssAnon": 52678656,
+        "RssFile": 403742720,
+        "VmSwap": 0
+      },
+      "wall_ms": 854.7957980008505
+    },
+    {
+      "package_millicelsius": 89000,
+      "host_available_bytes": 3104882688,
+      "host_swap_pages": {
+        "pswpin": 1310868,
+        "pswpout": 2270744
+      },
+      "process_bytes": {
+        "VmHWM": 478834688,
+        "VmRSS": 478834688,
+        "RssAnon": 52678656,
+        "RssFile": 426156032,
+        "VmSwap": 0
+      },
+      "wall_ms": 907.38890600187
+    },
+    {
+      "package_millicelsius": 82000,
+      "host_available_bytes": 3014594560,
+      "host_swap_pages": {
+        "pswpin": 1310868,
+        "pswpout": 2271875
+      },
+      "process_bytes": {
+        "VmHWM": 580161536,
+        "VmRSS": 580161536,
+        "RssAnon": 146141184,
+        "RssFile": 434020352,
+        "VmSwap": 0
+      },
+      "wall_ms": 960.3424180022557
+    },
+    {
+      "package_millicelsius": 82000,
+      "host_available_bytes": 2894114816,
+      "host_swap_pages": {
+        "pswpin": 1310868,
+        "pswpout": 2271875
+      },
+      "process_bytes": {
+        "VmHWM": 691040256,
+        "VmRSS": 691040256,
+        "RssAnon": 262369280,
+        "RssFile": 428670976,
+        "VmSwap": 0
+      },
+      "wall_ms": 1013.3545120006602
+    },
+    {
+      "package_millicelsius": 83000,
+      "host_available_bytes": 2892169216,
+      "host_swap_pages": {
+        "pswpin": 1310869,
+        "pswpout": 2271875
+      },
+      "process_bytes": {
+        "VmHWM": 693358592,
+        "VmRSS": 693358592,
+        "RssAnon": 263028736,
+        "RssFile": 430329856,
+        "VmSwap": 0
+      },
+      "wall_ms": 1069.6200660022441
+    },
+    {
+      "package_millicelsius": 84000,
+      "host_available_bytes": 2938404864,
+      "host_swap_pages": {
+        "pswpin": 1310869,
+        "pswpout": 2271875
+      },
+      "process_bytes": {
+        "VmHWM": 693080064,
+        "VmRSS": 640512000,
+        "RssAnon": 210153472,
+        "RssFile": 430358528,
+        "VmSwap": 0
+      },
+      "wall_ms": 1122.7571849995002
+    },
+    {
+      "package_millicelsius": 79050,
+      "host_available_bytes": 3093221376,
+      "host_swap_pages": {
+        "pswpin": 1311717,
+        "pswpout": 2271875
+      },
+      "process_bytes": {
+        "VmHWM": 693080064,
+        "VmRSS": 50270208,
+        "RssAnon": 42434560,
+        "RssFile": 7835648,
+        "VmSwap": 0
+      },
+      "wall_ms": 1176.8040540009679
+    }
+  ],
+  "affinity_masks": [
+    "0",
+    "0-3",
+    "1",
+    "2",
+    "3"
+  ],
+  "status": "completed",
+  "reason": null,
+  "returncode": 0,
+  "wall_process_ms": 1227.551496001979,
+  "end": {
+    "package_millicelsius": 85000,
+    "host_available_bytes": 3097804800,
+    "host_swap_pages": {
+      "pswpin": 1312020,
+      "pswpout": 2272346
+    }
+  },
+  "diagnostic": "llama_model_loader: loaded meta data with 26 key-value pairs and 291 tensors from qwen2.5-0.5b-instruct-q4_0.gguf (version GGUF V3 (latest))\nllama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.\nllama_model_loader: - kv   0:                       general.architecture str              = qwen2\nllama_model_loader: - kv   1:                               general.type str              = model\nllama_model_loader: - kv   2:                               general.name str              = qwen2.5-0.5b-instruct\nllama_model_loader: - kv   3:                            general.version str              = v0.1\nllama_model_loader: - kv   4:                           general.finetune str              = qwen2.5-0.5b-instruct\nllama_model_loader: - kv   5:                         general.size_label str              = 630M\nllama_model_loader: - kv   6:                          qwen2.block_count u32              = 24\nllama_model_loader: - kv   7:                       qwen2.context_length u32              = 32768\nllama_model_loader: - kv   8:                     qwen2.embedding_length u32              = 896\nllama_model_loader: - kv   9:                  qwen2.feed_forward_length u32              = 4864\nllama_model_loader: - kv  10:                 qwen2.attention.head_count u32              = 14\nllama_model_loader: - kv  11:              qwen2.attention.head_count_kv u32              = 2\nllama_model_loader: - kv  12:                       qwen2.rope.freq_base f32              = 1000000.000000\nllama_model_loader: - kv  13:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001\nllama_model_loader: - kv  14:                          general.file_type u32              = 2\nllama_model_loader: - kv  15:                       tokenizer.ggml.model str              = gpt2\nllama_model_loader: - kv  16:                         tokenizer.ggml.pre str              = qwen2\nllama_model_loader: - kv  17:                      tokenizer.ggml.tokens arr[str,151936]  = [\"!\", \"\\\"\", \"#\", \"$\", \"%\", \"&\", \"'\", ...\nllama_model_loader: - kv  18:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...\nllama_model_loader: - kv  19:                      tokenizer.ggml.merges arr[str,151387]  = [\"\u0120 \u0120\", \"\u0120\u0120 \u0120\u0120\", \"i n\", \"\u0120 t\",...\nllama_model_loader: - kv  20:                tokenizer.ggml.eos_token_id u32              = 151645\nllama_model_loader: - kv  21:            tokenizer.ggml.padding_token_id u32              = 151643\nllama_model_loader: - kv  22:                tokenizer.ggml.bos_token_id u32              = 151643\nllama_model_loader: - kv  23:               tokenizer.ggml.add_bos_token bool             = false\nllama_model_loader: - kv  24:                    tokenizer.chat_template str              = {%- if tools %}\\n    {{- '<|im_start|>...\nllama_model_loader: - kv  25:               general.quantization_version u32              = 2\nllama_model_loader: - type  f32:  121 tensors\nllama_model_loader: - type q4_0:  169 tensors\nllama_model_loader: - type q8_0:    1 tensors\nprint_info: file format = GGUF V3 (latest)\nprint_info: file type   = Q4_0\nprint_info: file size   = 403.20 MiB (5.37 BPW) \ninit_tokenizer: initializing tokenizer for type 2\nload: 0 unused tokens\nload: control token: 151660 '<|fim_middle|>' is not marked as EOG\nload: control token: 151659 '<|fim_prefix|>' is not marked as EOG\nload: control token: 151653 '<|vision_end|>' is not marked as EOG\nload: control token: 151648 '<|box_start|>' is not marked as EOG\nload: control token: 151646 '<|object_ref_start|>' is not marked as EOG\nload: control token: 151649 '<|box_end|>' is not marked as EOG\nload: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden\nload: control token: 151655 '<|image_pad|>' is not marked as EOG\nload: control token: 151651 '<|quad_end|>' is not marked as EOG\nload: control token: 151647 '<|object_ref_end|>' is not marked as EOG\nload: control token: 151652 '<|vision_start|>' is not marked as EOG\nload: control token: 151654 '<|vision_pad|>' is not marked as EOG\nload: control token: 151656 '<|video_pad|>' is not marked as EOG\nload: control token: 151644 '<|im_start|>' is not marked as EOG\nload: control token: 151661 '<|fim_suffix|>' is not marked as EOG\nload: control token: 151650 '<|quad_start|>' is not marked as EOG\nload: printing all EOG tokens:\nload:   - 128247 ('</s>')\nload:   - 151643 ('<|endoftext|>')\nload:   - 151645 ('<|im_end|>')\nload:   - 151662 ('<|fim_pad|>')\nload:   - 151663 ('<|repo_name|>')\nload:   - 151664 ('<|file_sep|>')\nload: special tokens cache size = 23\nload: token to piece cache size = 0.9310 MB\nprint_info: arch                  = qwen2\nprint_info: vocab_only            = 0\nprint_info: no_alloc              = 0\nprint_info: n_ctx_train           = 32768\nprint_info: n_embd                = 896\nprint_info: n_embd_inp            = 896\nprint_info: n_layer               = 24\nprint_info: n_head                = 14\nprint_info: n_head_kv             = 2\nprint_info: n_rot                 = 64\nprint_info: n_swa                 = 0\nprint_info: is_swa_any            = 0\nprint_info: n_embd_head_k         = 64\nprint_info: n_embd_head_v         = 64\nprint_info: n_gqa                 = 7\nprint_info: n_embd_k_gqa          = 128\nprint_info: n_embd_v_gqa          = 128\nprint_info: f_norm_eps            = 0.0e+00\nprint_info: f_norm_rms_eps        = 1.0e-06\nprint_info: f_clamp_kqv           = 0.0e+00\nprint_info: f_max_alibi_bias      = 0.0e+00\nprint_info: f_logit_scale         = 0.0e+00\nprint_info: f_attn_scale          = 0.0e+00\nprint_info: n_ff                  = 4864\nprint_info: n_expert              = 0\nprint_info: n_expert_used         = 0\nprint_info: n_expert_groups       = 0\nprint_info: n_group_used          = 0\nprint_info: causal attn           = 1\nprint_info: pooling type          = -1\nprint_info: rope type             = 2\nprint_info: rope scaling          = linear\nprint_info: freq_base_train       = 1000000.0\nprint_info: freq_scale_train      = 1\nprint_info: n_ctx_orig_yarn       = 32768\nprint_info: rope_yarn_log_mul     = 0.0000\nprint_info: rope_finetuned        = unknown\nprint_info: model type            = 1B\nprint_info: model params          = 630.17 M\nprint_info: general.name          = qwen2.5-0.5b-instruct\nprint_info: vocab type            = BPE\nprint_info: n_vocab               = 151936\nprint_info: n_merges              = 151387\nprint_info: BOS token             = 151643 '<|endoftext|>'\nprint_info: EOS token             = 151645 '<|im_end|>'\nprint_info: EOT token             = 151645 '<|im_end|>'\nprint_info: PAD token             = 151643 '<|endoftext|>'\nprint_info: LF token              = 198 '\u010a'\nprint_info: FIM PRE token         = 151659 '<|fim_prefix|>'\nprint_info: FIM SUF token         = 151661 '<|fim_suffix|>'\nprint_info: FIM MID token         = 151660 '<|fim_middle|>'\nprint_info: FIM PAD token         = 151662 '<|fim_pad|>'\nprint_info: FIM REP token         = 151663 '<|repo_name|>'\nprint_info: FIM SEP token         = 151664 '<|file_sep|>'\nprint_info: EOG token             = 128247 '</s>'\nprint_info: EOG token             = 151643 '<|endoftext|>'\nprint_info: EOG token             = 151645 '<|im_end|>'\nprint_info: EOG token             = 151662 '<|fim_pad|>'\nprint_info: EOG token             = 151663 '<|repo_name|>'\nprint_info: EOG token             = 151664 '<|file_sep|>'\nprint_info: max token length      = 256\nload_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)\nload_tensors: layer   0 assigned to device CPU, is_swa = 0\nload_tensors: layer   1 assigned to device CPU, is_swa = 0\nload_tensors: layer   2 assigned to device CPU, is_swa = 0\nload_tensors: layer   3 assigned to device CPU, is_swa = 0\nload_tensors: layer   4 assigned to device CPU, is_swa = 0\nload_tensors: layer   5 assigned to device CPU, is_swa = 0\nload_tensors: layer   6 assigned to device CPU, is_swa = 0\nload_tensors: layer   7 assigned to device CPU, is_swa = 0\nload_tensors: layer   8 assigned to device CPU, is_swa = 0\nload_tensors: layer   9 assigned to device CPU, is_swa = 0\nload_tensors: layer  10 assigned to device CPU, is_swa = 0\nload_tensors: layer  11 assigned to device CPU, is_swa = 0\nload_tensors: layer  12 assigned to device CPU, is_swa = 0\nload_tensors: layer  13 assigned to device CPU, is_swa = 0\nload_tensors: layer  14 assigned to device CPU, is_swa = 0\nload_tensors: layer  15 assigned to device CPU, is_swa = 0\nload_tensors: layer  16 assigned to device CPU, is_swa = 0\nload_tensors: layer  17 assigned to device CPU, is_swa = 0\nload_tensors: layer  18 assigned to device CPU, is_swa = 0\nload_tensors: layer  19 assigned to device CPU, is_swa = 0\nload_tensors: layer  20 assigned to device CPU, is_swa = 0\nload_tensors: layer  21 assigned to device CPU, is_swa = 0\nload_tensors: layer  22 assigned to device CPU, is_swa = 0\nload_tensors: layer  23 assigned to device CPU, is_swa = 0\nload_tensors: layer  24 assigned to device CPU, is_swa = 0\ncreate_tensor: loading tensor token_embd.weight\ncreate_tensor: loading tensor output_norm.weight\ncreate_tensor: loading tensor output.weight\ncreate_tensor: loading tensor blk.0.attn_norm.weight\ncreate_tensor: loading tensor blk.0.attn_q.weight\ncreate_tensor: loading tensor blk.0.attn_k.weight\ncreate_tensor: loading tensor blk.0.attn_v.weight\ncreate_tensor: loading tensor blk.0.attn_output.weight\ncreate_tensor: loading tensor blk.0.attn_q.bias\ncreate_tensor: loading tensor blk.0.attn_k.bias\ncreate_tensor: loading tensor blk.0.attn_v.bias\ncreate_tensor: loading tensor blk.0.ffn_norm.weight\ncreate_tensor: loading tensor blk.0.ffn_gate.weight\ncreate_tensor: loading tensor blk.0.ffn_down.weight\ncreate_tensor: loading tensor blk.0.ffn_up.weight\ncreate_tensor: loading tensor blk.1.attn_norm.weight\ncreate_tensor: loading tensor blk.1.attn_q.weight\ncreate_tensor: loading tensor blk.1.attn_k.weight\ncreate_tensor: loading tensor blk.1.attn_v.weight\ncreate_tensor: loading tensor blk.1.attn_output.weight\ncreate_tensor: loading tensor blk.1.attn_q.bias\ncreate_tensor: loading tensor blk.1.attn_k.bias\ncreate_tensor: loading tensor blk.1.attn_v.bias\ncreate_tensor: loading tensor blk.1.ffn_norm.weight\ncreate_tensor: loading tensor blk.1.ffn_gate.weight\ncreate_tensor: loading tensor blk.1.ffn_down.weight\ncreate_tensor: loading tensor blk.1.ffn_up.weight\ncreate_tensor: loading tensor blk.2.attn_norm.weight\ncreate_tensor: loading tensor blk.2.attn_q.weight\ncreate_tensor: loading tensor blk.2.attn_k.weight\ncreate_tensor: loading tensor blk.2.attn_v.weight\ncreate_tensor: loading tensor blk.2.attn_output.weight\ncreate_tensor: loading tensor blk.2.attn_q.bias\ncreate_tensor: loading tensor blk.2.attn_k.bias\ncreate_tensor: loading tensor blk.2.attn_v.bias\ncreate_tensor: loading tensor blk.2.ffn_norm.weight\ncreate_tensor: loading tensor blk.2.ffn_gate.weight\ncreate_tensor: loading tensor blk.2.ffn_down.weight\ncreate_tensor: loading tensor blk.2.ffn_up.weight\ncreate_tensor: loading tensor blk.3.attn_norm.weight\ncreate_tensor: loading tensor blk.3.attn_q.weight\ncreate_tensor: loading tensor blk.3.attn_k.weight\ncreate_tensor: loading tensor blk.3.attn_v.weight\ncreate_tensor: loading tensor blk.3.attn_output.weight\ncreate_tensor: loading tensor blk.3.attn_q.bias\ncreate_tensor: loading tensor blk.3.attn_k.bias\ncreate_tensor: loading tensor blk.3.attn_v.bias\ncreate_tensor: loading tensor blk.3.ffn_norm.weight\ncreate_tensor: loading tensor blk.3.ffn_gate.weight\ncreate_tensor: loading tensor blk.3.ffn_down.weight\ncreate_tensor: loading tensor blk.3.ffn_up.weight\ncreate_tensor: loading tensor blk.4.attn_norm.weight\ncreate_tensor: loading tensor blk.4.attn_q.weight\ncreate_tensor: loading tensor blk.4.attn_k.weight\ncreate_tensor: loading tensor blk.4.attn_v.weight\ncreate_tensor: loading tensor blk.4.attn_output.weight\ncreate_tensor: loading tensor blk.4.attn_q.bias\ncreate_tensor: loading tensor blk.4.attn_k.bias\ncreate_tensor: loading tensor blk.4.attn_v.bias\ncreate_tensor: loading tensor blk.4.ffn_norm.weight\ncreate_tensor: loading tensor blk.4.ffn_gate.weight\ncreate_tensor: loading tensor blk.4.ffn_down.weight\ncreate_tensor: loading tensor blk.4.ffn_up.weight\ncreate_tensor: loading tensor blk.5.attn_norm.weight\ncreate_tensor: loading tensor blk.5.attn_q.weight\ncreate_tensor: loading tensor blk.5.attn_k.weight\ncreate_tensor: loading tensor blk.5.attn_v.weight\ncreate_tensor: loading tensor blk.5.attn_output.weight\ncreate_tensor: loading tensor blk.5.attn_q.bias\ncreate_tensor: loading tensor blk.5.attn_k.bias\ncreate_tensor: loading tensor blk.5.attn_v.bias\ncreate_tensor: loading tensor blk.5.ffn_norm.weight\ncreate_tensor: loading tensor blk.5.ffn_gate.weight\ncreate_tensor: loading tensor blk.5.ffn_down.weight\ncreate_tensor: loading tensor blk.5.ffn_up.weight\ncreate_tensor: loading tensor blk.6.attn_norm.weight\ncreate_tensor: loading tensor blk.6.attn_q.weight\ncreate_tensor: loading tensor blk.6.attn_k.weight\ncreate_tensor: loading tensor blk.6.attn_v.weight\ncreate_tensor: loading tensor blk.6.attn_output.weight\ncreate_tensor: loading tensor blk.6.attn_q.bias\ncreate_tensor: loading tensor blk.6.attn_k.bias\ncreate_tensor: loading tensor blk.6.attn_v.bias\ncreate_tensor: loading tensor blk.6.ffn_norm.weight\ncreate_tensor: loading tensor blk.6.ffn_gate.weight\ncreate_tensor: loading tensor blk.6.ffn_down.weight\ncreate_tensor: loading tensor blk.6.ffn_up.weight\ncreate_tensor: loading tensor blk.7.attn_norm.weight\ncreate_tensor: loading tensor blk.7.attn_q.weight\ncreate_tensor: loading tensor blk.7.attn_k.weight\ncreate_tensor: loading tensor blk.7.attn_v.weight\ncreate_tensor: loading tensor blk.7.attn_output.weight\ncreate_tensor: loading tensor blk.7.attn_q.bias\ncreate_tensor: loading tensor blk.7.attn_k.bias\ncreate_tensor: loading tensor blk.7.attn_v.bias\ncreate_tensor: loading tensor blk.7.ffn_norm.weight\ncreate_tensor: loading tensor blk.7.ffn_gate.weight\ncreate_tensor: loading tensor blk.7.ffn_down.weight\ncreate_tensor: loading tensor blk.7.ffn_up.weight\ncreate_tensor: loading tensor blk.8.attn_norm.weight\ncreate_tensor: loading tensor blk.8.attn_q.weight\ncreate_tensor: loading tensor blk.8.attn_k.weight\ncreate_tensor: loading tensor blk.8.attn_v.weight\ncreate_tensor: loading tensor blk.8.attn_output.weight\ncreate_tensor: loading tensor blk.8.attn_q.bias\ncreate_tensor: loading tensor blk.8.attn_k.bias\ncreate_tensor: loading tensor blk.8.attn_v.bias\ncreate_tensor: loading tensor blk.8.ffn_norm.weight\ncreate_tensor: loading tensor blk.8.ffn_gate.weight\ncreate_tensor: loading tensor blk.8.ffn_down.weight\ncreate_tensor: loading tensor blk.8.ffn_up.weight\ncreate_tensor: loading tensor blk.9.attn_norm.weight\ncreate_tensor: loading tensor blk.9.attn_q.weight\ncreate_tensor: loading tensor blk.9.attn_k.weight\ncreate_tensor: loading tensor blk.9.attn_v.weight\ncreate_tensor: loading tensor blk.9.attn_output.weight\ncreate_tensor: loading tensor blk.9.attn_q.bias\ncreate_tensor: loading tensor blk.9.attn_k.bias\ncreate_tensor: loading tensor blk.9.attn_v.bias\ncreate_tensor: loading tensor blk.9.ffn_norm.weight\ncreate_tensor: loading tensor blk.9.ffn_gate.weight\ncreate_tensor: loading tensor blk.9.ffn_down.weight\ncreate_tensor: loading tensor blk.9.ffn_up.weight\ncreate_tensor: loading tensor blk.10.attn_norm.weight\ncreate_tensor: loading tensor blk.10.attn_q.weight\ncreate_tensor: loading tensor blk.10.attn_k.weight\ncreate_tensor: loading tensor blk.10.attn_v.weight\ncreate_tensor: loading tensor blk.10.attn_output.weight\ncreate_tensor: loading tensor blk.10.attn_q.bias\ncreate_tensor: loading tensor blk.10.attn_k.bias\ncreate_tensor: loading tensor blk.10.attn_v.bias\ncreate_tensor: loading tensor blk.10.ffn_norm.weight\ncreate_tensor: loading tensor blk.10.ffn_gate.weight\ncreate_tensor: loading tensor blk.10.ffn_down.weight\ncreate_tensor: loading tensor blk.10.ffn_up.weight\ncreate_tensor: loading tensor blk.11.attn_norm.weight\ncreate_tensor: loading",
+  "command": [
+    "llama_fixed_ids",
+    "qwen2.5-0.5b-instruct-q4_0.gguf",
+    "0,1,2,3"
+  ],
+  "engine": "llama",
+  "model": "draft",
+  "expected_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "llama_commit": "b4768955c47f8052710dbbe0cbf816f9e7aca93d",
+  "start_limit_millicelsius": 76000,
+  "watchdog_limit_millicelsius": 94000,
+  "metrics": {
+    "model_load_ms": 949.987,
+    "setup_ms": 7.90791,
+    "prefill_ms": 36.1891,
+    "first_token_ms": 36.3667,
+    "request_ms": 109.155,
+    "context": 1024,
+    "batch": 8,
+    "ubatch": 8,
+    "decode_steps_ms": [
+      27.7743,
+      24.1295,
+      20.884
+    ],
+    "emitted_ids": [
+      15,
+      198,
+      40,
+      2776
+    ]
+  }
+}

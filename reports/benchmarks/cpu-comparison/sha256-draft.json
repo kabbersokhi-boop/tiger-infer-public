@@ -1,0 +1,173 @@
+{
+  "start": {
+    "package_millicelsius": 65050,
+    "host_available_bytes": 3027259392,
+    "host_swap_pages": {
+      "pswpin": 1310862,
+      "pswpout": 2242261
+    }
+  },
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "samples": [
+    {
+      "package_millicelsius": 65050,
+      "host_available_bytes": 3027025920,
+      "host_swap_pages": {
+        "pswpin": 1310862,
+        "pswpout": 2242261
+      },
+      "process_bytes": {
+        "VmHWM": 2154496,
+        "VmRSS": 2154496,
+        "RssAnon": 544768,
+        "RssFile": 1609728,
+        "VmSwap": 0
+      },
+      "wall_ms": 5.8871110013569705
+    },
+    {
+      "package_millicelsius": 77000,
+      "host_available_bytes": 3032576000,
+      "host_swap_pages": {
+        "pswpin": 1310862,
+        "pswpout": 2242261
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 60.650142000667984
+    },
+    {
+      "package_millicelsius": 75000,
+      "host_available_bytes": 3022856192,
+      "host_swap_pages": {
+        "pswpin": 1310864,
+        "pswpout": 2242264
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 113.99569599961978
+    },
+    {
+      "package_millicelsius": 82000,
+      "host_available_bytes": 3002667008,
+      "host_swap_pages": {
+        "pswpin": 1310864,
+        "pswpout": 2242798
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 167.8883210006461
+    },
+    {
+      "package_millicelsius": 86000,
+      "host_available_bytes": 2971832320,
+      "host_swap_pages": {
+        "pswpin": 1310864,
+        "pswpout": 2242814
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 221.3745619992551
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 2947117056,
+      "host_swap_pages": {
+        "pswpin": 1310864,
+        "pswpout": 2242814
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 276.0757639989606
+    },
+    {
+      "package_millicelsius": 83000,
+      "host_available_bytes": 3029200896,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242814
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 329.14893999986816
+    },
+    {
+      "package_millicelsius": 87000,
+      "host_available_bytes": 3037966336,
+      "host_swap_pages": {
+        "pswpin": 1310866,
+        "pswpout": 2242817
+      },
+      "process_bytes": {
+        "VmHWM": 6578176,
+        "VmRSS": 6578176,
+        "RssAnon": 745472,
+        "RssFile": 5832704,
+        "VmSwap": 0
+      },
+      "wall_ms": 382.25339299970074
+    }
+  ],
+  "affinity_masks": [
+    "0-3"
+  ],
+  "status": "completed",
+  "reason": null,
+  "returncode": 0,
+  "wall_process_ms": 435.15883900181507,
+  "end": {
+    "package_millicelsius": 74000,
+    "host_available_bytes": 3039109120,
+    "host_swap_pages": {
+      "pswpin": 1310866,
+      "pswpout": 2242817
+    }
+  },
+  "diagnostic": "",
+  "command": [
+    "sha256sum",
+    "qwen2.5-0.5b-instruct-q4_0.gguf"
+  ],
+  "engine": "hash",
+  "model": "draft",
+  "expected_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "llama_commit": null,
+  "start_limit_millicelsius": 76000,
+  "watchdog_limit_millicelsius": 94000,
+  "observed_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed"
+}

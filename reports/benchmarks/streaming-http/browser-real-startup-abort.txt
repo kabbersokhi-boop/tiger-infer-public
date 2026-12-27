@@ -1,0 +1,8 @@
+Invoked the real Chromium capture harness inside a new user and network
+namespace with the draft profile, eight-token pages, and an 83 C pause.
+The target HTTP run had already ended. Native draft startup returned
+memory_guard and the loopback health endpoint returned HTTP 503.
+The harness exited before launching Chromium or running inference.
+The server shut down through lifespan cleanup. No image was captured.
+The startup redaction exposed the guard class without internal numeric
+details about the triggering guard check.

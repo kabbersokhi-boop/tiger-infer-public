@@ -1,0 +1,364 @@
+{
+  "mode": "compare",
+  "model": "draft",
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "before": {
+    "process": {
+      "rss_bytes": 52523008,
+      "peak_rss_bytes": 52523008,
+      "anonymous_bytes": 29458432,
+      "file_backed_bytes": 23064576,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3074207744,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6467297280
+    },
+    "system_swap_pages": {
+      "pswpin": 1147244,
+      "pswpout": 1980957
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52523008,
+      "Pss": 43617280,
+      "Pss_Anon": 29458432,
+      "Pss_File": 14158848,
+      "Anonymous": 29458432,
+      "Swap": 0
+    },
+    "minor_faults": 11650,
+    "major_faults": 0
+  },
+  "page_cache": "unknown, reused files",
+  "model_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "load_seconds": 0.16106385199236684,
+  "load_guard": {
+    "boundary": {
+      "peak_millicelsius": 95000,
+      "cooldown_ms": 1271.0092530000002,
+      "thermal_samples": 7,
+      "thermal_pauses": 1,
+      "paced_waits": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 82000,
+      "cooldown_ms": 54.45019500000001,
+      "thermal_samples": 23,
+      "thermal_pauses": 0,
+      "paced_waits": 6,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 428730208,
+    "mapped_rss_bytes": 428732416,
+    "parser_owned_upper_bound_bytes": 85248,
+    "model_extra_reservation_bytes": 252032,
+    "tensor_bytes": 422782464
+  },
+  "workloads": [
+    {
+      "policy": "avx2",
+      "prefix": [
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        220,
+        99489,
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        220,
+        99489,
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        220,
+        99489,
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        220,
+        99489,
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        220,
+        99489,
+        151644,
+        872,
+        198,
+        9707,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "ids": [
+        220,
+        99489,
+        151644,
+        872
+      ],
+      "batch": 4,
+      "pairs": [
+        {
+          "serial": {
+            "starting_sensors": {
+              "frequency_khz": {
+                "0": "3797612",
+                "1": "618902",
+                "2": "957704",
+                "3": "3805707"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 79000
+              }
+            },
+            "wall_ms": 745.2487839909736,
+            "excluding_cooldown_ms": 345.7004879909746,
+            "native_delta": {
+              "cooldown_ms": 399.548295999999,
+              "attention_ms": 75.30940499999963,
+              "ffn_ms": 77.84456800000021,
+              "output_ms": 40.48109600000001,
+              "evaluated_tokens": 4,
+              "output_calls": 4,
+              "thermal_pauses": 0,
+              "paced_waits": 38
+            },
+            "session": {
+              "peak_millicelsius": 94000,
+              "cooldown_ms": 9501.637890000007,
+              "thermal_samples": 983,
+              "thermal_pauses": 4,
+              "paced_waits": 439,
+              "host_swapout_pages": 0,
+              "body_kernel": "avx2",
+              "head_kernel": "avx2",
+              "length": 68,
+              "capacity": 1024,
+              "kv_bytes": 12582912,
+              "rope_bytes": 262144,
+              "workspace_bytes": 1300480,
+              "reserved_bytes": 21100544,
+              "evaluated_tokens": 68,
+              "staged_tokens": 0,
+              "computed_stage_tokens": 0,
+              "committed_tokens": 68,
+              "rejected_tokens": 0,
+              "failed_stages": 0,
+              "batch_workspace_bytes": 6823936,
+              "staged_logit_bytes": 4861952,
+              "diagnostic_bytes": 1343488,
+              "staged_kv_bytes": 0,
+              "output_calls": 5,
+              "attention_ms": 864.9543239999999,
+              "ffn_ms": 1399.4422940000004,
+              "output_ms": 52.70704500000001,
+              "guarded_wall_ms": 13531.26618
+            },
+            "ending_sensors": {
+              "frequency_khz": {
+                "0": "2899935",
+                "1": "1902765",
+                "2": "1485065",
+                "3": "1621272"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 77000
+              }
+            }
+          },
+          "batch": {
+            "starting_sensors": {
+              "frequency_khz": {
+                "0": "3800045",
+                "1": "3800000",
+                "2": "3374107",
+                "3": "2696673"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 82000
+              }
+            },
+            "wall_ms": 425.76653401192743,
+            "excluding_cooldown_ms": 198.07548601192502,
+            "native_delta": {
+              "cooldown_ms": 227.6910480000024,
+              "attention_ms": 115.47695899999758,
+              "ffn_ms": 54.88586600000053,
+              "output_ms": 11.337414000000024,
+              "evaluated_tokens": 4,
+              "output_calls": 4,
+              "thermal_pauses": 0,
+              "paced_waits": 21
+            },
+            "session": {
+              "peak_millicelsius": 94000,
+              "cooldown_ms": 9823.94047600001,
+              "thermal_samples": 1054,
+              "thermal_pauses": 4,
+              "paced_waits": 468,
+              "host_swapout_pages": 0,
+              "body_kernel": "avx2",
+              "head_kernel": "avx2",
+              "length": 64,
+              "capacity": 1024,
+              "kv_bytes": 12582912,
+              "rope_bytes": 262144,
+              "workspace_bytes": 1300480,
+              "reserved_bytes": 21100544,
+              "evaluated_tokens": 73,
+              "staged_tokens": 4,
+              "computed_stage_tokens": 4,
+              "committed_tokens": 69,
+              "rejected_tokens": 0,
+              "failed_stages": 0,
+              "batch_workspace_bytes": 6823936,
+              "staged_logit_bytes": 4861952,
+              "diagnostic_bytes": 1343488,
+              "staged_kv_bytes": 49152,
+              "output_calls": 10,
+              "attention_ms": 997.2596259999972,
+              "ffn_ms": 1472.4615180000008,
+              "output_ms": 74.31481800000003,
+              "guarded_wall_ms": 14132.337543
+            },
+            "ending_sensors": {
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "2568415",
+                "2": "3091521",
+                "3": "401159"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 45050,
+                "thermal_zone3/TCPU": 78050,
+                "thermal_zone4/x86_pkg_temp": 80000
+              }
+            }
+          },
+          "logit_errors": {
+            "max_absolute": 0.0046215057373046875,
+            "relative_l2": 0.00020529975662777832,
+            "cosine": 0.9999999789319731,
+            "normalized_max": 0.00019629920503277782
+          },
+          "wall_speedup": 1.7503695674918784,
+          "excluding_cooldown_speedup": 1.7452966793183176
+        }
+      ],
+      "logical_matrix_bytes_per_token": 345920512,
+      "logical_serial_packed_matrix_traffic": 1383682048,
+      "logical_batch_packed_matrix_traffic": 345920512
+    }
+  ],
+  "current_peak_rss": 537079808,
+  "guard": {
+    "peak_millicelsius": 91000,
+    "cooldown_ms": 254.469653,
+    "thermal_samples": 4,
+    "thermal_pauses": 1,
+    "paced_waits": 0,
+    "host_swapout_pages": 0
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 54607872,
+      "peak_rss_bytes": 537079808,
+      "anonymous_bytes": 30490624,
+      "file_backed_bytes": 24117248,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3086893056,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6467649536
+    },
+    "system_swap_pages": {
+      "pswpin": 1147321,
+      "pswpout": 1980957
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 54607872,
+      "Pss": 45455360,
+      "Pss_Anon": 30490624,
+      "Pss_File": 14964736,
+      "Anonymous": 30490624,
+      "Swap": 0
+    },
+    "minor_faults": 31530,
+    "major_faults": 0
+  },
+  "system_swap_delta_pages": {
+    "pswpin": 77,
+    "pswpout": 0
+  }
+}

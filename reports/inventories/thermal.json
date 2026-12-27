@@ -1,0 +1,206 @@
+[
+  {
+    "stage": "draft/inventory",
+    "readings_c": {
+      "TCPU": 79.05,
+      "x86_pkg_temp": 99.0,
+      "Package id 0": 99.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 99.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/inventory/cooldown",
+    "readings_c": {
+      "TCPU": 86.05,
+      "x86_pkg_temp": 83.0,
+      "Package id 0": 82.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 86.05,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/inventory/cooldown",
+    "readings_c": {
+      "TCPU": 79.05,
+      "x86_pkg_temp": 96.0,
+      "Package id 0": 96.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 96.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/inventory/cooldown",
+    "readings_c": {
+      "TCPU": 73.05,
+      "x86_pkg_temp": 68.0,
+      "Package id 0": 68.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 73.05,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/compare_native",
+    "readings_c": {
+      "TCPU": 98.05,
+      "x86_pkg_temp": 97.0,
+      "Package id 0": 96.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 98.05,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/compare_native/cooldown",
+    "readings_c": {
+      "TCPU": 93.05,
+      "x86_pkg_temp": 99.0,
+      "Package id 0": 99.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 99.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/compare_native/cooldown",
+    "readings_c": {
+      "TCPU": 93.05,
+      "x86_pkg_temp": 71.0,
+      "Package id 0": 72.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 93.05,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "draft/compare_native/cooldown",
+    "readings_c": {
+      "TCPU": 68.05,
+      "x86_pkg_temp": 69.0,
+      "Package id 0": 69.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 69.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "target/inventory",
+    "readings_c": {
+      "TCPU": 71.05,
+      "x86_pkg_temp": 73.0,
+      "Package id 0": 69.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 73.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "target/compare_native",
+    "readings_c": {
+      "TCPU": 98.05,
+      "x86_pkg_temp": 95.0,
+      "Package id 0": 96.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 98.05,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "target/compare_native/cooldown",
+    "readings_c": {
+      "TCPU": 81.05,
+      "x86_pkg_temp": 90.0,
+      "Package id 0": 90.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 90.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  },
+  {
+    "stage": "target/compare_native/cooldown",
+    "readings_c": {
+      "TCPU": 68.05,
+      "x86_pkg_temp": 73.0,
+      "Package id 0": 73.0
+    },
+    "trips_c": {
+      "TCPU/passive/trip_point_2_type": 110.05,
+      "TCPU/hot/trip_point_1_type": 110.05,
+      "TCPU/critical/trip_point_0_type": 110.05,
+      "Package id 0/critical": 100.0
+    },
+    "max_c": 73.0,
+    "stop_c": 95.0,
+    "resume_below_c": 85.0
+  }
+]

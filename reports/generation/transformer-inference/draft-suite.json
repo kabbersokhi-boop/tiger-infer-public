@@ -1,0 +1,2051 @@
+{
+  "model": "draft",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 51957760,
+      "peak_rss_bytes": 51957760,
+      "anonymous_bytes": 29294592,
+      "file_backed_bytes": 22663168,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2289774592,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6724116480
+    },
+    "system_swap_pages": {
+      "pswpin": 495080,
+      "pswpout": 1075398
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 51957760,
+      "Pss": 43147264,
+      "Pss_Anon": 29294592,
+      "Pss_File": 13852672,
+      "Anonymous": 29294592,
+      "Swap": 0
+    },
+    "minor_faults": 11533,
+    "major_faults": 55
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.14368828998703975,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 92000,
+      "cooldown_ms": 1260.677749,
+      "thermal_samples": 7,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 88000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 24,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 428730208,
+    "mapped_rss_bytes": 428732416,
+    "parser_owned_upper_bound_bytes": 85248,
+    "model_extra_reservation_bytes": 252032,
+    "tensor_bytes": 422782464
+  },
+  "examples": {
+    "factual": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        5443,
+        825,
+        11652,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        38409,
+        374,
+        264,
+        5810,
+        5344,
+        429,
+        60091,
+        6171,
+        448,
+        3072,
+        6974,
+        1817,
+        1008,
+        13,
+        1084,
+        374,
+        279,
+        5344,
+        429,
+        9982,
+        279,
+        9237,
+        311,
+        279,
+        4910,
+        323,
+        13598,
+        601,
+        389,
+        1039,
+        7541,
+        13,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.0921799859934254,
+          "cooldown_seconds": 1.0145528299999997,
+          "output_head_ms": 12.396937000000001,
+          "attention_ms": 16.991612999999916,
+          "ffn_ms": 22.45118300000013
+        },
+        {
+          "wall_seconds": 0.09172197899897583,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.652927000000009,
+          "attention_ms": 19.526690999999914,
+          "ffn_ms": 25.33930999999984
+        },
+        {
+          "wall_seconds": 0.5852125730016269,
+          "cooldown_seconds": 0.5067265639999996,
+          "output_head_ms": 10.946165999999991,
+          "attention_ms": 18.429009000000008,
+          "ffn_ms": 21.609500999999682
+        },
+        {
+          "wall_seconds": 0.3563229769933969,
+          "cooldown_seconds": 0.2557022649999999,
+          "output_head_ms": 13.512715000000014,
+          "attention_ms": 19.0934289999999,
+          "ffn_ms": 35.208160000000134
+        },
+        {
+          "wall_seconds": 0.09456516000500415,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 16.145554000000004,
+          "attention_ms": 17.81247700000017,
+          "ffn_ms": 23.665226000000075
+        },
+        {
+          "wall_seconds": 0.6009928569983458,
+          "cooldown_seconds": 0.5082629710000001,
+          "output_head_ms": 14.771934999999985,
+          "attention_ms": 15.540323,
+          "ffn_ms": 29.946567999999502
+        },
+        {
+          "wall_seconds": 0.0779031239944743,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.980771000000004,
+          "attention_ms": 14.902854999999931,
+          "ffn_ms": 24.523751000000175
+        },
+        {
+          "wall_seconds": 1.342142972003785,
+          "cooldown_seconds": 1.2626061449999997,
+          "output_head_ms": 12.756186999999997,
+          "attention_ms": 15.769882999999993,
+          "ffn_ms": 23.381585000000086
+        },
+        {
+          "wall_seconds": 0.07545023399870843,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.019366000000005,
+          "attention_ms": 15.393594000000007,
+          "ffn_ms": 22.96837300000027
+        },
+        {
+          "wall_seconds": 0.0775558299937984,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.699893000000003,
+          "attention_ms": 14.84965300000033,
+          "ffn_ms": 22.80991099999983
+        },
+        {
+          "wall_seconds": 0.31162920499627944,
+          "cooldown_seconds": 0.25322140300000046,
+          "output_head_ms": 8.644732000000033,
+          "attention_ms": 14.416840999999863,
+          "ffn_ms": 18.179470999999694
+        },
+        {
+          "wall_seconds": 0.3188808249979047,
+          "cooldown_seconds": 0.25441280700000063,
+          "output_head_ms": 9.581380999999965,
+          "attention_ms": 15.980473000000075,
+          "ffn_ms": 17.6633989999998
+        },
+        {
+          "wall_seconds": 0.053640960992197506,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.701191999999963,
+          "attention_ms": 13.070550999999682,
+          "ffn_ms": 15.401865999999927
+        },
+        {
+          "wall_seconds": 0.33164273799047805,
+          "cooldown_seconds": 0.25444625599999926,
+          "output_head_ms": 16.681731999999982,
+          "attention_ms": 13.308367000000203,
+          "ffn_ms": 21.982069000000365
+        },
+        {
+          "wall_seconds": 0.09115284000290558,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.12168299999999,
+          "attention_ms": 17.61616400000014,
+          "ffn_ms": 25.52118799999971
+        },
+        {
+          "wall_seconds": 0.07913324100081809,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.784170000000017,
+          "attention_ms": 18.588518000000022,
+          "ffn_ms": 19.92449300000021
+        },
+        {
+          "wall_seconds": 1.6006251579965465,
+          "cooldown_seconds": 1.5154644920000009,
+          "output_head_ms": 13.896521000000007,
+          "attention_ms": 20.390484000000242,
+          "ffn_ms": 22.51096000000007
+        },
+        {
+          "wall_seconds": 0.07563133600342553,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.209611999999993,
+          "attention_ms": 16.475198999999975,
+          "ffn_ms": 21.919464000000062
+        },
+        {
+          "wall_seconds": 0.07561925300979055,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.763633999999968,
+          "attention_ms": 16.80542600000001,
+          "ffn_ms": 21.456875999999966
+        },
+        {
+          "wall_seconds": 0.07617126900004223,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.729792999999972,
+          "attention_ms": 17.74473999999975,
+          "ffn_ms": 18.973485999999866
+        },
+        {
+          "wall_seconds": 0.07654010099940933,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.97222499999998,
+          "attention_ms": 20.132910999999922,
+          "ffn_ms": 20.15431700000022
+        },
+        {
+          "wall_seconds": 2.107262951991288,
+          "cooldown_seconds": 2.0176187580000007,
+          "output_head_ms": 12.7604970000001,
+          "attention_ms": 19.046051000000148,
+          "ffn_ms": 27.49713900000006
+        },
+        {
+          "wall_seconds": 0.11380252600065432,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.605082000000039,
+          "attention_ms": 26.77948200000003,
+          "ffn_ms": 29.191595000000234
+        },
+        {
+          "wall_seconds": 0.10990268799650948,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.63399099999998,
+          "attention_ms": 24.743364000000156,
+          "ffn_ms": 28.88985999999977
+        },
+        {
+          "wall_seconds": 0.0917641120031476,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.14195600000005,
+          "attention_ms": 17.992781000000264,
+          "ffn_ms": 22.602601999999933
+        },
+        {
+          "wall_seconds": 0.09990178300358821,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.603459999999927,
+          "attention_ms": 23.447978999999805,
+          "ffn_ms": 28.426989000000276
+        },
+        {
+          "wall_seconds": 1.3853088570031105,
+          "cooldown_seconds": 1.2652305269999997,
+          "output_head_ms": 16.931490999999937,
+          "attention_ms": 30.1533579999998,
+          "ffn_ms": 30.673866999999746
+        },
+        {
+          "wall_seconds": 0.3532093659887323,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 21.26523800000001,
+          "attention_ms": 89.34236199999987,
+          "ffn_ms": 111.88369999999986
+        },
+        {
+          "wall_seconds": 3.3876159289939096,
+          "cooldown_seconds": 3.283078636000002,
+          "output_head_ms": 10.822033999999917,
+          "attention_ms": 25.435184999999933,
+          "ffn_ms": 28.43683900000042
+        },
+        {
+          "wall_seconds": 0.09700259700184688,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.296686000000022,
+          "attention_ms": 24.289388999999687,
+          "ffn_ms": 22.641595000000052
+        },
+        {
+          "wall_seconds": 0.13904065400129184,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.742897999999968,
+          "attention_ms": 32.933944999999994,
+          "ffn_ms": 32.16908099999978
+        },
+        {
+          "wall_seconds": 0.3370582729985472,
+          "cooldown_seconds": 0.2548508440000005,
+          "output_head_ms": 9.624445000000037,
+          "attention_ms": 20.57871199999977,
+          "ffn_ms": 22.15960099999984
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 584912896,
+        "peak_rss_bytes": 584912896,
+        "anonymous_bytes": 130281472,
+        "file_backed_bytes": 454631424,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 495088,
+        "pswpout": 1075398
+      },
+      "time_to_first_token_seconds": 6.309102777013322,
+      "prefill": {
+        "peak_millicelsius": 93000,
+        "cooldown_ms": 4563.089054000001,
+        "thermal_samples": 342,
+        "thermal_pauses": 10,
+        "host_swapout_pages": 32,
+        "length": 40,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 40,
+        "output_calls": 1,
+        "attention_ms": 380.3448220000001,
+        "ffn_ms": 803.720818,
+        "output_ms": 14.338894,
+        "guarded_wall_ms": 6308.869138
+      },
+      "stop": "official_eog",
+      "text": "Gravity is a natural force that attracts objects with mass towards each other. It is the force that holds the Earth to the ground and keeps us on our feet.",
+      "session": {
+        "peak_millicelsius": 96000,
+        "cooldown_ms": 17209.263552000004,
+        "thermal_samples": 950,
+        "thermal_pauses": 23,
+        "host_swapout_pages": 32,
+        "length": 72,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 72,
+        "output_calls": 33,
+        "attention_ms": 1067.9266309999996,
+        "ffn_ms": 1663.8848429999996,
+        "output_ms": 440.7357979999999,
+        "guarded_wall_ms": 22006.787481
+      },
+      "process_after": {
+        "rss_bytes": 584650752,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130281472,
+        "file_backed_bytes": 454369280,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 495452,
+        "pswpout": 1075430
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain gravity in simple terms. Use one sentence."
+        }
+      ]
+    },
+    "python": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        7985,
+        264,
+        13027,
+        729,
+        429,
+        4675,
+        3425,
+        264,
+        1372,
+        374,
+        10250,
+        13,
+        6119,
+        1172,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        374,
+        38217,
+        1445,
+        982,
+        262,
+        3190,
+        262,
+        4248,
+        421,
+        264,
+        1372,
+        374,
+        10250,
+        624,
+        1066,
+        262,
+        13522,
+        510,
+        262,
+        308,
+        320,
+        396,
+        1648,
+        576,
+        1372,
+        311,
+        1779,
+        624,
+        1066,
+        262,
+        5184,
+        510,
+        262,
+        1807,
+        25,
+        3007,
+        421,
+        308,
+        374,
+        10250,
+        11,
+        3557,
+        5937,
+        624,
+        262,
+        3190,
+        262,
+        421,
+        308,
+        2651,
+        220,
+        16,
+        510,
+        286
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.05262995899829548,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.740441,
+          "attention_ms": 11.357353000000046,
+          "ffn_ms": 14.487629000000197
+        },
+        {
+          "wall_seconds": 1.3355964210059028,
+          "cooldown_seconds": 1.2639291670000001,
+          "output_head_ms": 14.005385999999998,
+          "attention_ms": 16.00390299999998,
+          "ffn_ms": 19.330523000000312
+        },
+        {
+          "wall_seconds": 0.08163806700031273,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.185646000000006,
+          "attention_ms": 13.994911999999886,
+          "ffn_ms": 21.717273000000432
+        },
+        {
+          "wall_seconds": 0.07962083199527115,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.912046000000004,
+          "attention_ms": 14.988977000000318,
+          "ffn_ms": 21.136048000000528
+        },
+        {
+          "wall_seconds": 0.07161725100013427,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.987292999999994,
+          "attention_ms": 14.825520000000097,
+          "ffn_ms": 19.595454000000018
+        },
+        {
+          "wall_seconds": 0.34318245499162003,
+          "cooldown_seconds": 0.25490071999999964,
+          "output_head_ms": 14.677213999999978,
+          "attention_ms": 15.227349999999888,
+          "ffn_ms": 23.249404000000823
+        },
+        {
+          "wall_seconds": 0.16472326101211365,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 16.719266000000005,
+          "attention_ms": 34.199505000000045,
+          "ffn_ms": 40.49146200000018
+        },
+        {
+          "wall_seconds": 2.3731775539927185,
+          "cooldown_seconds": 2.273593564999999,
+          "output_head_ms": 14.923382000000004,
+          "attention_ms": 23.125582000000236,
+          "ffn_ms": 25.54959299999973
+        },
+        {
+          "wall_seconds": 0.06483800000569317,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.944608000000017,
+          "attention_ms": 12.945381999999881,
+          "ffn_ms": 18.178105000000414
+        },
+        {
+          "wall_seconds": 0.06561888399301097,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.86321099999995,
+          "attention_ms": 15.340374000000224,
+          "ffn_ms": 15.66855499999997
+        },
+        {
+          "wall_seconds": 0.08349259301030543,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.494256000000036,
+          "attention_ms": 17.895231999999965,
+          "ffn_ms": 19.80038300000001
+        },
+        {
+          "wall_seconds": 0.09442864100856241,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 18.591917999999964,
+          "attention_ms": 15.931555999999887,
+          "ffn_ms": 23.97258100000022
+        },
+        {
+          "wall_seconds": 0.3342283999954816,
+          "cooldown_seconds": 0.25492641000000005,
+          "output_head_ms": 12.502976000000018,
+          "attention_ms": 17.037640999999894,
+          "ffn_ms": 21.455978999999843
+        },
+        {
+          "wall_seconds": 0.0737332169956062,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.466059000000001,
+          "attention_ms": 18.857163000000014,
+          "ffn_ms": 19.139819000000443
+        },
+        {
+          "wall_seconds": 0.08092212700285017,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.651932999999985,
+          "attention_ms": 17.496548000000075,
+          "ffn_ms": 20.84091900000044
+        },
+        {
+          "wall_seconds": 1.087217653010157,
+          "cooldown_seconds": 1.0125698900000006,
+          "output_head_ms": 12.45628400000001,
+          "attention_ms": 16.727335999999923,
+          "ffn_ms": 21.393194999999878
+        },
+        {
+          "wall_seconds": 0.12413626599300187,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 26.90044500000002,
+          "attention_ms": 25.09343200000012,
+          "ffn_ms": 28.042468999999983
+        },
+        {
+          "wall_seconds": 0.4250132599991048,
+          "cooldown_seconds": 0.25415745600000084,
+          "output_head_ms": 24.880120999999946,
+          "attention_ms": 32.28839199999993,
+          "ffn_ms": 49.370837000000165
+        },
+        {
+          "wall_seconds": 0.1761625159997493,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 29.463123999999937,
+          "attention_ms": 29.327869999999848,
+          "ffn_ms": 47.98463000000015
+        },
+        {
+          "wall_seconds": 0.15880136999476235,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 19.67729399999996,
+          "attention_ms": 32.10628800000018,
+          "ffn_ms": 37.33976299999972
+        },
+        {
+          "wall_seconds": 0.09681258100317791,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.40100000000001,
+          "attention_ms": 24.979750999999965,
+          "ffn_ms": 25.179430000000366
+        },
+        {
+          "wall_seconds": 0.8452890490007121,
+          "cooldown_seconds": 0.7613395430000001,
+          "output_head_ms": 10.19172999999995,
+          "attention_ms": 21.250440999999796,
+          "ffn_ms": 25.249210999999832
+        },
+        {
+          "wall_seconds": 0.07503302300756332,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.221512999999902,
+          "attention_ms": 18.32041600000025,
+          "ffn_ms": 16.967826000000287
+        },
+        {
+          "wall_seconds": 0.383209257008275,
+          "cooldown_seconds": 0.25307931099999953,
+          "output_head_ms": 19.006064000000094,
+          "attention_ms": 21.851482999999803,
+          "ffn_ms": 39.23444899999981
+        },
+        {
+          "wall_seconds": 1.6029068019997794,
+          "cooldown_seconds": 1.5170921280000003,
+          "output_head_ms": 12.237509999999986,
+          "attention_ms": 20.374621000000047,
+          "ffn_ms": 21.80300299999999
+        },
+        {
+          "wall_seconds": 0.08224760400480591,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.962017000000003,
+          "attention_ms": 19.40549299999998,
+          "ffn_ms": 22.59255099999973
+        },
+        {
+          "wall_seconds": 0.07670555700315163,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.518045999999913,
+          "attention_ms": 17.55796199999986,
+          "ffn_ms": 20.395632000000205
+        },
+        {
+          "wall_seconds": 0.07731766799406614,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.839944000000003,
+          "attention_ms": 17.560079000000087,
+          "ffn_ms": 21.389899000000014
+        },
+        {
+          "wall_seconds": 0.07661217999702785,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.542810000000088,
+          "attention_ms": 18.67044199999964,
+          "ffn_ms": 20.035379000000148
+        },
+        {
+          "wall_seconds": 0.080979820995708,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.349267999999995,
+          "attention_ms": 20.0534210000003,
+          "ffn_ms": 22.925773999999365
+        },
+        {
+          "wall_seconds": 0.33391620600013994,
+          "cooldown_seconds": 0.25430555099999946,
+          "output_head_ms": 10.680442999999968,
+          "attention_ms": 22.456069999999727,
+          "ffn_ms": 20.415504000000283
+        },
+        {
+          "wall_seconds": 0.05910053000843618,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.351815000000045,
+          "attention_ms": 15.20980499999996,
+          "ffn_ms": 14.891977999999654
+        },
+        {
+          "wall_seconds": 0.3216958719858667,
+          "cooldown_seconds": 0.254303605000001,
+          "output_head_ms": 8.430982000000085,
+          "attention_ms": 18.794067999999925,
+          "ffn_ms": 17.801141000000598
+        },
+        {
+          "wall_seconds": 0.06056565900507849,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.63290900000004,
+          "attention_ms": 17.167897000000494,
+          "ffn_ms": 16.26292699999999
+        },
+        {
+          "wall_seconds": 0.32712151198938955,
+          "cooldown_seconds": 0.2546929969999983,
+          "output_head_ms": 10.137936999999965,
+          "attention_ms": 20.83230099999969,
+          "ffn_ms": 17.13180299999999
+        },
+        {
+          "wall_seconds": 0.0663684550090693,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.978599000000031,
+          "attention_ms": 16.852817999999843,
+          "ffn_ms": 16.060355000000072
+        },
+        {
+          "wall_seconds": 0.07837304900749587,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.04191400000002,
+          "attention_ms": 18.461065999999846,
+          "ffn_ms": 20.648703000000296
+        },
+        {
+          "wall_seconds": 0.0720107579982141,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.38767800000005,
+          "attention_ms": 18.38144599999987,
+          "ffn_ms": 17.738484000000426
+        },
+        {
+          "wall_seconds": 2.6017406059982022,
+          "cooldown_seconds": 2.524481014000001,
+          "output_head_ms": 11.289365999999973,
+          "attention_ms": 21.788839999999936,
+          "ffn_ms": 19.427438999999595
+        },
+        {
+          "wall_seconds": 0.07827115499821957,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.002251000000115,
+          "attention_ms": 18.602538000000095,
+          "ffn_ms": 17.952662999999802
+        },
+        {
+          "wall_seconds": 0.08051186800003052,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.98093300000005,
+          "attention_ms": 21.998167000000194,
+          "ffn_ms": 22.34179399999971
+        },
+        {
+          "wall_seconds": 1.350511230994016,
+          "cooldown_seconds": 1.2671238220000014,
+          "output_head_ms": 11.277351000000067,
+          "attention_ms": 23.57208200000059,
+          "ffn_ms": 20.245774999999867
+        },
+        {
+          "wall_seconds": 0.06386239200946875,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.292797000000064,
+          "attention_ms": 17.980622000000267,
+          "ffn_ms": 17.079402999999502
+        },
+        {
+          "wall_seconds": 0.33056992999627255,
+          "cooldown_seconds": 0.2547395270000015,
+          "output_head_ms": 8.309636999999839,
+          "attention_ms": 23.500440000000253,
+          "ffn_ms": 19.232293000000254
+        },
+        {
+          "wall_seconds": 0.06382600399956573,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.556151999999997,
+          "attention_ms": 18.417400999999927,
+          "ffn_ms": 15.071022999999968
+        },
+        {
+          "wall_seconds": 1.0939400810020743,
+          "cooldown_seconds": 1.015108583000001,
+          "output_head_ms": 11.002616999999873,
+          "attention_ms": 23.057517999999618,
+          "ffn_ms": 17.306142999999793
+        },
+        {
+          "wall_seconds": 0.08249746600631624,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.709714999999846,
+          "attention_ms": 23.687874000000193,
+          "ffn_ms": 20.535345000000234
+        },
+        {
+          "wall_seconds": 0.08008274099847768,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.659807000000228,
+          "attention_ms": 20.187400000000025,
+          "ffn_ms": 19.93480700000009
+        },
+        {
+          "wall_seconds": 0.33254551199206617,
+          "cooldown_seconds": 0.25431856200000036,
+          "output_head_ms": 9.434632000000079,
+          "attention_ms": 25.434192000000166,
+          "ffn_ms": 17.429086000001007
+        },
+        {
+          "wall_seconds": 0.06204981000337284,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.321521999999959,
+          "attention_ms": 20.503909999999905,
+          "ffn_ms": 15.742386999998871
+        },
+        {
+          "wall_seconds": 0.32895236599142663,
+          "cooldown_seconds": 0.25442558700000156,
+          "output_head_ms": 8.516657999999893,
+          "attention_ms": 23.56840900000043,
+          "ffn_ms": 19.072328999999627
+        },
+        {
+          "wall_seconds": 0.06369773799087852,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.135016999999948,
+          "attention_ms": 19.633180999999922,
+          "ffn_ms": 15.58989500000007
+        },
+        {
+          "wall_seconds": 5.13449942599982,
+          "cooldown_seconds": 5.053923746000001,
+          "output_head_ms": 13.760743999999931,
+          "attention_ms": 21.944236999999703,
+          "ffn_ms": 20.416003000000728
+        },
+        {
+          "wall_seconds": 0.3482039230002556,
+          "cooldown_seconds": 0.2535495809999993,
+          "output_head_ms": 14.061452000000031,
+          "attention_ms": 27.533031000000165,
+          "ffn_ms": 25.191633999999794
+        },
+        {
+          "wall_seconds": 0.0992562859901227,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.653598000000102,
+          "attention_ms": 26.186669999999822,
+          "ffn_ms": 30.851763999999548
+        },
+        {
+          "wall_seconds": 2.701997794007184,
+          "cooldown_seconds": 2.528803208000001,
+          "output_head_ms": 13.194293000000016,
+          "attention_ms": 44.421536000000515,
+          "ffn_ms": 50.32599699999946
+        },
+        {
+          "wall_seconds": 0.3462514669954544,
+          "cooldown_seconds": 0.2539807069999988,
+          "output_head_ms": 14.079609000000005,
+          "attention_ms": 22.630087999999887,
+          "ffn_ms": 25.751882999999907
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 584654848,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130285568,
+        "file_backed_bytes": 454369280,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 495452,
+        "pswpout": 1075430
+      },
+      "time_to_first_token_seconds": 10.608255980012473,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 8360.846426,
+        "thermal_samples": 443,
+        "thermal_pauses": 11,
+        "host_swapout_pages": 2936,
+        "length": 44,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 44,
+        "output_calls": 1,
+        "attention_ms": 488.59335099999964,
+        "ffn_ms": 986.462722999999,
+        "output_ms": 11.069420999999998,
+        "guarded_wall_ms": 10608.079689
+      },
+      "stop": "limit",
+      "text": "```python\ndef is_prime(n):\n    \"\"\"\n    Check if a number is prime.\n    \n    Parameters:\n    n (int): The number to check.\n    \n    Returns:\n    bool: True if n is prime, False otherwise.\n    \"\"\"\n    if n <= 1:\n       ",
+      "session": {
+        "peak_millicelsius": 96000,
+        "cooldown_ms": 30630.191106000006,
+        "thermal_samples": 1476,
+        "thermal_pauses": 33,
+        "host_swapout_pages": 7009,
+        "length": 101,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 101,
+        "output_calls": 58,
+        "attention_ms": 1676.1913830000008,
+        "ffn_ms": 2281.4290560000013,
+        "output_ms": 750.262654,
+        "guarded_wall_ms": 37825.38703100001
+      },
+      "process_after": {
+        "rss_bytes": 583831552,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130281472,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 495985,
+        "pswpout": 1082439
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write a Python function that returns whether a number is prime. Code only."
+        }
+      ]
+    },
+    "json": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        5598,
+        4718,
+        1172,
+        448,
+        279,
+        5043,
+        330,
+        8926,
+        1,
+        738,
+        311,
+        330,
+        59604,
+        1,
+        323,
+        330,
+        11141,
+        1,
+        738,
+        311,
+        330,
+        49000,
+        3263,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        73594,
+        2236,
+        198,
+        515,
+        220,
+        330,
+        8926,
+        788,
+        330,
+        59604,
+        756,
+        220,
+        330,
+        11141,
+        788,
+        330,
+        49000,
+        698,
+        532,
+        73594,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.11199258499254938,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 23.029802999999998,
+          "attention_ms": 18.728691000000254,
+          "ffn_ms": 28.128234000000703
+        },
+        {
+          "wall_seconds": 0.8788192089996301,
+          "cooldown_seconds": 0.759751166,
+          "output_head_ms": 18.241548999999985,
+          "attention_ms": 25.07235000000003,
+          "ffn_ms": 32.9926389999996
+        },
+        {
+          "wall_seconds": 0.1609930010017706,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 21.953164000000008,
+          "attention_ms": 32.04655100000036,
+          "ffn_ms": 43.71758
+        },
+        {
+          "wall_seconds": 1.6066985619982006,
+          "cooldown_seconds": 1.519240672,
+          "output_head_ms": 11.16938500000002,
+          "attention_ms": 20.31232900000009,
+          "ffn_ms": 23.47420800000009
+        },
+        {
+          "wall_seconds": 0.05491903099755291,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.029209999999978,
+          "attention_ms": 14.095891000000051,
+          "ffn_ms": 14.310996999999816
+        },
+        {
+          "wall_seconds": 0.05930059700040147,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.222910999999996,
+          "attention_ms": 13.428453999999988,
+          "ffn_ms": 14.969372000000021
+        },
+        {
+          "wall_seconds": 0.07097176800016314,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.83984799999999,
+          "attention_ms": 15.924122000000011,
+          "ffn_ms": 19.37570000000005
+        },
+        {
+          "wall_seconds": 0.33399434000602923,
+          "cooldown_seconds": 0.25472721099999945,
+          "output_head_ms": 11.139775,
+          "attention_ms": 19.200180000000046,
+          "ffn_ms": 20.490146000000323
+        },
+        {
+          "wall_seconds": 0.07235056400531903,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.242461000000048,
+          "attention_ms": 14.827730000000088,
+          "ffn_ms": 19.555287000000135
+        },
+        {
+          "wall_seconds": 0.3421886669966625,
+          "cooldown_seconds": 0.2542184639999996,
+          "output_head_ms": 15.105773,
+          "attention_ms": 17.362433999999894,
+          "ffn_ms": 23.43869499999937
+        },
+        {
+          "wall_seconds": 0.3434675949974917,
+          "cooldown_seconds": 0.2545745920000008,
+          "output_head_ms": 11.746028000000024,
+          "attention_ms": 21.758903000000146,
+          "ffn_ms": 22.757371999999577
+        },
+        {
+          "wall_seconds": 0.07102704398857895,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.486916000000008,
+          "attention_ms": 19.991991000000098,
+          "ffn_ms": 16.724724999999808
+        },
+        {
+          "wall_seconds": 0.32114530699618626,
+          "cooldown_seconds": 0.25489459999999964,
+          "output_head_ms": 8.685624999999987,
+          "attention_ms": 18.234162999999853,
+          "ffn_ms": 16.949648000000252
+        },
+        {
+          "wall_seconds": 0.32853751599031966,
+          "cooldown_seconds": 0.25433537000000067,
+          "output_head_ms": 11.912873000000019,
+          "attention_ms": 17.7236690000002,
+          "ffn_ms": 19.62259700000027
+        },
+        {
+          "wall_seconds": 0.0802904820011463,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.047594000000004,
+          "attention_ms": 18.065997000000152,
+          "ffn_ms": 22.574261999999408
+        },
+        {
+          "wall_seconds": 0.07805569800257217,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.31463500000001,
+          "attention_ms": 18.604956999999786,
+          "ffn_ms": 18.66423699999973
+        },
+        {
+          "wall_seconds": 0.3243878290086286,
+          "cooldown_seconds": 0.25368604199999933,
+          "output_head_ms": 11.336923000000013,
+          "attention_ms": 16.781476999999768,
+          "ffn_ms": 19.846084000000474
+        },
+        {
+          "wall_seconds": 0.3293194629950449,
+          "cooldown_seconds": 0.2542776969999995,
+          "output_head_ms": 9.368814000000015,
+          "attention_ms": 20.327404000000342,
+          "ffn_ms": 19.042358999999806
+        },
+        {
+          "wall_seconds": 0.06542526200064458,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.932998000000026,
+          "attention_ms": 16.411816999999928,
+          "ffn_ms": 17.637992000000168
+        },
+        {
+          "wall_seconds": 0.3283363520022249,
+          "cooldown_seconds": 0.25466419999999923,
+          "output_head_ms": 8.386392000000058,
+          "attention_ms": 22.955559999999878,
+          "ffn_ms": 16.804875999999695
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 583831552,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130281472,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 495985,
+        "pswpout": 1082439
+      },
+      "time_to_first_token_seconds": 12.411913924996043,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 9133.863922999999,
+        "thermal_samples": 593,
+        "thermal_pauses": 13,
+        "host_swapout_pages": 16,
+        "length": 52,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 52,
+        "output_calls": 1,
+        "attention_ms": 732.8842350000003,
+        "ffn_ms": 1395.8526640000005,
+        "output_ms": 16.035906,
+        "guarded_wall_ms": 12411.208737
+      },
+      "stop": "official_eog",
+      "text": "```json\n{\n  \"city\": \"Paris\",\n  \"country\": \"France\"\n}\n```",
+      "session": {
+        "peak_millicelsius": 96000,
+        "cooldown_ms": 13448.233936999997,
+        "thermal_samples": 926,
+        "thermal_pauses": 24,
+        "host_swapout_pages": 16,
+        "length": 72,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 72,
+        "output_calls": 21,
+        "attention_ms": 1114.7389050000013,
+        "ffn_ms": 1826.9296739999997,
+        "output_ms": 267.2285830000002,
+        "guarded_wall_ms": 18368.654639000004
+      },
+      "process_after": {
+        "rss_bytes": 583835648,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130285568,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 498128,
+        "pswpout": 1082455
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Return JSON only with the fields \"city\" set to \"Paris\" and \"country\" set to \"France\"."
+        }
+      ]
+    },
+    "arithmetic": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        3838,
+        374,
+        220,
+        16,
+        22,
+        488,
+        220,
+        17,
+        23,
+        30,
+        20678,
+        1172,
+        279,
+        1372,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        18,
+        20,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.32740915000613313,
+          "cooldown_seconds": 0.25494653299999936,
+          "output_head_ms": 12.829078000000003,
+          "attention_ms": 14.930557000000022,
+          "ffn_ms": 17.025072999999907
+        },
+        {
+          "wall_seconds": 0.052512102003674954,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.744681,
+          "attention_ms": 10.709319999999991,
+          "ffn_ms": 15.217328999999836
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 498128,
+        "pswpout": 1082455
+      },
+      "time_to_first_token_seconds": 10.118267187004676,
+      "prefill": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 8115.501456999999,
+        "thermal_samples": 400,
+        "thermal_pauses": 14,
+        "host_swapout_pages": 0,
+        "length": 44,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 44,
+        "output_calls": 1,
+        "attention_ms": 479.44931200000013,
+        "ffn_ms": 868.3303140000006,
+        "output_ms": 8.538156,
+        "guarded_wall_ms": 10118.073768
+      },
+      "stop": "official_eog",
+      "text": "35",
+      "session": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 8370.447989999999,
+        "thermal_samples": 427,
+        "thermal_pauses": 15,
+        "host_swapout_pages": 0,
+        "length": 46,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 46,
+        "output_calls": 3,
+        "attention_ms": 505.08918900000015,
+        "ffn_ms": 900.5727160000004,
+        "output_ms": 30.111915000000003,
+        "guarded_wall_ms": 10497.549115
+      },
+      "process_after": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 498136,
+        "pswpout": 1082455
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 17 + 28? Give only the number."
+        }
+      ]
+    },
+    "multilingual": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        101059,
+        102819,
+        16161,
+        99528,
+        29412,
+        14777,
+        16744,
+        16161,
+        44818,
+        105,
+        30858,
+        134093,
+        1773,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        99528,
+        15322,
+        131888,
+        99528,
+        17177,
+        19182,
+        143526,
+        128832,
+        99377,
+        105548,
+        37541,
+        1773,
+        99528,
+        15322,
+        99528,
+        17177,
+        15767,
+        73382,
+        5373,
+        99528,
+        17177,
+        15767,
+        24562,
+        5373,
+        99528,
+        17177,
+        15767,
+        24562,
+        73382,
+        5373,
+        99528,
+        17177,
+        15767,
+        24562
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.3608155580004677,
+          "cooldown_seconds": 1.2652821080000003,
+          "output_head_ms": 18.851273,
+          "attention_ms": 17.985110000000134,
+          "ffn_ms": 26.902472999999986
+        },
+        {
+          "wall_seconds": 0.11614106300112326,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 14.056515999999995,
+          "attention_ms": 22.509621999999922,
+          "ffn_ms": 36.9305559999998
+        },
+        {
+          "wall_seconds": 0.07575969300523866,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 15.969755000000006,
+          "attention_ms": 12.646448999999905,
+          "ffn_ms": 18.677749000000176
+        },
+        {
+          "wall_seconds": 0.3634840000013355,
+          "cooldown_seconds": 0.25348677500000033,
+          "output_head_ms": 16.632213000000007,
+          "attention_ms": 19.70929600000005,
+          "ffn_ms": 30.897142000000372
+        },
+        {
+          "wall_seconds": 0.11127490201033652,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 22.477121999999994,
+          "attention_ms": 18.844255000000032,
+          "ffn_ms": 28.77132100000017
+        },
+        {
+          "wall_seconds": 0.12584968899318483,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 16.153684,
+          "attention_ms": 21.80606199999994,
+          "ffn_ms": 34.236920000000055
+        },
+        {
+          "wall_seconds": 0.15419060400745366,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 26.011677000000034,
+          "attention_ms": 26.793835999999942,
+          "ffn_ms": 43.05985699999974
+        },
+        {
+          "wall_seconds": 0.1198604769888334,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 18.83916000000002,
+          "attention_ms": 20.015768999999977,
+          "ffn_ms": 33.724411000000146
+        },
+        {
+          "wall_seconds": 1.3639000420080265,
+          "cooldown_seconds": 1.270099526000001,
+          "output_head_ms": 13.476264999999984,
+          "attention_ms": 19.627184000000057,
+          "ffn_ms": 26.001340000000255
+        },
+        {
+          "wall_seconds": 0.06823304899444338,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.600960999999955,
+          "attention_ms": 14.715319000000022,
+          "ffn_ms": 19.790588999999727
+        },
+        {
+          "wall_seconds": 0.3216839590022573,
+          "cooldown_seconds": 0.25554183100000044,
+          "output_head_ms": 8.520913000000007,
+          "attention_ms": 16.048128999999903,
+          "ffn_ms": 19.445692000000236
+        },
+        {
+          "wall_seconds": 0.05257512899697758,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.140445000000028,
+          "attention_ms": 12.29617200000007,
+          "ffn_ms": 13.798877000000402
+        },
+        {
+          "wall_seconds": 0.32106587100133765,
+          "cooldown_seconds": 0.2544467299999997,
+          "output_head_ms": 10.648643000000021,
+          "attention_ms": 15.563330000000178,
+          "ffn_ms": 16.95300400000042
+        },
+        {
+          "wall_seconds": 0.06830164200800937,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 10.598064999999991,
+          "attention_ms": 14.87273000000016,
+          "ffn_ms": 20.20103400000039
+        },
+        {
+          "wall_seconds": 0.06372714600001927,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.32428299999998,
+          "attention_ms": 14.304627000000096,
+          "ffn_ms": 16.259663999999702
+        },
+        {
+          "wall_seconds": 0.3173091140051838,
+          "cooldown_seconds": 0.254403112,
+          "output_head_ms": 8.29746800000001,
+          "attention_ms": 16.120961000000193,
+          "ffn_ms": 17.01124000000027
+        },
+        {
+          "wall_seconds": 0.06323475799581502,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.826441999999957,
+          "attention_ms": 13.59954300000004,
+          "ffn_ms": 17.87156699999946
+        },
+        {
+          "wall_seconds": 0.07136447400262114,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 13.022363000000155,
+          "attention_ms": 14.738874999999894,
+          "ffn_ms": 18.65915599999994
+        },
+        {
+          "wall_seconds": 1.0810105950076832,
+          "cooldown_seconds": 1.0133362820000003,
+          "output_head_ms": 10.410281000000055,
+          "attention_ms": 15.361173000000008,
+          "ffn_ms": 17.601433999999927
+        },
+        {
+          "wall_seconds": 0.04983992499182932,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.096090999999944,
+          "attention_ms": 13.648634000000015,
+          "ffn_ms": 13.115307999999914
+        },
+        {
+          "wall_seconds": 0.3109547940111952,
+          "cooldown_seconds": 0.2545078740000008,
+          "output_head_ms": 10.484543999999971,
+          "attention_ms": 14.776581999999962,
+          "ffn_ms": 14.348655999999664
+        },
+        {
+          "wall_seconds": 0.06441833499411587,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.263874999999985,
+          "attention_ms": 17.82895499999995,
+          "ffn_ms": 16.40257300000053
+        },
+        {
+          "wall_seconds": 0.3284126120124711,
+          "cooldown_seconds": 0.25463121800000044,
+          "output_head_ms": 11.87985800000007,
+          "attention_ms": 19.235196999999857,
+          "ffn_ms": 17.029958999999053
+        },
+        {
+          "wall_seconds": 0.07417176700255368,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.529507000000024,
+          "attention_ms": 17.971066000000178,
+          "ffn_ms": 20.182853999999452
+        },
+        {
+          "wall_seconds": 0.07401541600120254,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 12.265372000000013,
+          "attention_ms": 16.212631000000215,
+          "ffn_ms": 19.085033000000067
+        },
+        {
+          "wall_seconds": 0.06910252598754596,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.880888000000027,
+          "attention_ms": 15.281010000000038,
+          "ffn_ms": 20.173183999999992
+        },
+        {
+          "wall_seconds": 1.0837959009950282,
+          "cooldown_seconds": 1.013403655,
+          "output_head_ms": 9.111266999999998,
+          "attention_ms": 18.27037699999994,
+          "ffn_ms": 18.435386999999764
+        },
+        {
+          "wall_seconds": 0.054951047990471125,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 9.310194999999965,
+          "attention_ms": 14.960621999999944,
+          "ffn_ms": 14.327146999999968
+        },
+        {
+          "wall_seconds": 0.3322579100058647,
+          "cooldown_seconds": 0.2541651750000001,
+          "output_head_ms": 15.751275000000078,
+          "attention_ms": 17.33824400000026,
+          "ffn_ms": 17.745609999999942
+        },
+        {
+          "wall_seconds": 0.34222820099967066,
+          "cooldown_seconds": 0.25575753500000065,
+          "output_head_ms": 12.933855000000108,
+          "attention_ms": 20.201215000000047,
+          "ffn_ms": 21.253781000000117
+        },
+        {
+          "wall_seconds": 0.07027555999229662,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 11.588084000000038,
+          "attention_ms": 16.26371600000016,
+          "ffn_ms": 17.401491000000306
+        },
+        {
+          "wall_seconds": 1.0854773400060367,
+          "cooldown_seconds": 1.0130308399999994,
+          "output_head_ms": 8.470691000000102,
+          "attention_ms": 20.590711000000056,
+          "ffn_ms": 18.525963999999476
+        },
+        {
+          "wall_seconds": 0.05792051101161633,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 8.409666999999956,
+          "attention_ms": 15.74535400000002,
+          "ffn_ms": 15.95324499999947
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 498136,
+        "pswpout": 1082455
+      },
+      "time_to_first_token_seconds": 8.311706690001301,
+      "prefill": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 6592.0176409999995,
+        "thermal_samples": 350,
+        "thermal_pauses": 12,
+        "host_swapout_pages": 0,
+        "length": 42,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 42,
+        "output_calls": 1,
+        "attention_ms": 384.56561300000016,
+        "ffn_ms": 761.9195440000001,
+        "output_ms": 21.259197,
+        "guarded_wall_ms": 8311.513128
+      },
+      "stop": "limit",
+      "text": "春は日本の春分と呼ばれる季節です。春は春分の後、春分の前、春分の前後、春分の前",
+      "session": {
+        "peak_millicelsius": 94000,
+        "cooldown_ms": 14204.110302000003,
+        "thermal_samples": 885,
+        "thermal_pauses": 25,
+        "host_swapout_pages": 0,
+        "length": 75,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 75,
+        "output_calls": 34,
+        "attention_ms": 950.4483690000013,
+        "ffn_ms": 1462.693761999999,
+        "output_ms": 440.0918950000005,
+        "guarded_wall_ms": 18521.023283
+      },
+      "process_after": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 498143,
+        "pswpout": 1082455
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "日本語で春を一文で説明してください。"
+        }
+      ]
+    },
+    "multi_turn": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        28590,
+        429,
+        847,
+        5562,
+        374,
+        6941,
+        49805,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        7771,
+        5562,
+        374,
+        6941,
+        49805,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        3838,
+        374,
+        847,
+        5562,
+        594,
+        829,
+        30,
+        20678,
+        1101,
+        279,
+        829,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        43,
+        8565,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.37789188598981127,
+          "cooldown_seconds": 0.25619960600000014,
+          "output_head_ms": 18.419397,
+          "attention_ms": 28.60891400000014,
+          "ffn_ms": 27.984898000000157
+        },
+        {
+          "wall_seconds": 0.16281777500989847,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 18.006513999999996,
+          "attention_ms": 41.78011300000014,
+          "ffn_ms": 34.83024099999989
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 498143,
+        "pswpout": 1082455
+      },
+      "time_to_first_token_seconds": 12.347724944993388,
+      "prefill": {
+        "peak_millicelsius": 93000,
+        "cooldown_ms": 9646.180207,
+        "thermal_samples": 548,
+        "thermal_pauses": 21,
+        "host_swapout_pages": 0,
+        "length": 65,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 65,
+        "output_calls": 1,
+        "attention_ms": 720.733824000001,
+        "ffn_ms": 1123.274751999999,
+        "output_ms": 10.220851,
+        "guarded_wall_ms": 12347.518712
+      },
+      "stop": "official_eog",
+      "text": "Luna",
+      "session": {
+        "peak_millicelsius": 93000,
+        "cooldown_ms": 9902.379813,
+        "thermal_samples": 598,
+        "thermal_pauses": 22,
+        "host_swapout_pages": 0,
+        "length": 67,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 67,
+        "output_calls": 3,
+        "attention_ms": 791.1228510000013,
+        "ffn_ms": 1186.089890999999,
+        "output_ms": 46.646761999999995,
+        "guarded_wall_ms": 12887.822372
+      },
+      "process_after": {
+        "rss_bytes": 583839744,
+        "peak_rss_bytes": 584691712,
+        "anonymous_bytes": 130289664,
+        "file_backed_bytes": 453550080,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 498152,
+        "pswpout": 1082455
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Remember that my dog is named Luna."
+        },
+        {
+          "role": "assistant",
+          "content": "Your dog is named Luna."
+        },
+        {
+          "role": "user",
+          "content": "What is my dog's name? Give just the name."
+        }
+      ]
+    }
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 156176384,
+      "peak_rss_bytes": 584691712,
+      "anonymous_bytes": 130293760,
+      "file_backed_bytes": 25882624,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 1873920000,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6708670464
+    },
+    "system_swap_pages": {
+      "pswpin": 498152,
+      "pswpout": 1082455
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 156176384,
+      "Pss": 147115008,
+      "Pss_Anon": 130293760,
+      "Pss_File": 16821248,
+      "Anonymous": 130293760,
+      "Swap": 0
+    },
+    "minor_faults": 47239,
+    "major_faults": 55
+  },
+  "guard": {
+    "peak_millicelsius": 87000,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 6,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 7057
+  }
+}

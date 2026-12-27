@@ -1,0 +1,9 @@
+# Engineering guide
+
+- Use C++20, CMake and Ninja. Keep the native library independent of Python. External inference frameworks and hardware acceleration libraries belong outside the runtime. Document mathematical contracts, reference formats and third-party attribution.
+- Preserve the Tiger Lake Release flags, narrower SIMD translation-unit flags and scalar vectorization controls. Keep the portable baseline free of specialized instructions and LTO. Verify CPUID, OS vector state and explicit kernel dispatch before running SIMD code. Keep the FP32 path exact where the numerical contract requires it.
+- Keep four pinned OpenMP workers on distinct physical cores for the reference workload. Disable dynamic and nested teams, and use a maximum of two build jobs. Fixtures that do not require a worker team may use baseline scalar execution.
+- Preserve zero-copy nanobind buffers and caller ownership. Validate dtype, shape, stride, alignment, writability and aliasing. Hold owners across GIL release and make no Python API calls during native computation.
+- Publish model state only after checked format, architecture and numeric validation. Keep memory-mapped inputs immutable. Use checked arithmetic and bounded parsing, cache reservations and request admission.
+- Keep engine RSS strictly below 2,000,000,000 bytes, including resident mappings, caches, scratch, native allocations and Python overhead. Keep synthetic working sets bounded, run benchmarks sequentially, and honor thermal, memory and swap stops. Use checkout-local dependencies.
+- Keep ASan/UBSan separate from Release benchmarks. Preserve regression artifacts and record workload, hardware, commands, timings, guard waits, errors and failures. Exclude model assets, tokens, environments and generated binaries from source distribution.

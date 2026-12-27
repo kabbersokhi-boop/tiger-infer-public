@@ -1,0 +1,212 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52023296,
+      "peak_rss_bytes": 52023296,
+      "anonymous_bytes": 29253632,
+      "file_backed_bytes": 22769664,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2716188672,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5278593024
+    },
+    "system_swap_pages": {
+      "pswpin": 687966,
+      "pswpout": 1626198
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52023296,
+      "Pss": 43120640,
+      "Pss_Anon": 29253632,
+      "Pss_File": 13867008,
+      "Anonymous": 29253632,
+      "Swap": 0
+    },
+    "minor_faults": 11547,
+    "major_faults": 36
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.1837490910111228,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 97000,
+      "cooldown_ms": 1767.263783,
+      "thermal_samples": 9,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 87000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 31,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "factual": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        5443,
+        825,
+        11652,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [],
+      "decode_steps": [],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1248808960,
+        "peak_rss_bytes": 1248808960,
+        "anonymous_bytes": 159653888,
+        "file_backed_bytes": 1089155072,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 700285,
+        "pswpout": 1626198
+      },
+      "stop": "aborted",
+      "error": "thermal limit or lost telemetry during cooldown",
+      "text": "",
+      "session": {
+        "peak_millicelsius": 100000,
+        "cooldown_ms": 49665.23278,
+        "thermal_samples": 686,
+        "thermal_pauses": 27,
+        "host_swapout_pages": 476,
+        "length": 0,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 24,
+        "output_calls": 0,
+        "attention_ms": 541.230102,
+        "ffn_ms": 1645.8579860000018,
+        "output_ms": 0.0,
+        "guarded_wall_ms": 52715.605299
+      },
+      "process_after": {
+        "rss_bytes": 1069821952,
+        "peak_rss_bytes": 1250529280,
+        "anonymous_bytes": 159649792,
+        "file_backed_bytes": 910172160,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 726947,
+        "pswpout": 1627229
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain gravity in simple terms. Use one sentence."
+        }
+      ]
+    }
+  },
+  "aborted": "RuntimeError: thermal limit or lost telemetry during cooldown",
+  "after": {
+    "process": {
+      "rss_bytes": 1040560128,
+      "peak_rss_bytes": 1250529280,
+      "anonymous_bytes": 130289664,
+      "file_backed_bytes": 910270464,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2247249920,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5485498368
+    },
+    "system_swap_pages": {
+      "pswpin": 726953,
+      "pswpout": 1627229
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 1040560128,
+      "Pss": 1031320576,
+      "Pss_Anon": 130289664,
+      "Pss_File": 901030912,
+      "Anonymous": 130289664,
+      "Swap": 0
+    },
+    "minor_faults": 56974,
+    "major_faults": 59
+  },
+  "guard": {
+    "peak_millicelsius": 96000,
+    "cooldown_ms": 4803.236346,
+    "thermal_samples": 20,
+    "thermal_pauses": 1,
+    "host_swapout_pages": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "official_repo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "official_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "gguf_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "query": {
+    "rows": 64,
+    "columns": 896,
+    "source_dtype": "BF16",
+    "original_cosine": 0.9041317074035532,
+    "interleaved_cosine": -0.03908901076082341,
+    "nearest_upstream_channel_matches": 64,
+    "minimum_matching_channel_cosine": 0.8630507055785505,
+    "first_head_bias_exact": true,
+    "matrix_slice_sha256": "134e7197d3cbd3bb4f96bfe551c74c231fbdce544323001d623868d5fd4c3294",
+    "bias_slice_sha256": "62c6744341f90788a0d53a1e401a0ecc7f33f60395f143318f130babf60d56b8",
+    "upstream_payload_bytes": 114816
+  },
+  "key": {
+    "rows": 64,
+    "columns": 896,
+    "source_dtype": "BF16",
+    "original_cosine": 0.92465047019718,
+    "interleaved_cosine": -0.01463736044651512,
+    "nearest_upstream_channel_matches": 64,
+    "minimum_matching_channel_cosine": 0.8887997636762567,
+    "first_head_bias_exact": true,
+    "matrix_slice_sha256": "7b95a00fbcf2735e8a5fc9331e8a0fa049ae424135cef748687675bf88b99725",
+    "bias_slice_sha256": "124529ad8869104df487f84c27520d7fbbb0a13f46a50f208126f12003084e68",
+    "upstream_payload_bytes": 114816
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52080640,
+      "peak_rss_bytes": 52080640,
+      "anonymous_bytes": 29335552,
+      "file_backed_bytes": 22745088,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3241091072,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5445722112
+    },
+    "system_swap_pages": {
+      "pswpin": 918408,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52076544,
+      "Pss": 43185152,
+      "Pss_Anon": 29331456,
+      "Pss_File": 13853696,
+      "Anonymous": 29331456,
+      "Swap": 0
+    },
+    "minor_faults": 11582,
+    "major_faults": 0
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.17820517100335564,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 87000,
+      "cooldown_ms": 759.770399,
+      "thermal_samples": 5,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 82000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 28,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "multi_turn": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        16141,
+        26753,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        28590,
+        429,
+        847,
+        5562,
+        374,
+        6941,
+        49805,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198,
+        7771,
+        5562,
+        374,
+        6941,
+        49805,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        3838,
+        374,
+        847,
+        5562,
+        594,
+        829,
+        30,
+        20678,
+        1101,
+        279,
+        829,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [],
+      "decode_steps": [],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1252196352,
+        "peak_rss_bytes": 1252196352,
+        "anonymous_bytes": 159764480,
+        "file_backed_bytes": 1092431872,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 918695,
+        "pswpout": 1901091
+      },
+      "stop": "aborted",
+      "error": "thermal cooldown budget exhausted",
+      "text": "",
+      "session": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 26130.499316,
+        "thermal_samples": 882,
+        "thermal_pauses": 65,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 0,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 45,
+        "output_calls": 0,
+        "attention_ms": 885.5145650000012,
+        "ffn_ms": 2464.9056089999985,
+        "output_ms": 0.0,
+        "guarded_wall_ms": 30650.546894
+      },
+      "process_after": {
+        "rss_bytes": 1251852288,
+        "peak_rss_bytes": 1251946496,
+        "anonymous_bytes": 159764480,
+        "file_backed_bytes": 1092087808,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 930441,
+        "pswpout": 1901091
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Remember that my dog is named Luna."
+        },
+        {
+          "role": "assistant",
+          "content": "Your dog is named Luna."
+        },
+        {
+          "role": "user",
+          "content": "What is my dog's name? Give just the name."
+        }
+      ]
+    }
+  },
+  "aborted": "RuntimeError: thermal cooldown budget exhausted",
+  "after": {
+    "process": {
+      "rss_bytes": 1222492160,
+      "peak_rss_bytes": 1251946496,
+      "anonymous_bytes": 130404352,
+      "file_backed_bytes": 1092087808,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3180097536,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5503672320
+    },
+    "system_swap_pages": {
+      "pswpin": 930441,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 1222492160,
+      "Pss": 1213273088,
+      "Pss_Anon": 130404352,
+      "Pss_File": 1082868736,
+      "Anonymous": 130404352,
+      "Swap": 0
+    },
+    "minor_faults": 59439,
+    "major_faults": 0
+  },
+  "guard": {
+    "peak_millicelsius": 84000,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 1,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 0
+  }
+}

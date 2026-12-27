@@ -1,0 +1,268 @@
+{
+  "model": "paired",
+  "mode": "paired",
+  "before": {
+    "process": {
+      "rss_bytes": 52142080,
+      "peak_rss_bytes": 52142080,
+      "anonymous_bytes": 29331456,
+      "file_backed_bytes": 22810624,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2939617280,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5417861120
+    },
+    "system_swap_pages": {
+      "pswpin": 911600,
+      "pswpout": 1898646
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52076544,
+      "Pss": 43176960,
+      "Pss_Anon": 29331456,
+      "Pss_File": 13845504,
+      "Anonymous": 29331456,
+      "Swap": 0
+    },
+    "minor_faults": 11579,
+    "major_faults": 4
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "before_load": {
+    "process": {
+      "rss_bytes": 52801536,
+      "peak_rss_bytes": 52801536,
+      "anonymous_bytes": 29372416,
+      "file_backed_bytes": 23429120,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2939383808,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5417861120
+    },
+    "system_swap_pages": {
+      "pswpin": 911600,
+      "pswpout": 1898646
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52801536,
+      "Pss": 43793408,
+      "Pss_Anon": 29372416,
+      "Pss_File": 14420992,
+      "Anonymous": 29372416,
+      "Swap": 0
+    },
+    "minor_faults": 11601,
+    "major_faults": 4
+  },
+  "active": [
+    {
+      "winner": 52643,
+      "model": {
+        "mapped_bytes": 428730208,
+        "mapped_rss_bytes": 428732416,
+        "parser_owned_upper_bound_bytes": 85248,
+        "model_extra_reservation_bytes": 252032,
+        "tensor_bytes": 422782464
+      },
+      "session": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 508.080438,
+        "thermal_samples": 18,
+        "thermal_pauses": 1,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 1,
+        "capacity": 1024,
+        "kv_bytes": 12582912,
+        "rope_bytes": 262144,
+        "workspace_bytes": 1300480,
+        "reserved_bytes": 14276608,
+        "evaluated_tokens": 1,
+        "output_calls": 1,
+        "attention_ms": 11.173169999999999,
+        "ffn_ms": 23.347487000000005,
+        "output_ms": 19.476157999999998,
+        "guarded_wall_ms": 592.595614
+      },
+      "process": {
+        "process": {
+          "rss_bytes": 1681555456,
+          "peak_rss_bytes": 1681555456,
+          "anonymous_bytes": 160460800,
+          "file_backed_bytes": 1521094656,
+          "swap_bytes": 0
+        },
+        "host_memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 2797678592,
+          "SwapTotal": 8585732096,
+          "SwapFree": 5417885696
+        },
+        "system_swap_pages": {
+          "pswpin": 911606,
+          "pswpout": 1898646
+        },
+        "smaps_rollup_bytes": {
+          "Rss": 1681555456,
+          "Pss": 1672327168,
+          "Pss_Anon": 160460800,
+          "Pss_File": 1511866368,
+          "Anonymous": 160460800,
+          "Swap": 0
+        },
+        "minor_faults": 59623,
+        "major_faults": 9
+      }
+    },
+    {
+      "winner": 198,
+      "model": {
+        "mapped_bytes": 1066227232,
+        "mapped_rss_bytes": 1066229760,
+        "parser_owned_upper_bound_bytes": 97536,
+        "model_extra_reservation_bytes": 257792,
+        "tensor_bytes": 1060276736
+      },
+      "session": {
+        "peak_millicelsius": 90000,
+        "cooldown_ms": 512.9359959999999,
+        "thermal_samples": 26,
+        "thermal_pauses": 2,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 1,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 1,
+        "output_calls": 1,
+        "attention_ms": 13.314746000000001,
+        "ffn_ms": 57.444449000000006,
+        "output_ms": 14.856390000000003,
+        "guarded_wall_ms": 639.167408
+      },
+      "process": {
+        "process": {
+          "rss_bytes": 1681555456,
+          "peak_rss_bytes": 1681555456,
+          "anonymous_bytes": 160460800,
+          "file_backed_bytes": 1521094656,
+          "swap_bytes": 0
+        },
+        "host_memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 2797965312,
+          "SwapTotal": 8585732096,
+          "SwapFree": 5417893888
+        },
+        "system_swap_pages": {
+          "pswpin": 911607,
+          "pswpout": 1898646
+        },
+        "smaps_rollup_bytes": {
+          "Rss": 1681555456,
+          "Pss": 1672327168,
+          "Pss_Anon": 160460800,
+          "Pss_File": 1511866368,
+          "Anonymous": 160460800,
+          "Swap": 0
+        },
+        "minor_faults": 59623,
+        "major_faults": 9
+      }
+    }
+  ],
+  "after_release": {
+    "process": {
+      "rss_bytes": 157229056,
+      "peak_rss_bytes": 1681358848,
+      "anonymous_bytes": 131096576,
+      "file_backed_bytes": 26132480,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2797735936,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5417893888
+    },
+    "system_swap_pages": {
+      "pswpin": 911607,
+      "pswpout": 1898646
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 157229056,
+      "Pss": 148000768,
+      "Pss_Anon": 131096576,
+      "Pss_File": 16904192,
+      "Anonymous": 131096576,
+      "Swap": 0
+    },
+    "minor_faults": 59623,
+    "major_faults": 9
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 156200960,
+      "peak_rss_bytes": 1681358848,
+      "anonymous_bytes": 130068480,
+      "file_backed_bytes": 26132480,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2800599040,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5417893888
+    },
+    "system_swap_pages": {
+      "pswpin": 911607,
+      "pswpout": 1898646
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 156200960,
+      "Pss": 146972672,
+      "Pss_Anon": 130068480,
+      "Pss_File": 16904192,
+      "Anonymous": 130068480,
+      "Swap": 0
+    },
+    "minor_faults": 59624,
+    "major_faults": 9
+  },
+  "guard": {
+    "peak_millicelsius": 88000,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 2,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 0
+  }
+}

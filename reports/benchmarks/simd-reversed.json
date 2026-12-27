@@ -1,0 +1,1596 @@
+{
+  "schema": 1,
+  "before": {
+    "memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3306274816,
+      "SwapTotal": 8585732096,
+      "SwapFree": 7681089536
+    },
+    "process_bytes": {
+      "VmHWM": 35221504,
+      "VmRSS": 35221504,
+      "VmSwap": 0
+    },
+    "swap_pages": {
+      "pswpin": 122563,
+      "pswpout": 403812
+    },
+    "peak_rss_bytes": 35221504,
+    "rusage_peak_rss_bytes": 479625216
+  },
+  "working_set_budget_bytes": 536870912,
+  "page_bytes": 4096,
+  "samples_per_case": 25,
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "runtime": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "omp_places": "{0},{1},{2},{3}",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "4",
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_PROC_BIND": "close",
+    "OMP_WAIT_POLICY": "PASSIVE",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4",
+    "NUMEXPR_NUM_THREADS": "1",
+    "MKL_DYNAMIC": "FALSE"
+  },
+  "compile_flags": {
+    "runtime.cpp": [
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fno-math-errno",
+      "-march=tigerlake",
+      "-mtune=tigerlake",
+      "-O3",
+      "-fopenmp",
+      "-march=x86-64",
+      "-fno-tree-vectorize",
+      "-ffp-contract=off"
+    ],
+    "validation.cpp": [
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fno-math-errno",
+      "-march=tigerlake",
+      "-mtune=tigerlake",
+      "-O3",
+      "-fopenmp",
+      "-march=x86-64",
+      "-fno-tree-vectorize",
+      "-ffp-contract=off"
+    ],
+    "kernels_scalar.cpp": [
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fno-math-errno",
+      "-march=tigerlake",
+      "-mtune=tigerlake",
+      "-O3",
+      "-fopenmp",
+      "-march=x86-64",
+      "-fno-tree-vectorize",
+      "-ffp-contract=off"
+    ],
+    "kernels_avx2.cpp": [
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fno-math-errno",
+      "-march=tigerlake",
+      "-mtune=tigerlake",
+      "-O3",
+      "-fopenmp",
+      "-march=x86-64",
+      "-mavx2",
+      "-mfma",
+      "-mf16c"
+    ],
+    "kernels_avx512.cpp": [
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fno-math-errno",
+      "-march=tigerlake",
+      "-mtune=tigerlake",
+      "-O3",
+      "-fopenmp"
+    ],
+    "bindings.cpp": [
+      "-D_tiger_core_EXPORTS",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fvisibility=hidden",
+      "-fno-stack-protector",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fopenmp"
+    ]
+  },
+  "software": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "nanobind": "2.13.0"
+  },
+  "numpy_build_blas": {
+    "name": "cblas",
+    "version": "3.12.0"
+  },
+  "workloads": [
+    {
+      "shape": [
+        1024,
+        1024
+      ],
+      "seed": 42041,
+      "packed_bytes": 589824,
+      "dense_bytes": 0,
+      "working_set_estimate_bytes": 2228224,
+      "before": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3305574400,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681089536
+        },
+        "process_bytes": {
+          "VmHWM": 36376576,
+          "VmRSS": 36376576,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122563,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 36376576,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "after": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3284746240,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681089536
+        },
+        "process_bytes": {
+          "VmHWM": 45522944,
+          "VmRSS": 45502464,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122563,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 45522944,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "setup_ns": {
+        "packed_vectors_allocation": 10768,
+        "preparation": 1938388,
+        "dense_allocation": 0,
+        "dense_dequantization": 0,
+        "fp64_reference": 53866694
+      },
+      "method_order": [
+        "avx512",
+        "avx2"
+      ],
+      "methods": {
+        "avx512": {
+          "samples_ns": [
+            37830,
+            184469,
+            59794,
+            44704,
+            43662,
+            43504,
+            2783389,
+            189801,
+            134261,
+            134333,
+            131733,
+            151545,
+            82455,
+            1018765,
+            87006,
+            41130,
+            317945,
+            47030,
+            37479,
+            41090,
+            42416,
+            76676,
+            36550,
+            36629,
+            39313
+          ],
+          "warmups": 3,
+          "median_ns": 59794,
+          "p95_ns": 878600.999999998,
+          "min_ns": 36550,
+          "max_ns": 2783389,
+          "effective_packed_gbps": 9.864267317791082,
+          "representation_bytes": 589824,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3292512256,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 45522944,
+              "VmRSS": 43483136,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 45522944,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3284992000,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 45522944,
+              "VmRSS": 43507712,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 45522944,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3800000",
+              "1": "3039481",
+              "2": "661229",
+              "3": "3800000"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 47050,
+              "thermal_zone3/TCPU": 95050,
+              "thermal_zone4/x86_pkg_temp": 93000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "2916643",
+                "2": "2293236",
+                "3": "3800038"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 91000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3799953",
+                "1": "3800041",
+                "2": "3400019",
+                "3": "3701194"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 90000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3280078",
+                "1": "3018327",
+                "2": "3061194",
+                "3": "3032024"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 91000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 5.329970932166361e-06,
+          "max_normalized_error": 0.002114436622079104,
+          "checksum_fp64": 147.9997831583023,
+          "requested_threads": 4
+        },
+        "avx2": {
+          "samples_ns": [
+            48864,
+            111545,
+            90870,
+            63713,
+            96511,
+            109743,
+            121122,
+            63069,
+            64139,
+            116689,
+            62674,
+            57995,
+            53970,
+            395302,
+            66005,
+            64424,
+            92332,
+            45190,
+            41525,
+            40147,
+            39484,
+            83362,
+            37066,
+            39078,
+            42564
+          ],
+          "warmups": 3,
+          "median_ns": 63713,
+          "p95_ns": 120235.4,
+          "min_ns": 37066,
+          "max_ns": 395302,
+          "effective_packed_gbps": 9.257514165084048,
+          "representation_bytes": 589824,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3284992000,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 45522944,
+              "VmRSS": 45481984,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 45522944,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3284746240,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 45522944,
+              "VmRSS": 45502464,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 45522944,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3799955",
+              "1": "3800000",
+              "2": "652138",
+              "3": "2598384"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 47050,
+              "thermal_zone3/TCPU": 95050,
+              "thermal_zone4/x86_pkg_temp": 93000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3572639",
+                "1": "3764734",
+                "2": "3565417",
+                "3": "400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 91000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3736191",
+                "1": "424188",
+                "2": "2606352",
+                "3": "2090526"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 92000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3542646",
+                "1": "400118",
+                "2": "1437737",
+                "3": "2170394"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 95050,
+                "thermal_zone4/x86_pkg_temp": 93000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 5.693664288486389e-06,
+          "max_normalized_error": 0.002274799361487088,
+          "checksum_fp64": 147.99982798099518,
+          "requested_threads": 4
+        }
+      }
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "seed": 42042,
+      "packed_bytes": 9437184,
+      "dense_bytes": 0,
+      "working_set_estimate_bytes": 15990784,
+      "before": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3284746240,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681089536
+        },
+        "process_bytes": {
+          "VmHWM": 45522944,
+          "VmRSS": 44912640,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122563,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 45522944,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "after": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3281203200,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681089536
+        },
+        "process_bytes": {
+          "VmHWM": 63721472,
+          "VmRSS": 54366208,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122563,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 63721472,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "setup_ns": {
+        "packed_vectors_allocation": 24473,
+        "preparation": 19849577,
+        "dense_allocation": 0,
+        "dense_dequantization": 0,
+        "fp64_reference": 759641753
+      },
+      "method_order": [
+        "avx512",
+        "avx2"
+      ],
+      "methods": {
+        "avx512": {
+          "samples_ns": [
+            358006,
+            2168269,
+            1107580,
+            647635,
+            445122,
+            387487,
+            422477,
+            656197,
+            411681,
+            383945,
+            373491,
+            472005,
+            374197,
+            4490318,
+            1770696,
+            690364,
+            789022,
+            718699,
+            534740,
+            755623,
+            608274,
+            1099829,
+            671104,
+            770793,
+            524199
+          ],
+          "warmups": 3,
+          "median_ns": 647635,
+          "p95_ns": 2088754.399999999,
+          "min_ns": 358006,
+          "max_ns": 4490318,
+          "effective_packed_gbps": 14.571763416121735,
+          "representation_bytes": 9437184,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3281203200,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 63721472,
+              "VmRSS": 54333440,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 63721472,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3281203200,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 63721472,
+              "VmRSS": 54349824,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 63721472,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3799956",
+              "1": "3372881",
+              "2": "3092266",
+              "3": "3486807"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 47050,
+              "thermal_zone3/TCPU": 96050,
+              "thermal_zone4/x86_pkg_temp": 94000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3670481",
+                "1": "3110429",
+                "2": "1880759",
+                "3": "1139509"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 94000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3799959",
+                "1": "1999696",
+                "2": "3800000",
+                "3": "728042"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 96000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3799958",
+                "1": "2339894",
+                "2": "2375739",
+                "3": "3275950"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 99000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 1.9049801032622327e-05,
+          "max_normalized_error": 0.0018300031373633947,
+          "checksum_fp64": 984.609592795372,
+          "requested_threads": 4
+        },
+        "avx2": {
+          "samples_ns": [
+            424171,
+            760482,
+            660985,
+            1702334,
+            2113665,
+            1731833,
+            1542996,
+            683466,
+            451112,
+            429790,
+            428293,
+            477425,
+            426607,
+            572632,
+            577729,
+            460980,
+            2560405,
+            513349,
+            616336,
+            900773,
+            825774,
+            575226,
+            430642,
+            435623,
+            423136
+          ],
+          "warmups": 3,
+          "median_ns": 575226,
+          "p95_ns": 2037298.599999999,
+          "min_ns": 423136,
+          "max_ns": 2560405,
+          "effective_packed_gbps": 16.40604562380699,
+          "representation_bytes": 9437184,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3281203200,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 63721472,
+              "VmRSS": 54349824,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 63721472,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3281203200,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681089536
+            },
+            "process_bytes": {
+              "VmHWM": 63721472,
+              "VmRSS": 54362112,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122563,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 63721472,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3800000",
+              "1": "736995",
+              "2": "476862",
+              "3": "1316051"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 47050,
+              "thermal_zone3/TCPU": 96050,
+              "thermal_zone4/x86_pkg_temp": 96000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "4163545",
+                "1": "1092483",
+                "2": "753421",
+                "3": "401029"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 96000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3800042",
+                "1": "685769",
+                "2": "832009",
+                "3": "2465416"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 97000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "1149427",
+                "2": "3015650",
+                "3": "2692378"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 47050,
+                "thermal_zone3/TCPU": 96050,
+                "thermal_zone4/x86_pkg_temp": 99000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 2.288269482164651e-05,
+          "max_normalized_error": 0.0020122386129957873,
+          "checksum_fp64": 984.6094256639481,
+          "requested_threads": 4
+        }
+      }
+    },
+    {
+      "shape": [
+        8192,
+        4096
+      ],
+      "seed": 42043,
+      "packed_bytes": 18874368,
+      "dense_bytes": 0,
+      "working_set_estimate_bytes": 25559040,
+      "before": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3281203200,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681089536
+        },
+        "process_bytes": {
+          "VmHWM": 63721472,
+          "VmRSS": 44929024,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122563,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 63721472,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "after": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3241963520,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681093632
+        },
+        "process_bytes": {
+          "VmHWM": 72183808,
+          "VmRSS": 72183808,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122564,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 72183808,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "setup_ns": {
+        "packed_vectors_allocation": 27906,
+        "preparation": 41589849,
+        "dense_allocation": 0,
+        "dense_dequantization": 0,
+        "fp64_reference": 1309492175
+      },
+      "method_order": [
+        "avx512",
+        "avx2"
+      ],
+      "methods": {
+        "avx512": {
+          "samples_ns": [
+            1116278,
+            2396904,
+            1452557,
+            3872353,
+            1113616,
+            1092233,
+            990895,
+            1392060,
+            1584454,
+            3520888,
+            1693479,
+            4278127,
+            1304682,
+            2820760,
+            1337970,
+            1555047,
+            2923205,
+            1070706,
+            1184546,
+            962208,
+            1038376,
+            938293,
+            2485506,
+            1670917,
+            1632250
+          ],
+          "warmups": 3,
+          "median_ns": 1452557,
+          "p95_ns": 3802059.999999999,
+          "min_ns": 938293,
+          "max_ns": 4278127,
+          "effective_packed_gbps": 12.993891461746424,
+          "representation_bytes": 18874368,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3241869312,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 72163328,
+              "VmRSS": 72163328,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 72163328,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3241910272,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 72167424,
+              "VmRSS": 72167424,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 72167424,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3700041",
+              "1": "2780615",
+              "2": "1052816",
+              "3": "3536142"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 48050,
+              "thermal_zone3/TCPU": 98050,
+              "thermal_zone4/x86_pkg_temp": 94000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3641743",
+                "1": "3088460",
+                "2": "2785466",
+                "3": "2326645"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 95000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3876225",
+                "1": "429993",
+                "2": "1084713",
+                "3": "3560279"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 95000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "4127489",
+                "1": "694210",
+                "2": "1375057",
+                "3": "1652187"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 46050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 96000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 1.9452742620273966e-05,
+          "max_normalized_error": 0.0018569803336535176,
+          "checksum_fp64": 393.63503658771515,
+          "requested_threads": 4
+        },
+        "avx2": {
+          "samples_ns": [
+            1912546,
+            3888478,
+            1770363,
+            4358550,
+            2013478,
+            1075445,
+            1252646,
+            1213501,
+            1497603,
+            3524593,
+            1367054,
+            3948172,
+            1306393,
+            1771087,
+            2684543,
+            6615877,
+            1515686,
+            1425895,
+            1316549,
+            2991384,
+            1872916,
+            4498331,
+            1616134,
+            1805333,
+            1748711
+          ],
+          "warmups": 3,
+          "median_ns": 1771087,
+          "p95_ns": 4470374.8,
+          "min_ns": 1075445,
+          "max_ns": 6615877,
+          "effective_packed_gbps": 10.656940059974467,
+          "representation_bytes": 18874368,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3241910272,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 72167424,
+              "VmRSS": 72167424,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 72167424,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3241959424,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 72179712,
+              "VmRSS": 72179712,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 72179712,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "4131979",
+              "1": "3032618",
+              "2": "635129",
+              "3": "451760"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 46050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 48050,
+              "thermal_zone3/TCPU": 98050,
+              "thermal_zone4/x86_pkg_temp": 97000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3800000",
+                "1": "3657038",
+                "2": "2432039",
+                "3": "968973"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 94000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3632675",
+                "1": "3193163",
+                "2": "1807500",
+                "3": "2900263"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 97000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3193330",
+                "1": "3651147",
+                "2": "948879",
+                "3": "2740811"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 96000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 1.9452742620273966e-05,
+          "max_normalized_error": 0.0018957490945041783,
+          "checksum_fp64": 393.63501369953156,
+          "requested_threads": 4
+        }
+      }
+    },
+    {
+      "shape": [
+        4864,
+        896
+      ],
+      "seed": 42044,
+      "packed_bytes": 2451456,
+      "dense_bytes": 0,
+      "working_set_estimate_bytes": 4012032,
+      "before": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3241963520,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681093632
+        },
+        "process_bytes": {
+          "VmHWM": 71983104,
+          "VmRSS": 53305344,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122564,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 71983104,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "after": {
+        "memory_bytes": {
+          "MemTotal": 8049094656,
+          "MemAvailable": 3240923136,
+          "SwapTotal": 8585732096,
+          "SwapFree": 7681093632
+        },
+        "process_bytes": {
+          "VmHWM": 71983104,
+          "VmRSS": 53334016,
+          "VmSwap": 0
+        },
+        "swap_pages": {
+          "pswpin": 122564,
+          "pswpout": 403812
+        },
+        "peak_rss_bytes": 71983104,
+        "rusage_peak_rss_bytes": 479625216
+      },
+      "setup_ns": {
+        "packed_vectors_allocation": 3922,
+        "preparation": 5086381,
+        "dense_allocation": 0,
+        "dense_dequantization": 0,
+        "fp64_reference": 162516586
+      },
+      "method_order": [
+        "avx512",
+        "avx2"
+      ],
+      "methods": {
+        "avx512": {
+          "samples_ns": [
+            144815,
+            309505,
+            185868,
+            173076,
+            134887,
+            125237,
+            577542,
+            251683,
+            171678,
+            162859,
+            159798,
+            148695,
+            137024,
+            343581,
+            163647,
+            159829,
+            190091,
+            137698,
+            149393,
+            146106,
+            143260,
+            150413,
+            139629,
+            115504,
+            134646
+          ],
+          "warmups": 3,
+          "median_ns": 150413,
+          "p95_ns": 336765.79999999993,
+          "min_ns": 115504,
+          "max_ns": 577542,
+          "effective_packed_gbps": 16.29816571705903,
+          "representation_bytes": 2451456,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3240599552,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 71983104,
+              "VmRSS": 53309440,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 71983104,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3240923136,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 71983104,
+              "VmRSS": 53309440,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 71983104,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3500000",
+              "1": "1939311",
+              "2": "3517919",
+              "3": "424806"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 47050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 48050,
+              "thermal_zone3/TCPU": 98050,
+              "thermal_zone4/x86_pkg_temp": 95000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3599960",
+                "1": "3600000",
+                "2": "2167964",
+                "3": "2908201"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 95000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "3799956",
+                "1": "2983378",
+                "2": "2541861",
+                "3": "1865092"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 95000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3369388",
+                "1": "1396184",
+                "2": "1589571",
+                "3": "1265996"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 93000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 5.114018364338335e-06,
+          "max_normalized_error": 0.002049027758886241,
+          "checksum_fp64": 297.050750464201,
+          "requested_threads": 4
+        },
+        "avx2": {
+          "samples_ns": [
+            122310,
+            2463005,
+            1084768,
+            212606,
+            344711,
+            200565,
+            166752,
+            220311,
+            235068,
+            173243,
+            127393,
+            177971,
+            133921,
+            258320,
+            221666,
+            204660,
+            164309,
+            121099,
+            121534,
+            120866,
+            122026,
+            140095,
+            128465,
+            120218,
+            120947
+          ],
+          "warmups": 3,
+          "median_ns": 166752,
+          "p95_ns": 936756.5999999979,
+          "min_ns": 120218,
+          "max_ns": 2463005,
+          "effective_packed_gbps": 14.701208981001727,
+          "representation_bytes": 2451456,
+          "before": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3240923136,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 71983104,
+              "VmRSS": 53309440,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 71983104,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "after": {
+            "memory_bytes": {
+              "MemTotal": 8049094656,
+              "MemAvailable": 3240923136,
+              "SwapTotal": 8585732096,
+              "SwapFree": 7681093632
+            },
+            "process_bytes": {
+              "VmHWM": 71983104,
+              "VmRSS": 53334016,
+              "VmSwap": 0
+            },
+            "swap_pages": {
+              "pswpin": 122564,
+              "pswpout": 403812
+            },
+            "peak_rss_bytes": 71983104,
+            "rusage_peak_rss_bytes": 479625216
+          },
+          "before_warmup_sensors": {
+            "frequency_khz": {
+              "0": "3800044",
+              "1": "1053495",
+              "2": "630706",
+              "3": "1131812"
+            },
+            "thermal_millicelsius": {
+              "thermal_zone0/TSKN": 47050,
+              "thermal_zone1/INT3400 Thermal": 20000,
+              "thermal_zone2/TMEM": 48050,
+              "thermal_zone3/TCPU": 98050,
+              "thermal_zone4/x86_pkg_temp": 94000
+            }
+          },
+          "sample_sensors": [
+            {
+              "sample": 0,
+              "frequency_khz": {
+                "0": "3799953",
+                "1": "400000",
+                "2": "399097",
+                "3": "400000"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 93000
+              }
+            },
+            {
+              "sample": 12,
+              "frequency_khz": {
+                "0": "4161646",
+                "1": "400716",
+                "2": "795745",
+                "3": "400738"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 94000
+              }
+            },
+            {
+              "sample": 24,
+              "frequency_khz": {
+                "0": "3803189",
+                "1": "1052040",
+                "2": "409763",
+                "3": "3443250"
+              },
+              "thermal_millicelsius": {
+                "thermal_zone0/TSKN": 47050,
+                "thermal_zone1/INT3400 Thermal": 20000,
+                "thermal_zone2/TMEM": 48050,
+                "thermal_zone3/TCPU": 98050,
+                "thermal_zone4/x86_pkg_temp": 95000
+              }
+            }
+          ],
+          "system_swap_delta_pages": {
+            "pswpin": 0,
+            "pswpout": 0
+          },
+          "max_absolute_error": 5.519073020820997e-06,
+          "max_normalized_error": 0.0022411349199185533,
+          "checksum_fp64": 297.0507334470749,
+          "requested_threads": 4
+        }
+      }
+    }
+  ],
+  "after": {
+    "memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3240923136,
+      "SwapTotal": 8585732096,
+      "SwapFree": 7681093632
+    },
+    "process_bytes": {
+      "VmHWM": 71983104,
+      "VmRSS": 53334016,
+      "VmSwap": 0
+    },
+    "swap_pages": {
+      "pswpin": 122564,
+      "pswpout": 403812
+    },
+    "peak_rss_bytes": 71983104,
+    "rusage_peak_rss_bytes": 479625216
+  },
+  "system_swap_delta_pages": {
+    "pswpin": 1,
+    "pswpout": 0
+  },
+  "loaded_blas": [
+    "libblas.so.3.12.0",
+    "libcblas.so.3.12.0"
+  ]
+}

@@ -1,0 +1,64 @@
+name: Model-free Linux CI
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - preset: portable
+            mode: release
+          - preset: portable-sanitize
+            mode: sanitize
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548 # v6.1.0
+        with:
+          python-version: '3.14'
+      - name: Install local test environment
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --only-binary=:all: -r py/requirements-test.txt
+      - name: Check documentation and shell syntax
+        run: |
+          python -B scripts/check_release_docs.py
+          bash -n scripts/bootstrap.sh scripts/ci_portable.sh
+      - name: Parse README architecture diagram
+        if: matrix.mode == 'release'
+        run: |
+          scratch=$(mktemp -d)
+          npm install --prefix "$scratch" --no-audit --no-fund --ignore-scripts mermaid@11.12.2 jsdom@26.1.0
+          cp scripts/check_architecture.mjs "$scratch/"
+          node "$scratch/check_architecture.mjs" "$GITHUB_WORKSPACE/README.md"
+      - name: Compile C++20
+        run: |
+          cmake --preset "${{ matrix.preset }}"
+          cmake --build --preset "${{ matrix.preset }}"
+      - name: Run eligible native and Python fixtures
+        run: scripts/ci_portable.sh "build/${{ matrix.preset }}" "${{ matrix.mode }}"
+      - name: Exercise unsupported policies on an emulated baseline CPU
+        if: matrix.mode == 'release'
+        run: |
+          package_dir=$(mktemp -d)
+          cd "$package_dir"
+          mkdir -p lists/partial cache/archives/partial
+          printf '%s\n' 'deb [signed-by=/usr/share/keyrings/ubuntu-archive-keyring.gpg] https://archive.ubuntu.com/ubuntu noble universe' > sources.list
+          apt_options=(-o "Dir::Etc::sourcelist=$package_dir/sources.list"
+                       -o Dir::Etc::sourceparts=-
+                       -o "Dir::State::lists=$package_dir/lists"
+                       -o "Dir::Cache=$package_dir/cache"
+                       -o "APT::Sandbox::User=$(id -un)"
+                       -o Debug::NoLocking=1)
+          apt-get "${apt_options[@]}" update
+          apt-get "${apt_options[@]}" download qemu-user-static
+          dpkg-deb -x ./qemu-user-static*.deb unpacked
+          unpacked/usr/bin/qemu-x86_64-static -cpu qemu64 "$GITHUB_WORKSPACE/build/portable/tiger_portable_smoke" --expect-no-simd

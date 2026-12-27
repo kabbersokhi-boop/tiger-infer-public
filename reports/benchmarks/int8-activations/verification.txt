@@ -1,0 +1,14 @@
+Release native and engine Python, then ASan/UBSan native and engine Python
+100% tests passed out of 25
+271 passed in 5.20s
+100% tests passed out of 25
+271 passed in 32.65s
+Native-only
+100% tests passed out of 25
+Release service tests
+42 passed in 7.35s
+ASan/UBSan service tests
+42 passed in 13.63s
+Chromium smoke attempts
+The first launch raced server startup. With readiness polling, the prefill selector matched two labels. The test now uses the prefill control ID.
+Experimental selector, validation and actual native VNNI telemetry passed

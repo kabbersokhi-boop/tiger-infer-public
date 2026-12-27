@@ -1,0 +1,97 @@
+$ scripts/verify.sh
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/release
+ninja: no work to do.
+Test project ./build/release
+    Start 1: native.format
+1/7 Test #1: native.format ....................   Passed    0.00 sec
+    Start 2: native.gemv
+2/7 Test #2: native.gemv ......................   Passed    0.00 sec
+    Start 3: native.validation
+3/7 Test #3: native.validation ................   Passed    0.00 sec
+    Start 4: native.bounds
+4/7 Test #4: native.bounds ....................   Passed    0.00 sec
+    Start 5: native.rmsnorm
+5/7 Test #5: native.rmsnorm ...................   Passed    0.00 sec
+    Start 6: native.swiglu
+6/7 Test #6: native.swiglu ....................   Passed    0.00 sec
+    Start 7: native.placement
+7/7 Test #7: native.placement .................   Passed    0.00 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   0.02 sec
+...............................................................          [100%]
+==================================== PASSES ====================================
+_____________________ test_random_gemv[shape0-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+______________________ test_random_gemv[shape0-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape0-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1, 32) {'max_absolute_error': 3.1094714358914644e-08, 'max_normalized_error': 0.00025782488272764714}
+_____________________ test_random_gemv[shape1-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (3, 96) {'max_absolute_error': 3.6493474908638746e-08, 'max_normalized_error': 0.0002742183898819235}
+______________________ test_random_gemv[shape1-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (3, 96) {'max_absolute_error': 1.5570276445942e-07, 'max_normalized_error': 0.0011699779611866832}
+_____________________ test_random_gemv[shape1-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (3, 96) {'max_absolute_error': 3.277928044553846e-07, 'max_normalized_error': 0.0015173007527275958}
+_____________________ test_random_gemv[shape2-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (9, 448) {'max_absolute_error': 2.3080458877444698e-07, 'max_normalized_error': 0.00028866336834626764}
+______________________ test_random_gemv[shape2-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (9, 448) {'max_absolute_error': 1.3465830477343843e-06, 'max_normalized_error': 0.001390616142057354}
+_____________________ test_random_gemv[shape2-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (9, 448) {'max_absolute_error': 1.6308916812590724e-06, 'max_normalized_error': 0.0017812053365930539}
+_____________________ test_random_gemv[shape3-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (4864, 896) {'max_absolute_error': 1.9060607030496612e-06, 'max_normalized_error': 0.0008473610049220666}
+______________________ test_random_gemv[shape3-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (4864, 896) {'max_absolute_error': 5.167292677299429e-06, 'max_normalized_error': 0.0022980576596285766}
+_____________________ test_random_gemv[shape3-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (4864, 896) {'max_absolute_error': 5.448532771623604e-06, 'max_normalized_error': 0.0023047204552537775}
+_____________________ test_random_gemv[shape4-gemv_scalar] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_scalar (1024, 1536) {'max_absolute_error': 1.9018523289560108e-06, 'max_normalized_error': 0.0005103709580601131}
+______________________ test_random_gemv[shape4-gemv_avx2] ______________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx2 (1024, 1536) {'max_absolute_error': 8.870522009374326e-06, 'max_normalized_error': 0.002307650085968451}
+_____________________ test_random_gemv[shape4-gemv_avx512] _____________________
+----------------------------- Captured stdout call -----------------------------
+gemv_avx512 (1024, 1536) {'max_absolute_error': 7.916847692968076e-06, 'max_normalized_error': 0.002059553455813535}
+63 passed in 1.02s
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build/sanitize
+ninja: no work to do.
+Test project ./build/sanitize
+    Start 1: native.format
+1/7 Test #1: native.format ....................   Passed    0.02 sec
+    Start 2: native.gemv
+2/7 Test #2: native.gemv ......................   Passed    0.02 sec
+    Start 3: native.validation
+3/7 Test #3: native.validation ................   Passed    0.03 sec
+    Start 4: native.bounds
+4/7 Test #4: native.bounds ....................   Passed    0.02 sec
+    Start 5: native.rmsnorm
+5/7 Test #5: native.rmsnorm ...................   Passed    0.02 sec
+    Start 6: native.swiglu
+6/7 Test #6: native.swiglu ....................   Passed    0.02 sec
+    Start 7: native.placement
+7/7 Test #7: native.placement .................   Passed    0.02 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   0.15 sec
+...............................................................          [100%]
+63 passed in 2.32s

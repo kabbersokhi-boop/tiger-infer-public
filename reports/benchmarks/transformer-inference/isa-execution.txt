@@ -1,0 +1,14 @@
+vfmadd231ps -0x80(%rsi),%ymm9,%ymm4
+Executed YMM FMA in avx2_row.
+vfmadd231ps -0x80(%rsi),%zmm0,%zmm3
+Executed ZMM FMA in avx512_row.
+Native fixture exited normally.
+vfmadd231ps -0x60(%rsi),%ymm1,%ymm4
+Executed YMM FMA in q8_avx2_row.
+vfmadd231ps -0x80(%rsi),%zmm1,%zmm2
+Executed ZMM FMA in q8_avx512_row.
+vfmadd132ps -0x200(%rax),%ymm7,%ymm5
+Executed YMM FMA in q6_avx2_row.
+vfmadd132ps -0x400(%rcx),%zmm6,%zmm12
+Executed ZMM FMA in q6_avx512_row.
+Native fixture exited normally.

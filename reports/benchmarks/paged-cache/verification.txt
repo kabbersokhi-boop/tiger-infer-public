@@ -1,0 +1,69 @@
+Accepted speculative decoding baseline, Release and ASan/UBSan via scripts/verify.sh
+100% tests passed out of 18
+227 passed in 3.26s
+100% tests passed out of 18
+227 passed in 23.13s
+
+Accepted speculative decoding baseline native-only CTest
+100% tests passed out of 18
+
+Accepted speculative decoding real-model regressions in fresh processes
+2 passed in 19.96s
+1 passed in 15.02s
+1 passed in 29.43s
+1 passed in 0.51s
+2 passed in 5.44s
+1 passed in 15.38s
+
+paged cache Release and ASan/UBSan via scripts/verify.sh
+100% tests passed out of 22
+262 passed in 3.75s
+100% tests passed out of 22
+263 passed in 28.14s
+
+paged cache final Release Python suite after full-capacity case was added
+263 passed in 4.02s
+
+paged cache final Release native suite with three-layer randomized fixture
+100% tests passed out of 22
+
+paged cache final ASan/UBSan native suite, native leak detection enabled
+100% tests passed out of 22
+
+paged cache final native-only suite
+100% tests passed out of 22
+
+paged cache final accepted real-model regressions with the paged implementation present
+
+$ run -m pytest -q tests/real/test_batch_real.py
+..                                                                       [100%]
+2 passed in 14.67s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_real_inference_replay[draft]
+.                                                                        [100%]
+1 passed in 4.32s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_real_inference_replay[target]
+.                                                                        [100%]
+1 passed in 9.74s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_official_incremental_utf8_and_chat_boundaries
+.                                                                        [100%]
+1 passed in 0.52s
+
+$ run -m pytest -q tests/real/test_model_weights.py
+..                                                                       [100%]
+2 passed in 5.57s
+
+$ run -m pytest -q tests/real/test_speculative_real.py
+.                                                                        [100%]
+1 passed in 33.55s
+
+paged cache first real paired delayed verifier on the paged implementation
+1 passed in 35.44s
+
+paged cache final real paired delayed verifier on the published implementation
+1 passed in 42.03s
+
+Network-isolated terminal generation with paging and batched prefill
+4

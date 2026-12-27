@@ -1,0 +1,3925 @@
+{
+  "model": "target",
+  "before": {
+    "process": {
+      "rss_bytes": 52031488,
+      "peak_rss_bytes": 52031488,
+      "anonymous_bytes": 29208576,
+      "file_backed_bytes": 22822912,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3154018304,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6457081856
+    },
+    "system_swap_pages": {
+      "pswpin": 1145069,
+      "pswpout": 1980921
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52031488,
+      "Pss": 43208704,
+      "Pss_Anon": 29208576,
+      "Pss_File": 14000128,
+      "Anonymous": 29208576,
+      "Swap": 0
+    },
+    "minor_faults": 11590,
+    "major_faults": 0
+  },
+  "model_sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+  "prefix_ids": [
+    9707,
+    220,
+    99489
+  ],
+  "candidate_ids": [
+    11,
+    17,
+    3837,
+    6313,
+    151645,
+    198,
+    108386,
+    0
+  ],
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "initial_mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "native": {
+    "avx2": {
+      "sizes": {
+        "1": [
+          {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 0.9999999999999999,
+            "normalized_max": 0.0,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.144057273864746
+          }
+        ],
+        "2": [
+          {
+            "max_absolute": 0.00027358531951904297,
+            "relative_l2": 2.375478647632735e-05,
+            "cosine": 0.999999999729561,
+            "normalized_max": 1.903890480321952e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.144057273864746
+          },
+          {
+            "max_absolute": 0.00044524669647216797,
+            "relative_l2": 4.5389149315477926e-05,
+            "cosine": 0.9999999989731959,
+            "normalized_max": 2.4889924558538705e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.794534683227539
+          }
+        ],
+        "4": [
+          {
+            "max_absolute": 0.00027358531951904297,
+            "relative_l2": 2.375478647632735e-05,
+            "cosine": 0.999999999729561,
+            "normalized_max": 1.903890480321952e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.144057273864746
+          },
+          {
+            "max_absolute": 0.00044524669647216797,
+            "relative_l2": 4.5389149315477926e-05,
+            "cosine": 0.9999999989731959,
+            "normalized_max": 2.4889924558538705e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.794534683227539
+          },
+          {
+            "max_absolute": 0.0013643503189086914,
+            "relative_l2": 0.00010958048291618132,
+            "cosine": 0.9999999941099705,
+            "normalized_max": 0.00010097111539725434,
+            "top_10_overlap": 10,
+            "actual_top1": 18,
+            "reference_top1": 18,
+            "reference_margin": 0.6510124206542969
+          },
+          {
+            "max_absolute": 0.0013027191162109375,
+            "relative_l2": 0.00010295146862473274,
+            "cosine": 0.9999999947928135,
+            "normalized_max": 9.657377320731045e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 1.1850919723510742
+          }
+        ],
+        "8": [
+          {
+            "max_absolute": 0.00027358531951904297,
+            "relative_l2": 2.375478647632735e-05,
+            "cosine": 0.999999999729561,
+            "normalized_max": 1.903890480321952e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.144057273864746
+          },
+          {
+            "max_absolute": 0.00044524669647216797,
+            "relative_l2": 4.5389149315477926e-05,
+            "cosine": 0.9999999989731959,
+            "normalized_max": 2.4889924558538705e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.794534683227539
+          },
+          {
+            "max_absolute": 0.0013643503189086914,
+            "relative_l2": 0.00010958048291618132,
+            "cosine": 0.9999999941099705,
+            "normalized_max": 0.00010097111539725434,
+            "top_10_overlap": 10,
+            "actual_top1": 18,
+            "reference_top1": 18,
+            "reference_margin": 0.6510124206542969
+          },
+          {
+            "max_absolute": 0.0013027191162109375,
+            "relative_l2": 0.00010295146862473274,
+            "cosine": 0.9999999947928135,
+            "normalized_max": 9.657377320731045e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 1.1850919723510742
+          },
+          {
+            "max_absolute": 0.0027060508728027344,
+            "relative_l2": 0.00016560493148848213,
+            "cosine": 0.9999999896559082,
+            "normalized_max": 0.00019267541441341115,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 0.4106130599975586
+          },
+          {
+            "max_absolute": 0.00339508056640625,
+            "relative_l2": 0.00026617540536430463,
+            "cosine": 0.999999966117191,
+            "normalized_max": 0.00023710729104919976,
+            "top_10_overlap": 10,
+            "actual_top1": 18493,
+            "reference_top1": 18493,
+            "reference_margin": 0.37675952911376953
+          },
+          {
+            "max_absolute": 0.004089832305908203,
+            "relative_l2": 0.00028839076863627076,
+            "cosine": 0.9999999675330139,
+            "normalized_max": 0.00024741233866707834,
+            "top_10_overlap": 10,
+            "actual_top1": 3837,
+            "reference_top1": 3837,
+            "reference_margin": 1.5095195770263672
+          },
+          {
+            "max_absolute": 0.0028963088989257812,
+            "relative_l2": 0.0001755958148852371,
+            "cosine": 0.9999999848135193,
+            "normalized_max": 0.0002105910883426495,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 0.8307065963745117
+          }
+        ]
+      },
+      "post_commit_continuations": [
+        {
+          "accepted": 0,
+          "max_absolute": 0.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0,
+          "normalized_max": 0.0,
+          "top_10_overlap": 10,
+          "actual_top1": 4337,
+          "reference_top1": 4337,
+          "reference_margin": 0.6023883819580078
+        },
+        {
+          "accepted": 1,
+          "max_absolute": 0.0007255077362060547,
+          "relative_l2": 5.089284219460391e-05,
+          "cosine": 0.9999999987067897,
+          "normalized_max": 4.822241986600157e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 4337,
+          "reference_top1": 4337,
+          "reference_margin": 1.1035633087158203
+        },
+        {
+          "accepted": 7,
+          "max_absolute": 0.0037255287170410156,
+          "relative_l2": 0.0002031834595703626,
+          "cosine": 0.9999999835268769,
+          "normalized_max": 0.0002427817109954852,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.8111095428466797
+        },
+        {
+          "accepted": 8,
+          "max_absolute": 0.0043277740478515625,
+          "relative_l2": 0.00021804741324969677,
+          "cosine": 0.9999999771156041,
+          "normalized_max": 0.00027977130760904593,
+          "top_10_overlap": 10,
+          "actual_top1": 4337,
+          "reference_top1": 4337,
+          "reference_margin": 0.27928638458251953
+        }
+      ],
+      "metrics": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 20424.807562,
+        "thermal_samples": 2447,
+        "thermal_pauses": 16,
+        "paced_waits": 755,
+        "host_swapout_pages": 2,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 12,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 39757824,
+        "evaluated_tokens": 106,
+        "staged_tokens": 0,
+        "computed_stage_tokens": 55,
+        "committed_tokens": 67,
+        "rejected_tokens": 39,
+        "failed_stages": 0,
+        "batch_workspace_bytes": 8376320,
+        "staged_logit_bytes": 4861952,
+        "diagnostic_bytes": 2392064,
+        "staged_kv_bytes": 0,
+        "output_calls": 80,
+        "attention_ms": 1547.3187560000072,
+        "ffn_ms": 6216.692697999988,
+        "output_ms": 739.394013,
+        "guarded_wall_ms": 31929.874403
+      },
+      "before_metrics": {
+        "peak_millicelsius": 83000,
+        "cooldown_ms": 163.24150999999998,
+        "thermal_samples": 74,
+        "thermal_pauses": 0,
+        "paced_waits": 15,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 3,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 39757824,
+        "evaluated_tokens": 3,
+        "staged_tokens": 0,
+        "computed_stage_tokens": 0,
+        "committed_tokens": 3,
+        "rejected_tokens": 0,
+        "failed_stages": 0,
+        "batch_workspace_bytes": 8376320,
+        "staged_logit_bytes": 4861952,
+        "diagnostic_bytes": 2392064,
+        "staged_kv_bytes": 0,
+        "output_calls": 1,
+        "attention_ms": 50.520897999999995,
+        "ffn_ms": 190.07391500000006,
+        "output_ms": 16.484049,
+        "guarded_wall_ms": 558.767965
+      }
+    },
+    "avx512": {
+      "sizes": {
+        "1": [
+          {
+            "max_absolute": 0.0,
+            "relative_l2": 0.0,
+            "cosine": 1.0,
+            "normalized_max": 0.0,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.1441144943237305
+          }
+        ],
+        "2": [
+          {
+            "max_absolute": 0.0004589557647705078,
+            "relative_l2": 3.763423644671865e-05,
+            "cosine": 0.999999999311014,
+            "normalized_max": 3.193884837107228e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.1441144943237305
+          },
+          {
+            "max_absolute": 0.0006529092788696289,
+            "relative_l2": 7.049148952442276e-05,
+            "cosine": 0.9999999976453384,
+            "normalized_max": 3.649845364375185e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.7946319580078125
+          }
+        ],
+        "4": [
+          {
+            "max_absolute": 0.0004589557647705078,
+            "relative_l2": 3.763423644671865e-05,
+            "cosine": 0.999999999311014,
+            "normalized_max": 3.193884837107228e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.1441144943237305
+          },
+          {
+            "max_absolute": 0.0006529092788696289,
+            "relative_l2": 7.049148952442276e-05,
+            "cosine": 0.9999999976453384,
+            "normalized_max": 3.649845364375185e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.7946319580078125
+          },
+          {
+            "max_absolute": 0.0018367767333984375,
+            "relative_l2": 0.00014681569038459396,
+            "cosine": 0.9999999893838176,
+            "normalized_max": 0.00013594254557004463,
+            "top_10_overlap": 10,
+            "actual_top1": 18,
+            "reference_top1": 18,
+            "reference_margin": 0.6504745483398438
+          },
+          {
+            "max_absolute": 0.0026521682739257812,
+            "relative_l2": 0.0001860812006261524,
+            "cosine": 0.9999999826924898,
+            "normalized_max": 0.0001966154568594509,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 1.1849479675292969
+          }
+        ],
+        "8": [
+          {
+            "max_absolute": 0.0004589557647705078,
+            "relative_l2": 3.763423644671865e-05,
+            "cosine": 0.999999999311014,
+            "normalized_max": 3.193884837107228e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 1.1441144943237305
+          },
+          {
+            "max_absolute": 0.0006529092788696289,
+            "relative_l2": 7.049148952442276e-05,
+            "cosine": 0.9999999976453384,
+            "normalized_max": 3.649845364375185e-05,
+            "top_10_overlap": 10,
+            "actual_top1": 15,
+            "reference_top1": 15,
+            "reference_margin": 3.7946319580078125
+          },
+          {
+            "max_absolute": 0.0018367767333984375,
+            "relative_l2": 0.00014681569038459396,
+            "cosine": 0.9999999893838176,
+            "normalized_max": 0.00013594254557004463,
+            "top_10_overlap": 10,
+            "actual_top1": 18,
+            "reference_top1": 18,
+            "reference_margin": 0.6504745483398438
+          },
+          {
+            "max_absolute": 0.0026521682739257812,
+            "relative_l2": 0.0001860812006261524,
+            "cosine": 0.9999999826924898,
+            "normalized_max": 0.0001966154568594509,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 1.1849479675292969
+          },
+          {
+            "max_absolute": 0.0030558109283447266,
+            "relative_l2": 0.00020680468828244012,
+            "cosine": 0.9999999857587619,
+            "normalized_max": 0.0002175587588575797,
+            "top_10_overlap": 10,
+            "actual_top1": 198,
+            "reference_top1": 198,
+            "reference_margin": 0.4110984802246094
+          },
+          {
+            "max_absolute": 0.0033974647521972656,
+            "relative_l2": 0.0002936501573854866,
+            "cosine": 0.9999999592093303,
+            "normalized_max": 0.0002372892080868162,
+            "top_10_overlap": 10,
+            "actual_top1": 18493,
+            "reference_top1": 18493,
+            "reference_margin": 0.37670421600341797
+          },
+          {
+            "max_absolute": 0.0041315555572509766,
+            "relative_l2": 0.0002711167472824434,
+            "cosine": 0.9999999677099026,
+            "normalized_max": 0.00024993636567341736,
+            "top_10_overlap": 10,
+            "actual_top1": 3837,
+            "reference_top1": 3837,
+            "reference_margin": 1.5102949142456055
+          },
+          {
+            "max_absolute": 0.004725337028503418,
+            "relative_l2": 0.0002938946829047687,
+            "cosine": 0.9999999654689833,
+            "normalized_max": 0.00034357968583612313,
+            "top_10_overlap": 10,
+            "actual_top1": 220,
+            "reference_top1": 220,
+            "reference_margin": 0.8300580978393555
+          }
+        ]
+      },
+      "post_commit_continuations": [
+        {
+          "accepted": 2,
+          "max_absolute": 0.0013585090637207031,
+          "relative_l2": 0.00012997006625814687,
+          "cosine": 0.9999999916837214,
+          "normalized_max": 8.340797795991757e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.5357093811035156
+        },
+        {
+          "accepted": 8,
+          "max_absolute": 0.005555152893066406,
+          "relative_l2": 0.000333569861006671,
+          "cosine": 0.9999999586375885,
+          "normalized_max": 0.0003591141981300538,
+          "top_10_overlap": 10,
+          "actual_top1": 4337,
+          "reference_top1": 4337,
+          "reference_margin": 0.27807140350341797
+        }
+      ],
+      "metrics": {
+        "peak_millicelsius": 93000,
+        "cooldown_ms": 13491.418051000006,
+        "thermal_samples": 1687,
+        "thermal_pauses": 8,
+        "paced_waits": 630,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 12,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 39757824,
+        "evaluated_tokens": 72,
+        "staged_tokens": 0,
+        "computed_stage_tokens": 39,
+        "committed_tokens": 43,
+        "rejected_tokens": 29,
+        "failed_stages": 0,
+        "batch_workspace_bytes": 8376320,
+        "staged_logit_bytes": 4861952,
+        "diagnostic_bytes": 2392064,
+        "staged_kv_bytes": 0,
+        "output_calls": 56,
+        "attention_ms": 1108.7228899999998,
+        "ffn_ms": 4031.106186999992,
+        "output_ms": 476.34421299999985,
+        "guarded_wall_ms": 21185.6919
+      },
+      "before_metrics": {
+        "peak_millicelsius": 84000,
+        "cooldown_ms": 141.087548,
+        "thermal_samples": 72,
+        "thermal_pauses": 0,
+        "paced_waits": 15,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx512",
+        "head_kernel": "avx512",
+        "length": 3,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 39757824,
+        "evaluated_tokens": 3,
+        "staged_tokens": 0,
+        "computed_stage_tokens": 0,
+        "committed_tokens": 3,
+        "rejected_tokens": 0,
+        "failed_stages": 0,
+        "batch_workspace_bytes": 8376320,
+        "staged_logit_bytes": 4861952,
+        "diagnostic_bytes": 2392064,
+        "staged_kv_bytes": 0,
+        "output_calls": 1,
+        "attention_ms": 49.88816400000001,
+        "ffn_ms": 186.87348400000008,
+        "output_ms": 17.915197,
+        "guarded_wall_ms": 526.605761
+      }
+    }
+  },
+  "reference": {
+    "avx2": [
+      {
+        "position": 3,
+        "candidate": 11,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 1.0386287119499695e-07,
+              "cosine": 0.9999999999999931,
+              "normalized_max": 1.8823010339573696e-07
+            },
+            "k": {
+              "max_absolute": 9.5367431640625e-07,
+              "relative_l2": 2.8843605912247022e-09,
+              "cosine": 1.0,
+              "normalized_max": 3.0072331414991243e-09
+            },
+            "v": {
+              "max_absolute": 2.8312206268310547e-07,
+              "relative_l2": 2.797151680226412e-07,
+              "cosine": 0.9999999999999617,
+              "normalized_max": 1.0408920238657476e-07
+            },
+            "attention": {
+              "max_absolute": 3.635883331298828e-06,
+              "relative_l2": 9.79001818549471e-07,
+              "cosine": 0.9999999999995305,
+              "normalized_max": 1.209930474618039e-06
+            },
+            "attention_residual": {
+              "max_absolute": 1.430511474609375e-06,
+              "relative_l2": 8.371471201349667e-07,
+              "cosine": 0.9999999999996597,
+              "normalized_max": 4.0613920014945925e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 2.302229404449463e-06,
+              "relative_l2": 1.2737353467912343e-06,
+              "cosine": 0.9999999999991936,
+              "normalized_max": 7.445078738381726e-07
+            },
+            "swiglu": {
+              "max_absolute": 4.172325134277344e-06,
+              "relative_l2": 1.3626715937590977e-06,
+              "cosine": 0.9999999999990783,
+              "normalized_max": 1.6917550721475535e-06
+            },
+            "residual": {
+              "max_absolute": 1.9073486328125e-06,
+              "relative_l2": 7.405662723854446e-07,
+              "cosine": 0.999999999999738,
+              "normalized_max": 3.0959752321981424e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0004923343658447266,
+              "relative_l2": 8.236812324715598e-05,
+              "cosine": 0.9999999967234964,
+              "normalized_max": 5.258934126871264e-05
+            },
+            "q": {
+              "max_absolute": 0.00028574466705322266,
+              "relative_l2": 3.324774586182749e-05,
+              "cosine": 0.9999999994474922,
+              "normalized_max": 2.122089877314344e-05
+            },
+            "k": {
+              "max_absolute": 0.0004982948303222656,
+              "relative_l2": 6.558767106464227e-05,
+              "cosine": 0.9999999979038132,
+              "normalized_max": 6.396200228610602e-05
+            },
+            "v": {
+              "max_absolute": 0.0002937912940979004,
+              "relative_l2": 9.876656604955388e-05,
+              "cosine": 0.9999999952784796,
+              "normalized_max": 7.511009137068709e-05
+            },
+            "attention": {
+              "max_absolute": 0.000702977180480957,
+              "relative_l2": 0.00019229385043365558,
+              "cosine": 0.999999984157318,
+              "normalized_max": 0.0002206476676939112
+            },
+            "attention_residual": {
+              "max_absolute": 0.0002906322479248047,
+              "relative_l2": 4.9969533401604246e-05,
+              "cosine": 0.9999999987546984,
+              "normalized_max": 1.3273158776595861e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0002475455403327942,
+              "relative_l2": 9.430500909708237e-05,
+              "cosine": 0.9999999956607567,
+              "normalized_max": 6.127359131930568e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.00047850608825683594,
+              "relative_l2": 0.00012142883126593243,
+              "cosine": 0.9999999930968964,
+              "normalized_max": 0.00011093325432954748
+            },
+            "residual": {
+              "max_absolute": 0.0003116130828857422,
+              "relative_l2": 4.629362340415155e-05,
+              "cosine": 0.9999999989558209,
+              "normalized_max": 1.0878447177656378e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0004322528839111328,
+              "relative_l2": 7.476337379680448e-05,
+              "cosine": 0.9999999972096294,
+              "normalized_max": 7.786276209322934e-05
+            },
+            "q": {
+              "max_absolute": 0.0002582073211669922,
+              "relative_l2": 6.372850531956661e-05,
+              "cosine": 0.9999999979699064,
+              "normalized_max": 3.510549639269145e-05
+            },
+            "k": {
+              "max_absolute": 0.0001533031463623047,
+              "relative_l2": 3.09532328034269e-05,
+              "cosine": 0.9999999995294835,
+              "normalized_max": 1.866658894243526e-05
+            },
+            "v": {
+              "max_absolute": 0.0002732276916503906,
+              "relative_l2": 0.0001013627480944995,
+              "cosine": 0.9999999948836217,
+              "normalized_max": 3.21684932906516e-05
+            },
+            "attention": {
+              "max_absolute": 0.0006753206253051758,
+              "relative_l2": 0.00013589650170823636,
+              "cosine": 0.9999999907674175,
+              "normalized_max": 8.098096379840717e-05
+            },
+            "attention_residual": {
+              "max_absolute": 0.001861572265625,
+              "relative_l2": 3.531695109228706e-05,
+              "cosine": 0.9999999993815807,
+              "normalized_max": 9.443081862773288e-06
+            },
+            "ffn_norm": {
+              "max_absolute": 0.00041675567626953125,
+              "relative_l2": 7.505954626207963e-05,
+              "cosine": 0.9999999971859949,
+              "normalized_max": 3.347529308883041e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0012903213500976562,
+              "relative_l2": 5.824863460596383e-05,
+              "cosine": 0.99999999842299,
+              "normalized_max": 3.182950938516492e-05
+            },
+            "residual": {
+              "max_absolute": 0.0060272216796875,
+              "relative_l2": 4.464702588562083e-05,
+              "cosine": 0.9999999992057315,
+              "normalized_max": 3.45482842447404e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0060272216796875,
+          "relative_l2": 4.464702588562083e-05,
+          "cosine": 0.9999999992057315,
+          "normalized_max": 3.45482842447404e-05
+        },
+        "hidden": {
+          "max_absolute": 0.003086090087890625,
+          "relative_l2": 5.495432083801822e-05,
+          "cosine": 0.9999999988349904,
+          "normalized_max": 8.968693384430127e-05
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0007011890411376953,
+          "relative_l2": 5.845064196921368e-05,
+          "cosine": 0.9999999983774494,
+          "normalized_max": 4.879654545014108e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 1.1440258026123047
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0007560253143310547,
+          "relative_l2": 5.6986977438847674e-05,
+          "cosine": 0.9999999984101557,
+          "normalized_max": 5.261266427147139e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 1.1440258026123047
+        }
+      },
+      {
+        "position": 4,
+        "candidate": 17,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 2.288818359375e-05,
+              "relative_l2": 1.402656735841091e-07,
+              "cosine": 0.999999999999991,
+              "normalized_max": 2.553422057940721e-07
+            },
+            "k": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 1.5821651785118696e-08,
+              "cosine": 0.9999999999999997,
+              "normalized_max": 4.7827383702455516e-08
+            },
+            "v": {
+              "max_absolute": 3.2782554626464844e-07,
+              "relative_l2": 1.82121429753226e-07,
+              "cosine": 0.9999999999999845,
+              "normalized_max": 8.270009121669697e-08
+            },
+            "attention": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 2.0808006746767426e-06,
+              "cosine": 0.9999999999978474,
+              "normalized_max": 3.8485221674876844e-06
+            },
+            "attention_residual": {
+              "max_absolute": 4.410743713378906e-06,
+              "relative_l2": 2.188974959927654e-06,
+              "cosine": 0.9999999999976042,
+              "normalized_max": 1.0913568314454238e-06
+            },
+            "ffn_norm": {
+              "max_absolute": 6.4373016357421875e-06,
+              "relative_l2": 3.032378110905734e-06,
+              "cosine": 0.9999999999954128,
+              "normalized_max": 2.2739747048107112e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.2159347534179688e-05,
+              "relative_l2": 3.3936450808780755e-06,
+              "cosine": 0.9999999999943731,
+              "normalized_max": 3.300025720788706e-06
+            },
+            "residual": {
+              "max_absolute": 3.1888484954833984e-06,
+              "relative_l2": 1.869965036711252e-06,
+              "cosine": 0.9999999999982734,
+              "normalized_max": 9.076485421976835e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.00040793418884277344,
+              "relative_l2": 8.425600418686237e-05,
+              "cosine": 0.9999999964867219,
+              "normalized_max": 4.053155799897759e-05
+            },
+            "q": {
+              "max_absolute": 0.000367581844329834,
+              "relative_l2": 3.0368387000618947e-05,
+              "cosine": 0.9999999995392117,
+              "normalized_max": 2.175389181251663e-05
+            },
+            "k": {
+              "max_absolute": 0.0009875297546386719,
+              "relative_l2": 7.859474059011767e-05,
+              "cosine": 0.9999999969114706,
+              "normalized_max": 0.00015125958847751053
+            },
+            "v": {
+              "max_absolute": 0.0002124309539794922,
+              "relative_l2": 7.792543381311817e-05,
+              "cosine": 0.9999999969701509,
+              "normalized_max": 6.136039930675834e-05
+            },
+            "attention": {
+              "max_absolute": 0.0006997771561145782,
+              "relative_l2": 0.0002320279474986002,
+              "cosine": 0.9999999775863785,
+              "normalized_max": 0.00019817438145412641
+            },
+            "attention_residual": {
+              "max_absolute": 0.0003986358642578125,
+              "relative_l2": 5.0299949659681406e-05,
+              "cosine": 0.9999999987351225,
+              "normalized_max": 1.7395034491690044e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0002701282501220703,
+              "relative_l2": 0.0001092212958158701,
+              "cosine": 0.999999994133546,
+              "normalized_max": 9.435359914843587e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0002886652946472168,
+              "relative_l2": 0.0001304334028581496,
+              "cosine": 0.9999999916874065,
+              "normalized_max": 0.00011267173890345062
+            },
+            "residual": {
+              "max_absolute": 0.00024509429931640625,
+              "relative_l2": 4.414103609750528e-05,
+              "cosine": 0.9999999990324746,
+              "normalized_max": 9.730356303688282e-06
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0004423856735229492,
+              "relative_l2": 6.319852291029211e-05,
+              "cosine": 0.9999999980171508,
+              "normalized_max": 6.537478159079975e-05
+            },
+            "q": {
+              "max_absolute": 0.0002497434616088867,
+              "relative_l2": 4.5492508866484104e-05,
+              "cosine": 0.9999999989674295,
+              "normalized_max": 3.140298462359978e-05
+            },
+            "k": {
+              "max_absolute": 0.00023584067821502686,
+              "relative_l2": 3.845434521382073e-05,
+              "cosine": 0.9999999992757793,
+              "normalized_max": 3.509143079277198e-05
+            },
+            "v": {
+              "max_absolute": 0.00035178661346435547,
+              "relative_l2": 4.99333825708975e-05,
+              "cosine": 0.9999999987868102,
+              "normalized_max": 4.283299862342203e-05
+            },
+            "attention": {
+              "max_absolute": 0.0015959739685058594,
+              "relative_l2": 0.00017503544348932727,
+              "cosine": 0.999999984820069,
+              "normalized_max": 0.00019068195890020436
+            },
+            "attention_residual": {
+              "max_absolute": 0.0027923583984375,
+              "relative_l2": 3.9360891166979366e-05,
+              "cosine": 0.9999999992622481,
+              "normalized_max": 1.4711370152704022e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.000484466552734375,
+              "relative_l2": 7.569616071501305e-05,
+              "cosine": 0.9999999972955852,
+              "normalized_max": 5.2842538493136766e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0009736418724060059,
+              "relative_l2": 7.097550865089402e-05,
+              "cosine": 0.9999999975884455,
+              "normalized_max": 4.764915659096786e-05
+            },
+            "residual": {
+              "max_absolute": 0.0020875930786132812,
+              "relative_l2": 3.730416240923172e-05,
+              "cosine": 0.9999999993539609,
+              "normalized_max": 1.1155075960105004e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0020875930786132812,
+          "relative_l2": 3.730416240923172e-05,
+          "cosine": 0.9999999993539609,
+          "normalized_max": 1.1155075960105004e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0020961761474609375,
+          "relative_l2": 5.1405952636608934e-05,
+          "cosine": 0.9999999986892337,
+          "normalized_max": 5.789923657301426e-05
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0005440711975097656,
+          "relative_l2": 5.4739789433581736e-05,
+          "cosine": 0.9999999985695035,
+          "normalized_max": 3.041441655073114e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 15,
+          "reference_top1": 15,
+          "reference_margin": 3.7944278717041016
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0006666183471679688,
+          "relative_l2": 6.789338768704814e-05,
+          "cosine": 0.9999999977971376,
+          "normalized_max": 3.726499065549705e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 15,
+          "reference_top1": 15,
+          "reference_margin": 3.7944278717041016
+        }
+      },
+      {
+        "position": 5,
+        "candidate": 3837,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 0.9999999999999999,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 8.360526100301278e-08,
+              "cosine": 0.9999999999999964,
+              "normalized_max": 1.6469765134561275e-07
+            },
+            "k": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.492082460254387e-09,
+              "cosine": 1.0,
+              "normalized_max": 2.424390532464044e-08
+            },
+            "v": {
+              "max_absolute": 3.2782554626464844e-07,
+              "relative_l2": 2.7242052378942506e-07,
+              "cosine": 0.9999999999999639,
+              "normalized_max": 1.6080825621164285e-07
+            },
+            "attention": {
+              "max_absolute": 9.231269359588623e-06,
+              "relative_l2": 1.9029581209489591e-06,
+              "cosine": 0.999999999998212,
+              "normalized_max": 3.564035365724453e-06
+            },
+            "attention_residual": {
+              "max_absolute": 2.1457672119140625e-06,
+              "relative_l2": 1.4985085559514873e-06,
+              "cosine": 0.9999999999988989,
+              "normalized_max": 5.606593902629785e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 5.260109901428223e-06,
+              "relative_l2": 3.1364315954791273e-06,
+              "cosine": 0.9999999999951195,
+              "normalized_max": 1.5312791485275878e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.3828277587890625e-05,
+              "relative_l2": 3.288753469740185e-06,
+              "cosine": 0.9999999999947178,
+              "normalized_max": 2.283910019300615e-06
+            },
+            "residual": {
+              "max_absolute": 5.245208740234375e-06,
+              "relative_l2": 1.92314416875238e-06,
+              "cosine": 0.9999999999983014,
+              "normalized_max": 1.0372261404749307e-06
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0007329732179641724,
+              "relative_l2": 0.0001361874499733402,
+              "cosine": 0.9999999909766415,
+              "normalized_max": 9.232317164946899e-05
+            },
+            "q": {
+              "max_absolute": 0.0008113384246826172,
+              "relative_l2": 5.5357968500203015e-05,
+              "cosine": 0.9999999984826522,
+              "normalized_max": 6.565712771308834e-05
+            },
+            "k": {
+              "max_absolute": 0.0014486312866210938,
+              "relative_l2": 0.00012318655492942463,
+              "cosine": 0.9999999944190919,
+              "normalized_max": 0.00016980376988962197
+            },
+            "v": {
+              "max_absolute": 0.0005379617214202881,
+              "relative_l2": 0.00011924930682744657,
+              "cosine": 0.9999999929400394,
+              "normalized_max": 0.00012300729678385016
+            },
+            "attention": {
+              "max_absolute": 0.0019500255584716797,
+              "relative_l2": 0.0005279684769771022,
+              "cosine": 0.9999998890844599,
+              "normalized_max": 0.0005426567049784026
+            },
+            "attention_residual": {
+              "max_absolute": 0.0021762847900390625,
+              "relative_l2": 0.0001232475066911966,
+              "cosine": 0.9999999924285906,
+              "normalized_max": 9.097816356629936e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0006326735019683838,
+              "relative_l2": 0.00024274816988453844,
+              "cosine": 0.9999999718364214,
+              "normalized_max": 0.00015522642980001156
+            },
+            "swiglu": {
+              "max_absolute": 0.0005983561277389526,
+              "relative_l2": 0.0002911214401486125,
+              "cosine": 0.9999999596033449,
+              "normalized_max": 0.0003052426479508948
+            },
+            "residual": {
+              "max_absolute": 0.0023288726806640625,
+              "relative_l2": 0.00011361213452454253,
+              "cosine": 0.9999999936337931,
+              "normalized_max": 7.963268007795786e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0006399154663085938,
+              "relative_l2": 0.00013857227723889704,
+              "cosine": 0.9999999904029344,
+              "normalized_max": 9.828243750698029e-05
+            },
+            "q": {
+              "max_absolute": 0.0003695487976074219,
+              "relative_l2": 6.952492093105828e-05,
+              "cosine": 0.9999999975941763,
+              "normalized_max": 5.0416249567070785e-05
+            },
+            "k": {
+              "max_absolute": 0.0003140866756439209,
+              "relative_l2": 4.961586825256676e-05,
+              "cosine": 0.9999999987706365,
+              "normalized_max": 3.914086808451165e-05
+            },
+            "v": {
+              "max_absolute": 0.0007650852203369141,
+              "relative_l2": 0.0002574483609527303,
+              "cosine": 0.9999999668999139,
+              "normalized_max": 9.061333907415475e-05
+            },
+            "attention": {
+              "max_absolute": 0.0008574724197387695,
+              "relative_l2": 0.00016292468967550678,
+              "cosine": 0.9999999868089275,
+              "normalized_max": 0.00010286135610535702
+            },
+            "attention_residual": {
+              "max_absolute": 0.0032482147216796875,
+              "relative_l2": 5.906757992431006e-05,
+              "cosine": 0.9999999982659983,
+              "normalized_max": 1.7819205483167286e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0013322830200195312,
+              "relative_l2": 0.00013901797004080315,
+              "cosine": 0.9999999903703494,
+              "normalized_max": 8.497133783569912e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0021381378173828125,
+              "relative_l2": 0.0001281922639362416,
+              "cosine": 0.999999991783429,
+              "normalized_max": 0.00012339211868890866
+            },
+            "residual": {
+              "max_absolute": 0.0036954879760742188,
+              "relative_l2": 6.424632669959397e-05,
+              "cosine": 0.999999997973282,
+              "normalized_max": 2.1266660988239507e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0036954879760742188,
+          "relative_l2": 6.424632669959397e-05,
+          "cosine": 0.999999997973282,
+          "normalized_max": 2.1266660988239507e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0027952194213867188,
+          "relative_l2": 9.82611636678423e-05,
+          "cosine": 0.99999999517319,
+          "normalized_max": 6.411962766775717e-05
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0011612772941589355,
+          "relative_l2": 0.00010329969144900813,
+          "cosine": 0.9999999946875373,
+          "normalized_max": 8.594031148724704e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 18,
+          "reference_top1": 18,
+          "reference_margin": 0.6517477035522461
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0012813806533813477,
+          "relative_l2": 0.00011520398427475476,
+          "cosine": 0.9999999936033505,
+          "normalized_max": 9.482855906959077e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 18,
+          "reference_top1": 18,
+          "reference_margin": 0.6517477035522461
+        }
+      },
+      {
+        "position": 6,
+        "candidate": 6313,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.9073486328125e-06,
+              "relative_l2": 8.068660803346951e-08,
+              "cosine": 0.9999999999999961,
+              "normalized_max": 5.848232289915121e-08
+            },
+            "k": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 4.542463711593568e-09,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 1.2047577328579842e-08
+            },
+            "v": {
+              "max_absolute": 2.682209014892578e-07,
+              "relative_l2": 2.257719797715325e-07,
+              "cosine": 0.9999999999999754,
+              "normalized_max": 1.0721223877738022e-07
+            },
+            "attention": {
+              "max_absolute": 6.67572021484375e-06,
+              "relative_l2": 2.375903545406071e-06,
+              "cosine": 0.9999999999972373,
+              "normalized_max": 2.312278496107279e-06
+            },
+            "attention_residual": {
+              "max_absolute": 2.384185791015625e-06,
+              "relative_l2": 1.740583155446053e-06,
+              "cosine": 0.9999999999985432,
+              "normalized_max": 5.889737285912467e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 6.814487278461456e-06,
+              "relative_l2": 3.284425705429749e-06,
+              "cosine": 0.9999999999946281,
+              "normalized_max": 2.440483189015225e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.1444091796875e-05,
+              "relative_l2": 2.72062205420446e-06,
+              "cosine": 0.9999999999963974,
+              "normalized_max": 1.2669380377558093e-06
+            },
+            "residual": {
+              "max_absolute": 2.1904706954956055e-06,
+              "relative_l2": 1.6797024261247221e-06,
+              "cosine": 0.9999999999985898,
+              "normalized_max": 4.3148230126523993e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.000823974609375,
+              "relative_l2": 0.00014800655648076935,
+              "cosine": 0.9999999890650262,
+              "normalized_max": 8.085772830025169e-05
+            },
+            "q": {
+              "max_absolute": 0.0008028745651245117,
+              "relative_l2": 6.535363458244277e-05,
+              "cosine": 0.9999999978672879,
+              "normalized_max": 6.31409675397489e-05
+            },
+            "k": {
+              "max_absolute": 0.00160980224609375,
+              "relative_l2": 0.0001274330515096568,
+              "cosine": 0.9999999918805336,
+              "normalized_max": 0.00022406618129170835
+            },
+            "v": {
+              "max_absolute": 0.0004792213439941406,
+              "relative_l2": 0.00012669893341596706,
+              "cosine": 0.9999999924147103,
+              "normalized_max": 0.00012597997219289828
+            },
+            "attention": {
+              "max_absolute": 0.00041961669921875,
+              "relative_l2": 0.00025381946117180454,
+              "cosine": 0.9999999684595219,
+              "normalized_max": 0.00012579208812078842
+            },
+            "attention_residual": {
+              "max_absolute": 0.001102447509765625,
+              "relative_l2": 9.82805619336626e-05,
+              "cosine": 0.9999999954431867,
+              "normalized_max": 5.0345458691551145e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0005006790161132812,
+              "relative_l2": 0.00017972185299298162,
+              "cosine": 0.9999999839565835,
+              "normalized_max": 9.513670238068271e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0005263090133666992,
+              "relative_l2": 0.00023613607122174456,
+              "cosine": 0.9999999729951877,
+              "normalized_max": 0.00021114408434055995
+            },
+            "residual": {
+              "max_absolute": 0.0011959075927734375,
+              "relative_l2": 9.7142954768757e-05,
+              "cosine": 0.9999999957009641,
+              "normalized_max": 4.7429032513547345e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0005359053611755371,
+              "relative_l2": 0.00010195514958918618,
+              "cosine": 0.9999999948075565,
+              "normalized_max": 7.945637593097669e-05
+            },
+            "q": {
+              "max_absolute": 0.00025260448455810547,
+              "relative_l2": 4.907647896689059e-05,
+              "cosine": 0.999999998802323,
+              "normalized_max": 3.356783611368163e-05
+            },
+            "k": {
+              "max_absolute": 0.00013932585716247559,
+              "relative_l2": 3.662199001093399e-05,
+              "cosine": 0.9999999993301186,
+              "normalized_max": 1.8324243358870886e-05
+            },
+            "v": {
+              "max_absolute": 0.0006555914878845215,
+              "relative_l2": 0.00019750771600728006,
+              "cosine": 0.9999999805308606,
+              "normalized_max": 7.796453793730741e-05
+            },
+            "attention": {
+              "max_absolute": 0.0006372332572937012,
+              "relative_l2": 0.00015230941750502943,
+              "cosine": 0.999999988428293,
+              "normalized_max": 7.639436326645176e-05
+            },
+            "attention_residual": {
+              "max_absolute": 0.0017423629760742188,
+              "relative_l2": 4.404549888117884e-05,
+              "cosine": 0.9999999990408025,
+              "normalized_max": 9.549437968272659e-06
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0003795139491558075,
+              "relative_l2": 9.645431672296744e-05,
+              "cosine": 0.999999995354194,
+              "normalized_max": 2.327845928118878e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0026798248291015625,
+              "relative_l2": 8.980012825855037e-05,
+              "cosine": 0.9999999959832069,
+              "normalized_max": 0.00010198220748000659
+            },
+            "residual": {
+              "max_absolute": 0.0040435791015625,
+              "relative_l2": 5.2134872160457196e-05,
+              "cosine": 0.9999999987023463,
+              "normalized_max": 2.5367836015415603e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0040435791015625,
+          "relative_l2": 5.2134872160457196e-05,
+          "cosine": 0.9999999987023463,
+          "normalized_max": 2.5367836015415603e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0016918182373046875,
+          "relative_l2": 7.103510362220763e-05,
+          "cosine": 0.9999999975796772,
+          "normalized_max": 4.4665355274379225e-05
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0008473396301269531,
+          "relative_l2": 6.599553623033682e-05,
+          "cosine": 0.9999999978260522,
+          "normalized_max": 6.281768088999893e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 1.1847705841064453
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0013010501861572266,
+          "relative_l2": 0.00010239413162072587,
+          "cosine": 0.9999999948160601,
+          "normalized_max": 9.645359724724933e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 1.1847705841064453
+        }
+      },
+      {
+        "position": 7,
+        "candidate": 151645,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 7.757541914736228e-08,
+              "cosine": 0.9999999999999959,
+              "normalized_max": 6.031170294315079e-08
+            },
+            "k": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 2.1193306332605028e-08,
+              "cosine": 1.0,
+              "normalized_max": 4.873821156692278e-08
+            },
+            "v": {
+              "max_absolute": 5.066394805908203e-07,
+              "relative_l2": 2.1306212675380984e-07,
+              "cosine": 0.9999999999999777,
+              "normalized_max": 1.1844786805542936e-07
+            },
+            "attention": {
+              "max_absolute": 8.821487426757812e-06,
+              "relative_l2": 1.1175945796216881e-06,
+              "cosine": 0.9999999999993763,
+              "normalized_max": 2.062375142694064e-06
+            },
+            "attention_residual": {
+              "max_absolute": 1.6689300537109375e-06,
+              "relative_l2": 8.348963234320313e-07,
+              "cosine": 0.9999999999996507,
+              "normalized_max": 5.157980087838928e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 2.771615982055664e-06,
+              "relative_l2": 1.3078765092890212e-06,
+              "cosine": 0.9999999999991457,
+              "normalized_max": 5.212615992476256e-07
+            },
+            "swiglu": {
+              "max_absolute": 1.0609626770019531e-05,
+              "relative_l2": 1.1490869916330664e-06,
+              "cosine": 0.9999999999993393,
+              "normalized_max": 8.912358946398149e-07
+            },
+            "residual": {
+              "max_absolute": 4.76837158203125e-06,
+              "relative_l2": 8.305425610125962e-07,
+              "cosine": 0.9999999999996586,
+              "normalized_max": 3.4477627398625777e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0007028579711914062,
+              "relative_l2": 9.036620913228164e-05,
+              "cosine": 0.9999999959193243,
+              "normalized_max": 4.415972109750748e-05
+            },
+            "q": {
+              "max_absolute": 0.0004532337188720703,
+              "relative_l2": 5.009722901307989e-05,
+              "cosine": 0.9999999987456305,
+              "normalized_max": 3.524603288378851e-05
+            },
+            "k": {
+              "max_absolute": 0.0008132457733154297,
+              "relative_l2": 0.00010718830205380263,
+              "cosine": 0.9999999947156215,
+              "normalized_max": 0.00012040641241275389
+            },
+            "v": {
+              "max_absolute": 0.0002900362014770508,
+              "relative_l2": 8.791180532904764e-05,
+              "cosine": 0.999999996151191,
+              "normalized_max": 5.696864434576019e-05
+            },
+            "attention": {
+              "max_absolute": 0.00032067298889160156,
+              "relative_l2": 0.00015485683920190226,
+              "cosine": 0.9999999880551237,
+              "normalized_max": 0.00010440852377215188
+            },
+            "attention_residual": {
+              "max_absolute": 0.00038242340087890625,
+              "relative_l2": 5.521228030315439e-05,
+              "cosine": 0.9999999984795387,
+              "normalized_max": 2.2617668561700152e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.000276029109954834,
+              "relative_l2": 0.00010886437049839547,
+              "cosine": 0.9999999940968556,
+              "normalized_max": 6.334577761202915e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.00034737586975097656,
+              "relative_l2": 0.00012554077401046528,
+              "cosine": 0.9999999923454395,
+              "normalized_max": 0.00010591526197489438
+            },
+            "residual": {
+              "max_absolute": 0.0005655288696289062,
+              "relative_l2": 4.863306778487938e-05,
+              "cosine": 0.999999998818804,
+              "normalized_max": 3.198438687278779e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0006608963012695312,
+              "relative_l2": 0.00010749144227765956,
+              "cosine": 0.9999999943423424,
+              "normalized_max": 6.885501756349416e-05
+            },
+            "q": {
+              "max_absolute": 0.000347137451171875,
+              "relative_l2": 6.520300891585985e-05,
+              "cosine": 0.9999999978988557,
+              "normalized_max": 5.005441698945922e-05
+            },
+            "k": {
+              "max_absolute": 0.00025773048400878906,
+              "relative_l2": 5.559941741983764e-05,
+              "cosine": 0.9999999984681242,
+              "normalized_max": 5.644396346691877e-05
+            },
+            "v": {
+              "max_absolute": 0.0005359649658203125,
+              "relative_l2": 6.692339531183495e-05,
+              "cosine": 0.9999999977609079,
+              "normalized_max": 5.992214173249839e-05
+            },
+            "attention": {
+              "max_absolute": 0.002026796340942383,
+              "relative_l2": 0.00014821032198864621,
+              "cosine": 0.9999999892234113,
+              "normalized_max": 0.0002456934711952801
+            },
+            "attention_residual": {
+              "max_absolute": 0.0027141571044921875,
+              "relative_l2": 6.797576855380874e-05,
+              "cosine": 0.999999997689758,
+              "normalized_max": 1.7067353269217337e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0006728172302246094,
+              "relative_l2": 0.00014598504478801935,
+              "cosine": 0.9999999896587547,
+              "normalized_max": 8.93080819953261e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.003108978271484375,
+              "relative_l2": 0.00013161102642271624,
+              "cosine": 0.9999999917193692,
+              "normalized_max": 7.482045615140282e-05
+            },
+            "residual": {
+              "max_absolute": 0.00972747802734375,
+              "relative_l2": 0.00014161042562179575,
+              "cosine": 0.9999999908734687,
+              "normalized_max": 0.00013160488806359148
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.00972747802734375,
+          "relative_l2": 0.00014161042562179575,
+          "cosine": 0.9999999908734687,
+          "normalized_max": 0.00013160488806359148
+        },
+        "hidden": {
+          "max_absolute": 0.0067577362060546875,
+          "relative_l2": 0.00016385574447474262,
+          "cosine": 0.9999999874797623,
+          "normalized_max": 0.00022644199547358876
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.002330183982849121,
+          "relative_l2": 0.00013587041482098015,
+          "cosine": 0.9999999935876851,
+          "normalized_max": 0.00016590831112451936,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 0.41078662872314453
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0016825199127197266,
+          "relative_l2": 0.00010108971167586602,
+          "cosine": 0.9999999949147219,
+          "normalized_max": 0.00011979484847861392,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 0.41078662872314453
+        }
+      },
+      {
+        "position": 8,
+        "candidate": 198,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.1444091796875e-05,
+              "relative_l2": 1.1400667665413625e-07,
+              "cosine": 0.999999999999992,
+              "normalized_max": 1.7652585121059663e-07
+            },
+            "k": {
+              "max_absolute": 7.748603820800781e-07,
+              "relative_l2": 2.7472928330410926e-09,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 2.4452820220048777e-09
+            },
+            "v": {
+              "max_absolute": 2.5331974029541016e-07,
+              "relative_l2": 2.5868159506392494e-07,
+              "cosine": 0.9999999999999687,
+              "normalized_max": 1.2094444808068276e-07
+            },
+            "attention": {
+              "max_absolute": 8.493661880493164e-06,
+              "relative_l2": 1.986404376473438e-06,
+              "cosine": 0.9999999999980297,
+              "normalized_max": 2.7734248523311835e-06
+            },
+            "attention_residual": {
+              "max_absolute": 1.430511474609375e-06,
+              "relative_l2": 1.4040719108465152e-06,
+              "cosine": 0.9999999999990127,
+              "normalized_max": 3.022550341331572e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 4.26173210144043e-06,
+              "relative_l2": 2.851042836952184e-06,
+              "cosine": 0.9999999999960811,
+              "normalized_max": 1.6429291363073277e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.633167266845703e-05,
+              "relative_l2": 3.779679300142247e-06,
+              "cosine": 0.9999999999940811,
+              "normalized_max": 2.6601375628976904e-06
+            },
+            "residual": {
+              "max_absolute": 2.86102294921875e-06,
+              "relative_l2": 1.7609932349113757e-06,
+              "cosine": 0.9999999999985469,
+              "normalized_max": 4.273587675428993e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0006761550903320312,
+              "relative_l2": 0.00013213253833464027,
+              "cosine": 0.999999991270794,
+              "normalized_max": 4.951451679732842e-05
+            },
+            "q": {
+              "max_absolute": 0.0007315874099731445,
+              "relative_l2": 5.3267536897584364e-05,
+              "cosine": 0.9999999985970242,
+              "normalized_max": 6.317978233787719e-05
+            },
+            "k": {
+              "max_absolute": 0.0008966922760009766,
+              "relative_l2": 9.656822862422583e-05,
+              "cosine": 0.9999999954436927,
+              "normalized_max": 0.000144645278702723
+            },
+            "v": {
+              "max_absolute": 0.00026166439056396484,
+              "relative_l2": 0.00010828073639782262,
+              "cosine": 0.999999994465179,
+              "normalized_max": 5.3185344164179354e-05
+            },
+            "attention": {
+              "max_absolute": 0.000560760498046875,
+              "relative_l2": 0.00029115950558106343,
+              "cosine": 0.9999999584792626,
+              "normalized_max": 0.00020892381848783924
+            },
+            "attention_residual": {
+              "max_absolute": 0.0003867149353027344,
+              "relative_l2": 8.56390514929938e-05,
+              "cosine": 0.9999999963347245,
+              "normalized_max": 1.6416093520318913e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0005288124084472656,
+              "relative_l2": 0.0001705953780352753,
+              "cosine": 0.9999999854551381,
+              "normalized_max": 7.43568800362706e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.00046133995056152344,
+              "relative_l2": 0.00019826054443532935,
+              "cosine": 0.9999999803571724,
+              "normalized_max": 0.00018264545374227793
+            },
+            "residual": {
+              "max_absolute": 0.00057220458984375,
+              "relative_l2": 7.531976589142931e-05,
+              "cosine": 0.9999999971826624,
+              "normalized_max": 1.7726666152987274e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.001763463020324707,
+              "relative_l2": 0.0002489319449067188,
+              "cosine": 0.9999999691686537,
+              "normalized_max": 0.0002497073833913953
+            },
+            "q": {
+              "max_absolute": 0.0006654858589172363,
+              "relative_l2": 0.00012965934074746325,
+              "cosine": 0.999999991915077,
+              "normalized_max": 9.238033432927029e-05
+            },
+            "k": {
+              "max_absolute": 0.0004426240921020508,
+              "relative_l2": 8.38988353517552e-05,
+              "cosine": 0.9999999965350693,
+              "normalized_max": 5.556051688010205e-05
+            },
+            "v": {
+              "max_absolute": 0.0007628947496414185,
+              "relative_l2": 0.00030404756204805973,
+              "cosine": 0.9999999545034652,
+              "normalized_max": 8.610212277848888e-05
+            },
+            "attention": {
+              "max_absolute": 0.002493619918823242,
+              "relative_l2": 0.0002556053489036004,
+              "cosine": 0.9999999729548451,
+              "normalized_max": 0.0002958709775097321
+            },
+            "attention_residual": {
+              "max_absolute": 0.0052890777587890625,
+              "relative_l2": 0.00010933859573426153,
+              "cosine": 0.9999999942792439,
+              "normalized_max": 3.33615464781564e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0014362335205078125,
+              "relative_l2": 0.00023486073573504392,
+              "cosine": 0.999999973051198,
+              "normalized_max": 8.508541875472461e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.006287097930908203,
+              "relative_l2": 0.00023421586233347656,
+              "cosine": 0.9999999732979448,
+              "normalized_max": 0.0003938440016916324
+            },
+            "residual": {
+              "max_absolute": 0.008846282958984375,
+              "relative_l2": 0.00018380717002995414,
+              "cosine": 0.999999983610763,
+              "normalized_max": 0.0001087275445269536
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.008846282958984375,
+          "relative_l2": 0.00018380717002995414,
+          "cosine": 0.999999983610763,
+          "normalized_max": 0.0001087275445269536
+        },
+        "hidden": {
+          "max_absolute": 0.008548736572265625,
+          "relative_l2": 0.00020911839445762553,
+          "cosine": 0.9999999784592919,
+          "normalized_max": 0.00015817473275457804
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.002982713282108307,
+          "relative_l2": 0.0002264316280173369,
+          "cosine": 0.9999999746076438,
+          "normalized_max": 0.00020831352531967845,
+          "top_10_overlap": 10,
+          "actual_top1": 18493,
+          "reference_top1": 18493,
+          "reference_margin": 0.3769979476928711
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.002025127410888672,
+          "relative_l2": 0.00015092841273071036,
+          "cosine": 0.9999999891711449,
+          "normalized_max": 0.00014143546170335985,
+          "top_10_overlap": 10,
+          "actual_top1": 18493,
+          "reference_top1": 18493,
+          "reference_margin": 0.3769979476928711
+        }
+      },
+      {
+        "position": 9,
+        "candidate": 108386,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 1.1135072654365302e-07,
+              "cosine": 0.9999999999999947,
+              "normalized_max": 1.6944854580528853e-07
+            },
+            "k": {
+              "max_absolute": 7.152557373046875e-07,
+              "relative_l2": 2.8386078101423213e-09,
+              "cosine": 1.0,
+              "normalized_max": 2.2590226448767245e-09
+            },
+            "v": {
+              "max_absolute": 2.2351741790771484e-07,
+              "relative_l2": 1.850021269009059e-07,
+              "cosine": 0.9999999999999833,
+              "normalized_max": 6.830462741811132e-08
+            },
+            "attention": {
+              "max_absolute": 3.11434268951416e-06,
+              "relative_l2": 5.676159743489218e-07,
+              "cosine": 0.9999999999998385,
+              "normalized_max": 9.519662430037314e-07
+            },
+            "attention_residual": {
+              "max_absolute": 6.258487701416016e-07,
+              "relative_l2": 4.984101411010303e-07,
+              "cosine": 0.9999999999998761,
+              "normalized_max": 2.9639565941259463e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 1.6689300537109375e-06,
+              "relative_l2": 7.697825144366565e-07,
+              "cosine": 0.9999999999997038,
+              "normalized_max": 5.917240293802815e-07
+            },
+            "swiglu": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 8.46333855863574e-07,
+              "cosine": 0.9999999999996289,
+              "normalized_max": 7.831633966657993e-07
+            },
+            "residual": {
+              "max_absolute": 1.9073486328125e-06,
+              "relative_l2": 5.97082921360995e-07,
+              "cosine": 0.9999999999998225,
+              "normalized_max": 5.554934868735848e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.000941157341003418,
+              "relative_l2": 0.00015167640560957916,
+              "cosine": 0.9999999885177425,
+              "normalized_max": 0.00012380810975580304
+            },
+            "q": {
+              "max_absolute": 0.0009603500366210938,
+              "relative_l2": 7.298111399081186e-05,
+              "cosine": 0.9999999973718835,
+              "normalized_max": 6.423363027938887e-05
+            },
+            "k": {
+              "max_absolute": 0.0009925365447998047,
+              "relative_l2": 0.00012249957919541584,
+              "cosine": 0.9999999927306992,
+              "normalized_max": 0.00014981360208182967
+            },
+            "v": {
+              "max_absolute": 0.0005195140838623047,
+              "relative_l2": 0.00014319041360020342,
+              "cosine": 0.9999999902695945,
+              "normalized_max": 0.00012349740105698813
+            },
+            "attention": {
+              "max_absolute": 0.001525282859802246,
+              "relative_l2": 0.0002463677359067938,
+              "cosine": 0.9999999699013926,
+              "normalized_max": 0.000527374725730108
+            },
+            "attention_residual": {
+              "max_absolute": 0.001399993896484375,
+              "relative_l2": 9.73566752067389e-05,
+              "cosine": 0.9999999954334443,
+              "normalized_max": 6.23845800276872e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0005481541156768799,
+              "relative_l2": 0.00017958975678546352,
+              "cosine": 0.9999999839112229,
+              "normalized_max": 0.00018917913063626888
+            },
+            "swiglu": {
+              "max_absolute": 0.0007412433624267578,
+              "relative_l2": 0.0002356086475468667,
+              "cosine": 0.9999999723127705,
+              "normalized_max": 0.00026842682368786856
+            },
+            "residual": {
+              "max_absolute": 0.0006328225135803223,
+              "relative_l2": 8.625361223554067e-05,
+              "cosine": 0.9999999962864531,
+              "normalized_max": 2.4950584822719762e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0014531612396240234,
+              "relative_l2": 0.00018020718345762056,
+              "cosine": 0.9999999838402852,
+              "normalized_max": 0.00021751888149542785
+            },
+            "q": {
+              "max_absolute": 0.0007652044296264648,
+              "relative_l2": 0.00012350259934223721,
+              "cosine": 0.9999999923737561,
+              "normalized_max": 8.810058272928826e-05
+            },
+            "k": {
+              "max_absolute": 0.0006897449493408203,
+              "relative_l2": 0.0001268868675331932,
+              "cosine": 0.9999999919963414,
+              "normalized_max": 0.00012135675934077901
+            },
+            "v": {
+              "max_absolute": 0.0010864734649658203,
+              "relative_l2": 0.00013264534767759724,
+              "cosine": 0.9999999920508031,
+              "normalized_max": 0.00013033095654513656
+            },
+            "attention": {
+              "max_absolute": 0.00403904914855957,
+              "relative_l2": 0.0002386063861531152,
+              "cosine": 0.9999999722267672,
+              "normalized_max": 0.000492457473545781
+            },
+            "attention_residual": {
+              "max_absolute": 0.004222869873046875,
+              "relative_l2": 0.00011717373806862654,
+              "cosine": 0.9999999931477267,
+              "normalized_max": 2.6580426030204007e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0010535717010498047,
+              "relative_l2": 0.00019286117799328394,
+              "cosine": 0.9999999814030066,
+              "normalized_max": 0.00010175138565170531
+            },
+            "swiglu": {
+              "max_absolute": 0.005245208740234375,
+              "relative_l2": 0.00018692632463382177,
+              "cosine": 0.9999999830833052,
+              "normalized_max": 0.00015492942035326385
+            },
+            "residual": {
+              "max_absolute": 0.006737709045410156,
+              "relative_l2": 0.00015620844661346381,
+              "cosine": 0.9999999881137984,
+              "normalized_max": 6.291719936265278e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.006737709045410156,
+          "relative_l2": 0.00015620844661346381,
+          "cosine": 0.9999999881137984,
+          "normalized_max": 6.291719936265278e-05
+        },
+        "hidden": {
+          "max_absolute": 0.009134292602539062,
+          "relative_l2": 0.0001990645371592894,
+          "cosine": 0.9999999802085306,
+          "normalized_max": 0.000322947231676639
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.002681732177734375,
+          "relative_l2": 0.0001690308467429491,
+          "cosine": 0.9999999880114937,
+          "normalized_max": 0.00016222924677168415,
+          "top_10_overlap": 10,
+          "actual_top1": 3837,
+          "reference_top1": 3837,
+          "reference_margin": 1.5103683471679688
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0033254623413085938,
+          "relative_l2": 0.00017927178342356926,
+          "cosine": 0.9999999861892714,
+          "normalized_max": 0.0002011711890088416,
+          "top_10_overlap": 10,
+          "actual_top1": 3837,
+          "reference_top1": 3837,
+          "reference_margin": 1.5103683471679688
+        }
+      },
+      {
+        "position": 10,
+        "candidate": 0,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.989604609043176e-08,
+              "cosine": 0.9999999999999934,
+              "normalized_max": 1.699915021248088e-07
+            },
+            "k": {
+              "max_absolute": 5.662441253662109e-07,
+              "relative_l2": 2.676427509429612e-09,
+              "cosine": 1.0,
+              "normalized_max": 1.7792279430273084e-09
+            },
+            "v": {
+              "max_absolute": 2.5331974029541016e-07,
+              "relative_l2": 2.496692800292757e-07,
+              "cosine": 0.9999999999999697,
+              "normalized_max": 1.0387033072313303e-07
+            },
+            "attention": {
+              "max_absolute": 8.58306884765625e-06,
+              "relative_l2": 1.9865200483428754e-06,
+              "cosine": 0.9999999999980314,
+              "normalized_max": 2.639182996916921e-06
+            },
+            "attention_residual": {
+              "max_absolute": 1.5683472156524658e-06,
+              "relative_l2": 1.464441452709239e-06,
+              "cosine": 0.9999999999989325,
+              "normalized_max": 4.2985961997812057e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 5.751848220825195e-06,
+              "relative_l2": 2.4388382664661556e-06,
+              "cosine": 0.9999999999970236,
+              "normalized_max": 2.163104828767277e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.239776611328125e-05,
+              "relative_l2": 1.8752564294648247e-06,
+              "cosine": 0.9999999999983793,
+              "normalized_max": 1.0880514872659475e-06
+            },
+            "residual": {
+              "max_absolute": 2.9206275939941406e-06,
+              "relative_l2": 1.4996304916057958e-06,
+              "cosine": 0.9999999999989123,
+              "normalized_max": 5.95870215672914e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0015835762023925781,
+              "relative_l2": 0.0003014471161465967,
+              "cosine": 0.9999999572079565,
+              "normalized_max": 0.00014872091948488556
+            },
+            "q": {
+              "max_absolute": 0.002502918243408203,
+              "relative_l2": 0.00013821153867347595,
+              "cosine": 0.9999999906473237,
+              "normalized_max": 0.00019383214232486016
+            },
+            "k": {
+              "max_absolute": 0.0016131401062011719,
+              "relative_l2": 0.0002001851645147269,
+              "cosine": 0.9999999899062357,
+              "normalized_max": 0.0002175843251814784
+            },
+            "v": {
+              "max_absolute": 0.0007699728012084961,
+              "relative_l2": 0.0003029689333153355,
+              "cosine": 0.9999999559927262,
+              "normalized_max": 0.0002088302036176931
+            },
+            "attention": {
+              "max_absolute": 0.0017943978309631348,
+              "relative_l2": 0.000436302476487378,
+              "cosine": 0.9999999070680833,
+              "normalized_max": 0.000389010261756031
+            },
+            "attention_residual": {
+              "max_absolute": 0.004364013671875,
+              "relative_l2": 0.00021352014961910557,
+              "cosine": 0.9999999775248728,
+              "normalized_max": 0.00020917864560301093
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0012668371200561523,
+              "relative_l2": 0.00035910082529624844,
+              "cosine": 0.9999999372445042,
+              "normalized_max": 0.00023281202309901873
+            },
+            "swiglu": {
+              "max_absolute": 0.0012705326080322266,
+              "relative_l2": 0.0004495668068616492,
+              "cosine": 0.9999999000653766,
+              "normalized_max": 0.00040837223623609693
+            },
+            "residual": {
+              "max_absolute": 0.0054645538330078125,
+              "relative_l2": 0.0002118870560771443,
+              "cosine": 0.9999999792372688,
+              "normalized_max": 0.00020126074224821245
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0014142990112304688,
+              "relative_l2": 0.0002385048595232003,
+              "cosine": 0.9999999726381594,
+              "normalized_max": 0.0002555949308096939
+            },
+            "q": {
+              "max_absolute": 0.0007661320269107819,
+              "relative_l2": 0.00013601791154005678,
+              "cosine": 0.9999999907905956,
+              "normalized_max": 8.708452141964608e-05
+            },
+            "k": {
+              "max_absolute": 0.0008488893508911133,
+              "relative_l2": 0.00012958963443043356,
+              "cosine": 0.9999999917092282,
+              "normalized_max": 0.00011831766077095462
+            },
+            "v": {
+              "max_absolute": 0.0013413429260253906,
+              "relative_l2": 0.0002812914197654294,
+              "cosine": 0.9999999628250074,
+              "normalized_max": 0.00015531986837621223
+            },
+            "attention": {
+              "max_absolute": 0.003345489501953125,
+              "relative_l2": 0.00020655979891410088,
+              "cosine": 0.9999999813107698,
+              "normalized_max": 0.00040121512828076
+            },
+            "attention_residual": {
+              "max_absolute": 0.005340576171875,
+              "relative_l2": 0.00012832719542685313,
+              "cosine": 0.9999999918262716,
+              "normalized_max": 3.282185628040593e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0010444819927215576,
+              "relative_l2": 0.00021460988962232618,
+              "cosine": 0.9999999775931213,
+              "normalized_max": 8.305739014213931e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.00557708740234375,
+              "relative_l2": 0.00019597222173228782,
+              "cosine": 0.9999999814559769,
+              "normalized_max": 0.00013701401844591054
+            },
+            "residual": {
+              "max_absolute": 0.00460052490234375,
+              "relative_l2": 0.00015326208870977248,
+              "cosine": 0.999999988260086,
+              "normalized_max": 4.2202012847048566e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.00460052490234375,
+          "relative_l2": 0.00015326208870977248,
+          "cosine": 0.999999988260086,
+          "normalized_max": 4.2202012847048566e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0036478042602539062,
+          "relative_l2": 0.00017408720595504717,
+          "cosine": 0.9999999849357923,
+          "normalized_max": 0.00011004548086221339
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0029469728469848633,
+          "relative_l2": 0.00013777857138061816,
+          "cosine": 0.9999999905568882,
+          "normalized_max": 0.00021428100881359694,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.8308486938476562
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0025048255920410156,
+          "relative_l2": 0.00014641130043987506,
+          "cosine": 0.9999999897715384,
+          "normalized_max": 0.00018213148971284732,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.8308486938476562
+        }
+      }
+    ],
+    "avx512": [
+      {
+        "position": 3,
+        "candidate": 11,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 5.2103985303171395e-08,
+              "cosine": 0.9999999999999954,
+              "normalized_max": 9.411505169786848e-08
+            },
+            "k": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.320095749786232e-09,
+              "cosine": 1.0,
+              "normalized_max": 2.4057865131992995e-08
+            },
+            "v": {
+              "max_absolute": 2.980232238769531e-07,
+              "relative_l2": 1.9991754330354293e-07,
+              "cosine": 0.9999999999999805,
+              "normalized_max": 1.0956758145955239e-07
+            },
+            "attention": {
+              "max_absolute": 1.17570161819458e-05,
+              "relative_l2": 2.8250925672205137e-06,
+              "cosine": 0.9999999999960244,
+              "normalized_max": 3.912439116695216e-06
+            },
+            "attention_residual": {
+              "max_absolute": 2.428889274597168e-06,
+              "relative_l2": 2.3796896536450333e-06,
+              "cosine": 0.9999999999971805,
+              "normalized_max": 6.89590516920436e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 8.556991815567017e-06,
+              "relative_l2": 3.8140118794744497e-06,
+              "cosine": 0.9999999999927531,
+              "normalized_max": 2.7672080682949555e-06
+            },
+            "swiglu": {
+              "max_absolute": 3.0279159545898438e-05,
+              "relative_l2": 5.069116633963264e-06,
+              "cosine": 0.999999999987571,
+              "normalized_max": 1.2277308237870816e-05
+            },
+            "residual": {
+              "max_absolute": 9.5367431640625e-06,
+              "relative_l2": 2.8197149136036326e-06,
+              "cosine": 0.99999999999672,
+              "normalized_max": 1.547987616099071e-06
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0005967617034912109,
+              "relative_l2": 0.00012320254382288193,
+              "cosine": 0.999999992551803,
+              "normalized_max": 6.374388435621681e-05
+            },
+            "q": {
+              "max_absolute": 0.0004273653030395508,
+              "relative_l2": 5.2247550057754055e-05,
+              "cosine": 0.9999999986352084,
+              "normalized_max": 3.1738390530546195e-05
+            },
+            "k": {
+              "max_absolute": 0.0010747909545898438,
+              "relative_l2": 8.920352434896207e-05,
+              "cosine": 0.9999999963270092,
+              "normalized_max": 0.0001379620604333808
+            },
+            "v": {
+              "max_absolute": 0.00041615962982177734,
+              "relative_l2": 0.0001343421751435272,
+              "cosine": 0.9999999915155257,
+              "normalized_max": 0.00010639453397243605
+            },
+            "attention": {
+              "max_absolute": 0.0007426738739013672,
+              "relative_l2": 0.00017939494473012964,
+              "cosine": 0.9999999852814704,
+              "normalized_max": 0.0002331075071617885
+            },
+            "attention_residual": {
+              "max_absolute": 0.0012989044189453125,
+              "relative_l2": 8.149107416561139e-05,
+              "cosine": 0.9999999966980728,
+              "normalized_max": 5.93208933674276e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0003107786178588867,
+              "relative_l2": 0.00013812363213639242,
+              "cosine": 0.9999999907555827,
+              "normalized_max": 7.692532855111749e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0008275508880615234,
+              "relative_l2": 0.0001862189565047195,
+              "cosine": 0.9999999839990568,
+              "normalized_max": 0.00019185317677023386
+            },
+            "residual": {
+              "max_absolute": 0.0004554539918899536,
+              "relative_l2": 7.397324871137165e-05,
+              "cosine": 0.9999999972838789,
+              "normalized_max": 1.589994921504721e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0005204677581787109,
+              "relative_l2": 0.00010266926354620704,
+              "cosine": 0.999999994738108,
+              "normalized_max": 9.375312170409248e-05
+            },
+            "q": {
+              "max_absolute": 0.0003249645233154297,
+              "relative_l2": 7.828705494363026e-05,
+              "cosine": 0.9999999969416135,
+              "normalized_max": 4.418170967981389e-05
+            },
+            "k": {
+              "max_absolute": 0.0002034902572631836,
+              "relative_l2": 3.777665782343303e-05,
+              "cosine": 0.9999999992878812,
+              "normalized_max": 2.477750180772705e-05
+            },
+            "v": {
+              "max_absolute": 0.0006172657012939453,
+              "relative_l2": 0.00016361939516226816,
+              "cosine": 0.9999999871748887,
+              "normalized_max": 7.267384740793804e-05
+            },
+            "attention": {
+              "max_absolute": 0.0014357566833496094,
+              "relative_l2": 0.00020361165636210865,
+              "cosine": 0.9999999801838418,
+              "normalized_max": 0.00017216853097758446
+            },
+            "attention_residual": {
+              "max_absolute": 0.0046844482421875,
+              "relative_l2": 5.404681688533064e-05,
+              "cosine": 0.9999999986977707,
+              "normalized_max": 2.3762509277634425e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0007948875427246094,
+              "relative_l2": 0.00010877935207400414,
+              "cosine": 0.9999999942028964,
+              "normalized_max": 6.384818487308958e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.00279998779296875,
+              "relative_l2": 8.834619946075614e-05,
+              "cosine": 0.9999999961333574,
+              "normalized_max": 6.906980011444509e-05
+            },
+            "residual": {
+              "max_absolute": 0.0084686279296875,
+              "relative_l2": 6.315407821149423e-05,
+              "cosine": 0.9999999983163652,
+              "normalized_max": 4.854252596412891e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0084686279296875,
+          "relative_l2": 6.315407821149423e-05,
+          "cosine": 0.9999999983163652,
+          "normalized_max": 4.854252596412891e-05
+        },
+        "hidden": {
+          "max_absolute": 0.00518798828125,
+          "relative_l2": 8.053522224619663e-05,
+          "cosine": 0.9999999975772779,
+          "normalized_max": 0.0001507716069570454
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0009454488754272461,
+          "relative_l2": 8.768560244002904e-05,
+          "cosine": 0.9999999963942396,
+          "normalized_max": 6.579486602602327e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 1.1440258026123047
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0009276866912841797,
+          "relative_l2": 8.304965884153796e-05,
+          "cosine": 0.9999999966732931,
+          "normalized_max": 6.45587753643315e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 1.1440258026123047
+        }
+      },
+      {
+        "position": 4,
+        "candidate": 17,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 9.437217767696977e-08,
+              "cosine": 0.9999999999999952,
+              "normalized_max": 1.7022813719604808e-07
+            },
+            "k": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 1.4020600736389654e-08,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 4.7827383702455516e-08
+            },
+            "v": {
+              "max_absolute": 2.384185791015625e-07,
+              "relative_l2": 1.3637970168682112e-07,
+              "cosine": 0.999999999999991,
+              "normalized_max": 6.014552088487052e-08
+            },
+            "attention": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 2.124257756058369e-06,
+              "cosine": 0.9999999999977432,
+              "normalized_max": 3.8485221674876844e-06
+            },
+            "attention_residual": {
+              "max_absolute": 4.32133674621582e-06,
+              "relative_l2": 2.2402407988127117e-06,
+              "cosine": 0.9999999999974908,
+              "normalized_max": 1.0692347335107191e-06
+            },
+            "ffn_norm": {
+              "max_absolute": 6.288290023803711e-06,
+              "relative_l2": 3.1346744043623236e-06,
+              "cosine": 0.9999999999950846,
+              "normalized_max": 2.2213364014586116e-06
+            },
+            "swiglu": {
+              "max_absolute": 7.867813110351562e-06,
+              "relative_l2": 3.3175794168859047e-06,
+              "cosine": 0.9999999999945106,
+              "normalized_max": 2.1353107605103392e-06
+            },
+            "residual": {
+              "max_absolute": 4.0531158447265625e-06,
+              "relative_l2": 1.7830096236607232e-06,
+              "cosine": 0.9999999999984203,
+              "normalized_max": 1.1536467452232238e-06
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0010773539543151855,
+              "relative_l2": 0.00014646186886492168,
+              "cosine": 0.9999999892954357,
+              "normalized_max": 0.00010704382098648742
+            },
+            "q": {
+              "max_absolute": 0.0004353523254394531,
+              "relative_l2": 5.3735814759376414e-05,
+              "cosine": 0.9999999985567678,
+              "normalized_max": 2.5764622312083906e-05
+            },
+            "k": {
+              "max_absolute": 0.0007104873657226562,
+              "relative_l2": 9.240528767182297e-05,
+              "cosine": 0.9999999957475244,
+              "normalized_max": 0.0001088251022846406
+            },
+            "v": {
+              "max_absolute": 0.00039017200469970703,
+              "relative_l2": 0.00014426697479643283,
+              "cosine": 0.9999999896042086,
+              "normalized_max": 0.00011270066606679014
+            },
+            "attention": {
+              "max_absolute": 0.00042498111724853516,
+              "relative_l2": 0.00016782655164344115,
+              "cosine": 0.9999999879152798,
+              "normalized_max": 0.00012035312857029328
+            },
+            "attention_residual": {
+              "max_absolute": 0.0006885528564453125,
+              "relative_l2": 8.26100477736239e-05,
+              "cosine": 0.9999999966512878,
+              "normalized_max": 3.0045968667464618e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0007343888282775879,
+              "relative_l2": 0.00016833050088095486,
+              "cosine": 0.9999999860076989,
+              "normalized_max": 0.0002565160404033271
+            },
+            "swiglu": {
+              "max_absolute": 0.0006948709487915039,
+              "relative_l2": 0.00022047133674426173,
+              "cosine": 0.9999999758781388,
+              "normalized_max": 0.0002712217906538153
+            },
+            "residual": {
+              "max_absolute": 0.0005645751953125,
+              "relative_l2": 8.055013400335754e-05,
+              "cosine": 0.9999999968126925,
+              "normalized_max": 2.2413894676200245e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0006247907876968384,
+              "relative_l2": 0.00010880226066693616,
+              "cosine": 0.9999999941470047,
+              "normalized_max": 9.233020807466459e-05
+            },
+            "q": {
+              "max_absolute": 0.00041556358337402344,
+              "relative_l2": 7.830904528976243e-05,
+              "cosine": 0.9999999969876351,
+              "normalized_max": 5.2253367254352664e-05
+            },
+            "k": {
+              "max_absolute": 0.00026798248291015625,
+              "relative_l2": 6.354141603763694e-05,
+              "cosine": 0.9999999980184575,
+              "normalized_max": 3.987390480679922e-05
+            },
+            "v": {
+              "max_absolute": 0.0005774497985839844,
+              "relative_l2": 9.271062463035448e-05,
+              "cosine": 0.999999995744502,
+              "normalized_max": 7.030940201011735e-05
+            },
+            "attention": {
+              "max_absolute": 0.002410411834716797,
+              "relative_l2": 0.00024702526127996094,
+              "cosine": 0.9999999695083812,
+              "normalized_max": 0.0002879884380760481
+            },
+            "attention_residual": {
+              "max_absolute": 0.003448486328125,
+              "relative_l2": 6.26964916862442e-05,
+              "cosine": 0.9999999980918804,
+              "normalized_max": 1.8168140188585295e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0006470680236816406,
+              "relative_l2": 0.00012340885217596492,
+              "cosine": 0.999999992675533,
+              "normalized_max": 7.057807552675845e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.0016932487487792969,
+              "relative_l2": 0.0001155707819697305,
+              "cosine": 0.9999999934208873,
+              "normalized_max": 8.286606920331894e-05
+            },
+            "residual": {
+              "max_absolute": 0.0035686492919921875,
+              "relative_l2": 5.9283444672300156e-05,
+              "cosine": 0.9999999982446298,
+              "normalized_max": 1.9069115688767898e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0035686492919921875,
+          "relative_l2": 5.9283444672300156e-05,
+          "cosine": 0.9999999982446298,
+          "normalized_max": 1.9069115688767898e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0036382675170898438,
+          "relative_l2": 8.595189900941282e-05,
+          "cosine": 0.9999999963945371,
+          "normalized_max": 0.00010049389787354385
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0010073184967041016,
+          "relative_l2": 9.311798490379704e-05,
+          "cosine": 0.9999999956646026,
+          "normalized_max": 5.631065290396103e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 15,
+          "reference_top1": 15,
+          "reference_margin": 3.7944278717041016
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0010724067687988281,
+          "relative_l2": 0.00010160618833200361,
+          "cosine": 0.9999999949631854,
+          "normalized_max": 5.9949187399293896e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 15,
+          "reference_top1": 15,
+          "reference_margin": 3.7944278717041016
+        }
+      },
+      {
+        "position": 5,
+        "candidate": 3837,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 0.9999999999999999,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.413067560772424e-08,
+              "cosine": 0.9999999999999988,
+              "normalized_max": 1.6469765134561275e-07
+            },
+            "k": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.238178665219906e-09,
+              "cosine": 1.0,
+              "normalized_max": 2.424390532464044e-08
+            },
+            "v": {
+              "max_absolute": 1.9371509552001953e-07,
+              "relative_l2": 1.833439674365643e-07,
+              "cosine": 0.9999999999999841,
+              "normalized_max": 9.502306048869805e-08
+            },
+            "attention": {
+              "max_absolute": 9.231269359588623e-06,
+              "relative_l2": 1.1870359758878394e-06,
+              "cosine": 0.9999999999992953,
+              "normalized_max": 3.564035365724453e-06
+            },
+            "attention_residual": {
+              "max_absolute": 9.5367431640625e-07,
+              "relative_l2": 1.0598455116369548e-06,
+              "cosine": 0.9999999999994407,
+              "normalized_max": 2.4918195122799045e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 3.3229589462280273e-06,
+              "relative_l2": 2.200541895884561e-06,
+              "cosine": 0.9999999999975814,
+              "normalized_max": 9.673519833474563e-07
+            },
+            "swiglu": {
+              "max_absolute": 5.245208740234375e-06,
+              "relative_l2": 2.051555023534161e-06,
+              "cosine": 0.9999999999979221,
+              "normalized_max": 8.663106969760953e-07
+            },
+            "residual": {
+              "max_absolute": 5.245208740234375e-06,
+              "relative_l2": 1.1863164523805028e-06,
+              "cosine": 0.9999999999993822,
+              "normalized_max": 1.0372261404749307e-06
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0020248889923095703,
+              "relative_l2": 0.0003881048050106317,
+              "cosine": 0.999999925153348,
+              "normalized_max": 0.00025504911970365414
+            },
+            "q": {
+              "max_absolute": 0.001831650733947754,
+              "relative_l2": 0.0001626801171414984,
+              "cosine": 0.9999999868154211,
+              "normalized_max": 0.0001482253551736119
+            },
+            "k": {
+              "max_absolute": 0.0016045570373535156,
+              "relative_l2": 0.00020583114244480133,
+              "cosine": 0.9999999831270749,
+              "normalized_max": 0.00018808087086194137
+            },
+            "v": {
+              "max_absolute": 0.0011577606201171875,
+              "relative_l2": 0.00038553064749300396,
+              "cosine": 0.9999999314328627,
+              "normalized_max": 0.0002647270215200826
+            },
+            "attention": {
+              "max_absolute": 0.00302886962890625,
+              "relative_l2": 0.0010360273372239262,
+              "cosine": 0.9999996436385898,
+              "normalized_max": 0.0008428794204726282
+            },
+            "attention_residual": {
+              "max_absolute": 0.001934051513671875,
+              "relative_l2": 0.0002833394997836007,
+              "cosine": 0.9999999599173073,
+              "normalized_max": 8.085175973376647e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0015426874160766602,
+              "relative_l2": 0.0005279777810746686,
+              "cosine": 0.9999998613154744,
+              "normalized_max": 0.00037849832362182856
+            },
+            "swiglu": {
+              "max_absolute": 0.0011846423149108887,
+              "relative_l2": 0.0006655998478302126,
+              "cosine": 0.9999997784911678,
+              "normalized_max": 0.0006043279918340465
+            },
+            "residual": {
+              "max_absolute": 0.0017871856689453125,
+              "relative_l2": 0.00026766918629802307,
+              "cosine": 0.9999999643177623,
+              "normalized_max": 6.111041870028378e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0011985301971435547,
+              "relative_l2": 0.0002805236428445966,
+              "cosine": 0.9999999614508299,
+              "normalized_max": 0.00018407817188807374
+            },
+            "q": {
+              "max_absolute": 0.0007890462875366211,
+              "relative_l2": 0.00014664600607298286,
+              "cosine": 0.9999999892837117,
+              "normalized_max": 0.00010764682447885211
+            },
+            "k": {
+              "max_absolute": 0.0006262063980102539,
+              "relative_l2": 0.00010164900886054846,
+              "cosine": 0.9999999948419094,
+              "normalized_max": 7.803661829317382e-05
+            },
+            "v": {
+              "max_absolute": 0.001011967658996582,
+              "relative_l2": 0.0003935894164347365,
+              "cosine": 0.9999999226419939,
+              "normalized_max": 0.0001198530126831567
+            },
+            "attention": {
+              "max_absolute": 0.001007676124572754,
+              "relative_l2": 0.000292969959568284,
+              "cosine": 0.9999999580270557,
+              "normalized_max": 0.00012087961117177575
+            },
+            "attention_residual": {
+              "max_absolute": 0.0081939697265625,
+              "relative_l2": 0.00012803790727809213,
+              "cosine": 0.9999999928021366,
+              "normalized_max": 4.4950855405570556e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0008600950241088867,
+              "relative_l2": 0.0002794508688070801,
+              "cosine": 0.9999999617504081,
+              "normalized_max": 5.485578046569159e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.010759353637695312,
+              "relative_l2": 0.00030863148434937893,
+              "cosine": 0.9999999552371007,
+              "normalized_max": 0.0006209232306192094
+            },
+            "residual": {
+              "max_absolute": 0.0156402587890625,
+              "relative_l2": 0.00015308801453193277,
+              "cosine": 0.9999999916555704,
+              "normalized_max": 9.000599747280721e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.0156402587890625,
+          "relative_l2": 0.00015308801453193277,
+          "cosine": 0.9999999916555704,
+          "normalized_max": 9.000599747280721e-05
+        },
+        "hidden": {
+          "max_absolute": 0.005725860595703125,
+          "relative_l2": 0.0001902971973638296,
+          "cosine": 0.9999999819207724,
+          "normalized_max": 0.00013134569925527602
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0022912025451660156,
+          "relative_l2": 0.00017975042874707596,
+          "cosine": 0.999999983848911,
+          "normalized_max": 0.00016956041541701876,
+          "top_10_overlap": 10,
+          "actual_top1": 18,
+          "reference_top1": 18,
+          "reference_margin": 0.6517477035522461
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0012382864952087402,
+          "relative_l2": 0.00012093926424095761,
+          "cosine": 0.9999999929038295,
+          "normalized_max": 9.163937643830813e-05,
+          "top_10_overlap": 10,
+          "actual_top1": 18,
+          "reference_top1": 18,
+          "reference_margin": 0.6517477035522461
+        }
+      },
+      {
+        "position": 6,
+        "candidate": 6313,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 2.86102294921875e-06,
+              "relative_l2": 6.166505169305943e-08,
+              "cosine": 0.9999999999999974,
+              "normalized_max": 8.772348434872682e-08
+            },
+            "k": {
+              "max_absolute": 9.5367431640625e-07,
+              "relative_l2": 2.554199230680099e-09,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 3.0118943321449605e-09
+            },
+            "v": {
+              "max_absolute": 1.4901161193847656e-07,
+              "relative_l2": 1.6142159095460732e-07,
+              "cosine": 0.9999999999999877,
+              "normalized_max": 5.956235487632234e-08
+            },
+            "attention": {
+              "max_absolute": 6.9141387939453125e-06,
+              "relative_l2": 2.1924678210337884e-06,
+              "cosine": 0.9999999999976101,
+              "normalized_max": 2.3948598709682536e-06
+            },
+            "attention_residual": {
+              "max_absolute": 2.6226043701171875e-06,
+              "relative_l2": 1.4910540004697162e-06,
+              "cosine": 0.9999999999989133,
+              "normalized_max": 6.478711014503714e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 4.967674612998962e-06,
+              "relative_l2": 2.8673678549834683e-06,
+              "cosine": 0.9999999999958863,
+              "normalized_max": 1.779081225940578e-06
+            },
+            "swiglu": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 2.4820495499215326e-06,
+              "cosine": 0.9999999999973583,
+              "normalized_max": 1.6892507170077458e-06
+            },
+            "residual": {
+              "max_absolute": 2.086162567138672e-06,
+              "relative_l2": 1.4861757808468278e-06,
+              "cosine": 0.9999999999989778,
+              "normalized_max": 4.1093552501451425e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0027551651000976562,
+              "relative_l2": 0.0004736354177524115,
+              "cosine": 0.9999998897321913,
+              "normalized_max": 0.0002703680290039666
+            },
+            "q": {
+              "max_absolute": 0.002593517303466797,
+              "relative_l2": 0.00023700105865454046,
+              "cosine": 0.9999999719186815,
+              "normalized_max": 0.00020396360650256528
+            },
+            "k": {
+              "max_absolute": 0.0016367435455322266,
+              "relative_l2": 0.00023592400352105724,
+              "cosine": 0.9999999722712273,
+              "normalized_max": 0.00022781610405325501
+            },
+            "v": {
+              "max_absolute": 0.0015423297882080078,
+              "relative_l2": 0.0004221194493543583,
+              "cosine": 0.9999999260871398,
+              "normalized_max": 0.00040545494533127314
+            },
+            "attention": {
+              "max_absolute": 0.001269221305847168,
+              "relative_l2": 0.0005718406485006893,
+              "cosine": 0.9999998506622565,
+              "normalized_max": 0.00038048533017671427
+            },
+            "attention_residual": {
+              "max_absolute": 0.0020961761474609375,
+              "relative_l2": 0.0003050423120787249,
+              "cosine": 0.9999999538020351,
+              "normalized_max": 9.572605380971402e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0012589208781719208,
+              "relative_l2": 0.0005441751455126294,
+              "cosine": 0.9999998555795463,
+              "normalized_max": 0.00023921430108501143
+            },
+            "swiglu": {
+              "max_absolute": 0.0019321441650390625,
+              "relative_l2": 0.0007234115412909654,
+              "cosine": 0.9999997477885554,
+              "normalized_max": 0.0007751355195904407
+            },
+            "residual": {
+              "max_absolute": 0.0022907257080078125,
+              "relative_l2": 0.0003117320047394523,
+              "cosine": 0.9999999521071332,
+              "normalized_max": 9.084891235848543e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0011353492736816406,
+              "relative_l2": 0.0002176664864782082,
+              "cosine": 0.9999999765970299,
+              "normalized_max": 0.00016833333875355844
+            },
+            "q": {
+              "max_absolute": 0.0007831752300262451,
+              "relative_l2": 0.00011547468292246309,
+              "cosine": 0.9999999936138078,
+              "normalized_max": 0.00010407375710611606
+            },
+            "k": {
+              "max_absolute": 0.0005498528480529785,
+              "relative_l2": 0.00010157894576557143,
+              "cosine": 0.9999999950562778,
+              "normalized_max": 7.231706737351185e-05
+            },
+            "v": {
+              "max_absolute": 0.001168668270111084,
+              "relative_l2": 0.000298148780158377,
+              "cosine": 0.9999999563367631,
+              "normalized_max": 0.00013898087965604023
+            },
+            "attention": {
+              "max_absolute": 0.0009095184504985809,
+              "relative_l2": 0.00022645779225620162,
+              "cosine": 0.9999999743698242,
+              "normalized_max": 0.00010903712590271255
+            },
+            "attention_residual": {
+              "max_absolute": 0.003780364990234375,
+              "relative_l2": 9.925182304668354e-05,
+              "cosine": 0.9999999951223254,
+              "normalized_max": 2.071919655513564e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0011348724365234375,
+              "relative_l2": 0.00021963956684004386,
+              "cosine": 0.9999999758953606,
+              "normalized_max": 6.96103051329703e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.008844375610351562,
+              "relative_l2": 0.00023895163847900255,
+              "cosine": 0.9999999715423563,
+              "normalized_max": 0.0003365775772845484
+            },
+            "residual": {
+              "max_absolute": 0.009918212890625,
+              "relative_l2": 0.00013100948494982744,
+              "cosine": 0.9999999917514819,
+              "normalized_max": 6.2222994000076e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.009918212890625,
+          "relative_l2": 0.00013100948494982744,
+          "cosine": 0.9999999917514819,
+          "normalized_max": 6.2222994000076e-05
+        },
+        "hidden": {
+          "max_absolute": 0.0054264068603515625,
+          "relative_l2": 0.00019047448633979812,
+          "cosine": 0.9999999831231251,
+          "normalized_max": 0.00014326148337723664
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.002335076220333576,
+          "relative_l2": 0.00018496521332572597,
+          "cosine": 0.9999999830983559,
+          "normalized_max": 0.00017311130938223954,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 1.1847705841064453
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0015552043914794922,
+          "relative_l2": 0.00011088281806202483,
+          "cosine": 0.9999999939948115,
+          "normalized_max": 0.00011529536647311845,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 1.1847705841064453
+        }
+      },
+      {
+        "position": 7,
+        "candidate": 151645,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 6.368535177569968e-08,
+              "cosine": 0.9999999999999971,
+              "normalized_max": 6.031170294315079e-08
+            },
+            "k": {
+              "max_absolute": 1.52587890625e-05,
+              "relative_l2": 2.1084594143765016e-08,
+              "cosine": 0.9999999999999997,
+              "normalized_max": 4.873821156692278e-08
+            },
+            "v": {
+              "max_absolute": 3.2782554626464844e-07,
+              "relative_l2": 1.4911369041182404e-07,
+              "cosine": 0.9999999999999893,
+              "normalized_max": 7.664273815351312e-08
+            },
+            "attention": {
+              "max_absolute": 1.0579824447631836e-06,
+              "relative_l2": 2.6265658896319156e-07,
+              "cosine": 0.9999999999999653,
+              "normalized_max": 2.47345667451484e-07
+            },
+            "attention_residual": {
+              "max_absolute": 4.76837158203125e-07,
+              "relative_l2": 2.8218336967803356e-07,
+              "cosine": 0.99999999999996,
+              "normalized_max": 1.4737085965254078e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 7.897615432739258e-07,
+              "relative_l2": 4.0968777954128534e-07,
+              "cosine": 0.9999999999999164,
+              "normalized_max": 1.4853153096840945e-07
+            },
+            "swiglu": {
+              "max_absolute": 2.86102294921875e-06,
+              "relative_l2": 3.503521208565884e-07,
+              "cosine": 0.9999999999999389,
+              "normalized_max": 2.403332749590512e-07
+            },
+            "residual": {
+              "max_absolute": 1.9073486328125e-06,
+              "relative_l2": 3.371891145448435e-07,
+              "cosine": 0.9999999999999468,
+              "normalized_max": 1.379105095945031e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0031452178955078125,
+              "relative_l2": 0.0003391793162058341,
+              "cosine": 0.9999999429206965,
+              "normalized_max": 0.00019761025804556265
+            },
+            "q": {
+              "max_absolute": 0.0010578632354736328,
+              "relative_l2": 0.0001229820311423342,
+              "cosine": 0.9999999924562579,
+              "normalized_max": 8.226546444259316e-05
+            },
+            "k": {
+              "max_absolute": 0.004370212554931641,
+              "relative_l2": 0.0006102994681745967,
+              "cosine": 0.99999985823238,
+              "normalized_max": 0.0006470388565012544
+            },
+            "v": {
+              "max_absolute": 0.0010077953338623047,
+              "relative_l2": 0.00029731253291906976,
+              "cosine": 0.9999999558041897,
+              "normalized_max": 0.00019795023399056994
+            },
+            "attention": {
+              "max_absolute": 0.00046828389167785645,
+              "relative_l2": 0.00033106095135789003,
+              "cosine": 0.9999999458945491,
+              "normalized_max": 0.00015246943624831064
+            },
+            "attention_residual": {
+              "max_absolute": 0.0016102790832519531,
+              "relative_l2": 0.000178998285629907,
+              "cosine": 0.9999999840257345,
+              "normalized_max": 9.523674156217135e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0011889338493347168,
+              "relative_l2": 0.00039162866880640326,
+              "cosine": 0.9999999233257295,
+              "normalized_max": 0.0002728478138689582
+            },
+            "swiglu": {
+              "max_absolute": 0.0011294782161712646,
+              "relative_l2": 0.00042189468332850237,
+              "cosine": 0.9999999131141466,
+              "normalized_max": 0.00034437907632005164
+            },
+            "residual": {
+              "max_absolute": 0.0010223388671875,
+              "relative_l2": 0.00013008836944332196,
+              "cosine": 0.9999999915385498,
+              "normalized_max": 5.7820004599710815e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0011442899703979492,
+              "relative_l2": 0.00016553966713988313,
+              "cosine": 0.999999986339428,
+              "normalized_max": 0.00011921704790620138
+            },
+            "q": {
+              "max_absolute": 0.0006130337715148926,
+              "relative_l2": 9.32534734672144e-05,
+              "cosine": 0.9999999956602538,
+              "normalized_max": 8.839451901383723e-05
+            },
+            "k": {
+              "max_absolute": 0.0004699826240539551,
+              "relative_l2": 0.00010504456656101642,
+              "cosine": 0.999999994528897,
+              "normalized_max": 0.00010292799536000336
+            },
+            "v": {
+              "max_absolute": 0.0007405281066894531,
+              "relative_l2": 0.00010912186849570088,
+              "cosine": 0.9999999941928442,
+              "normalized_max": 8.279278123716192e-05
+            },
+            "attention": {
+              "max_absolute": 0.002850055694580078,
+              "relative_l2": 0.0002458520896053038,
+              "cosine": 0.9999999697792228,
+              "normalized_max": 0.00034549108983277004
+            },
+            "attention_residual": {
+              "max_absolute": 0.00787353515625,
+              "relative_l2": 0.00010977725015393057,
+              "cosine": 0.9999999946222106,
+              "normalized_max": 4.951091658139786e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.001369476318359375,
+              "relative_l2": 0.00022118393036768435,
+              "cosine": 0.999999975806251,
+              "normalized_max": 0.00018178087277858013
+            },
+            "swiglu": {
+              "max_absolute": 0.0035266876220703125,
+              "relative_l2": 0.0002018383627951599,
+              "cosine": 0.9999999799779,
+              "normalized_max": 8.4873020505487e-05
+            },
+            "residual": {
+              "max_absolute": 0.027923583984375,
+              "relative_l2": 0.0002833405937021554,
+              "cosine": 0.9999999708258016,
+              "normalized_max": 0.00037778344338254495
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.027923583984375,
+          "relative_l2": 0.0002833405937021554,
+          "cosine": 0.9999999708258016,
+          "normalized_max": 0.00037778344338254495
+        },
+        "hidden": {
+          "max_absolute": 0.01332855224609375,
+          "relative_l2": 0.00026886203074456843,
+          "cosine": 0.9999999687176663,
+          "normalized_max": 0.0004466205657266267
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0035953521728515625,
+          "relative_l2": 0.00027446227161510937,
+          "cosine": 0.9999999831288678,
+          "normalized_max": 0.000255987858163171,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 0.41078662872314453
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0026350021362304688,
+          "relative_l2": 0.0001622152998028734,
+          "cosine": 0.9999999904048971,
+          "normalized_max": 0.000187611260505263,
+          "top_10_overlap": 10,
+          "actual_top1": 198,
+          "reference_top1": 198,
+          "reference_margin": 0.41078662872314453
+        }
+      },
+      {
+        "position": 8,
+        "candidate": 198,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.1444091796875e-05,
+              "relative_l2": 9.180660305333302e-08,
+              "cosine": 0.9999999999999943,
+              "normalized_max": 1.7652585121059663e-07
+            },
+            "k": {
+              "max_absolute": 9.5367431640625e-07,
+              "relative_l2": 2.225582522394887e-09,
+              "cosine": 1.0,
+              "normalized_max": 3.0095778732367727e-09
+            },
+            "v": {
+              "max_absolute": 1.6391277313232422e-07,
+              "relative_l2": 1.8590746906936038e-07,
+              "cosine": 0.9999999999999833,
+              "normalized_max": 7.82581722875006e-08
+            },
+            "attention": {
+              "max_absolute": 1.1026859283447266e-05,
+              "relative_l2": 2.205368427728338e-06,
+              "cosine": 0.9999999999975674,
+              "normalized_max": 3.6005866503948693e-06
+            },
+            "attention_residual": {
+              "max_absolute": 1.695007085800171e-06,
+              "relative_l2": 1.5740605627279011e-06,
+              "cosine": 0.9999999999987625,
+              "normalized_max": 3.581407305484025e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 5.632638931274414e-06,
+              "relative_l2": 3.282620206965016e-06,
+              "cosine": 0.9999999999947347,
+              "normalized_max": 2.1714238235110834e-06
+            },
+            "swiglu": {
+              "max_absolute": 2.002716064453125e-05,
+              "relative_l2": 4.200636886655138e-06,
+              "cosine": 0.9999999999914999,
+              "normalized_max": 3.262066500487679e-06
+            },
+            "residual": {
+              "max_absolute": 6.67572021484375e-06,
+              "relative_l2": 2.0229745221734707e-06,
+              "cosine": 0.9999999999979591,
+              "normalized_max": 9.971704576000985e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0015697479248046875,
+              "relative_l2": 0.0003829809464986015,
+              "cosine": 0.9999999268196943,
+              "normalized_max": 0.00011495189654217572
+            },
+            "q": {
+              "max_absolute": 0.0016810894012451172,
+              "relative_l2": 0.00016388633351120574,
+              "cosine": 0.9999999865710484,
+              "normalized_max": 0.00014517863622759398
+            },
+            "k": {
+              "max_absolute": 0.003218412399291992,
+              "relative_l2": 0.0002941764093422106,
+              "cosine": 0.9999999603317119,
+              "normalized_max": 0.0005191615573539106
+            },
+            "v": {
+              "max_absolute": 0.0011258125305175781,
+              "relative_l2": 0.000354133493754594,
+              "cosine": 0.9999999453620794,
+              "normalized_max": 0.0002288302461441958
+            },
+            "attention": {
+              "max_absolute": 0.0011452436447143555,
+              "relative_l2": 0.0005836570286110312,
+              "cosine": 0.9999998628441449,
+              "normalized_max": 0.00042668603831051694
+            },
+            "attention_residual": {
+              "max_absolute": 0.0010352134704589844,
+              "relative_l2": 0.0002124676942809093,
+              "cosine": 0.9999999775500047,
+              "normalized_max": 4.394493098965766e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0010254569351673126,
+              "relative_l2": 0.00041356458895000053,
+              "cosine": 0.9999999145476298,
+              "normalized_max": 0.0001441905997147217
+            },
+            "swiglu": {
+              "max_absolute": 0.0014300346374511719,
+              "relative_l2": 0.0004945433888842043,
+              "cosine": 0.9999998778310994,
+              "normalized_max": 0.0005661537113933762
+            },
+            "residual": {
+              "max_absolute": 0.0010941028594970703,
+              "relative_l2": 0.00019182891590903336,
+              "cosine": 0.9999999816468694,
+              "normalized_max": 3.3894862906691086e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0014166831970214844,
+              "relative_l2": 0.00028736647407023955,
+              "cosine": 0.9999999592065139,
+              "normalized_max": 0.00020060315988801064
+            },
+            "q": {
+              "max_absolute": 0.0007180571556091309,
+              "relative_l2": 0.00015764852329588382,
+              "cosine": 0.9999999880621288,
+              "normalized_max": 9.96780911477581e-05
+            },
+            "k": {
+              "max_absolute": 0.0004107952117919922,
+              "relative_l2": 8.119011053610731e-05,
+              "cosine": 0.9999999967051751,
+              "normalized_max": 5.156518749497217e-05
+            },
+            "v": {
+              "max_absolute": 0.0006780624389648438,
+              "relative_l2": 0.00027639681899031956,
+              "cosine": 0.9999999626205369,
+              "normalized_max": 7.652774566697967e-05
+            },
+            "attention": {
+              "max_absolute": 0.001169443130493164,
+              "relative_l2": 0.0002072102517112258,
+              "cosine": 0.9999999788844075,
+              "normalized_max": 0.00013875582222824709
+            },
+            "attention_residual": {
+              "max_absolute": 0.0042266845703125,
+              "relative_l2": 0.00011684187623563664,
+              "cosine": 0.999999993331373,
+              "normalized_max": 2.6660363143020048e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.001107633113861084,
+              "relative_l2": 0.00026472149901901355,
+              "cosine": 0.9999999651917144,
+              "normalized_max": 6.561845686915038e-05
+            },
+            "swiglu": {
+              "max_absolute": 0.007763385772705078,
+              "relative_l2": 0.0002688462200411163,
+              "cosine": 0.9999999639038402,
+              "normalized_max": 0.00048632341232775634
+            },
+            "residual": {
+              "max_absolute": 0.00962066650390625,
+              "relative_l2": 0.00020891005921770063,
+              "cosine": 0.99999997981314,
+              "normalized_max": 0.00011824530715695428
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.00962066650390625,
+          "relative_l2": 0.00020891005921770063,
+          "cosine": 0.99999997981314,
+          "normalized_max": 0.00011824530715695428
+        },
+        "hidden": {
+          "max_absolute": 0.007917404174804688,
+          "relative_l2": 0.00023298130535105355,
+          "cosine": 0.9999999731320957,
+          "normalized_max": 0.0001464933769889008
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0032172203063964844,
+          "relative_l2": 0.00026518750575137004,
+          "cosine": 0.9999999665756906,
+          "normalized_max": 0.00022469156112845984,
+          "top_10_overlap": 10,
+          "actual_top1": 18493,
+          "reference_top1": 18493,
+          "reference_margin": 0.3769979476928711
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0019606351852416992,
+          "relative_l2": 0.0001371737465171992,
+          "cosine": 0.9999999906343582,
+          "normalized_max": 0.00013693130672446193,
+          "top_10_overlap": 10,
+          "actual_top1": 18493,
+          "reference_top1": 18493,
+          "reference_margin": 0.3769979476928711
+        }
+      },
+      {
+        "position": 9,
+        "candidate": 108386,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 0.9999999999999998,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 1.9073486328125e-06,
+              "relative_l2": 8.264692110320951e-08,
+              "cosine": 0.9999999999999967,
+              "normalized_max": 8.472427290264427e-08
+            },
+            "k": {
+              "max_absolute": 4.76837158203125e-07,
+              "relative_l2": 2.1207753858317667e-09,
+              "cosine": 1.0,
+              "normalized_max": 1.506015096584483e-09
+            },
+            "v": {
+              "max_absolute": 1.4156103134155273e-07,
+              "relative_l2": 1.3044029723758339e-07,
+              "cosine": 0.9999999999999926,
+              "normalized_max": 4.3259597364803834e-08
+            },
+            "attention": {
+              "max_absolute": 5.781650543212891e-06,
+              "relative_l2": 9.093560647020688e-07,
+              "cosine": 0.9999999999995849,
+              "normalized_max": 1.76728661380597e-06
+            },
+            "attention_residual": {
+              "max_absolute": 8.344650268554688e-07,
+              "relative_l2": 7.463868053837962e-07,
+              "cosine": 0.9999999999997184,
+              "normalized_max": 3.9519421255012615e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 2.1457672119140625e-06,
+              "relative_l2": 1.0972440141152332e-06,
+              "cosine": 0.9999999999993947,
+              "normalized_max": 7.607880377746476e-07
+            },
+            "swiglu": {
+              "max_absolute": 2.7418136596679688e-06,
+              "relative_l2": 1.1747454510940897e-06,
+              "cosine": 0.9999999999993033,
+              "normalized_max": 5.628986913535432e-07
+            },
+            "residual": {
+              "max_absolute": 3.5762786865234375e-06,
+              "relative_l2": 8.276441744699118e-07,
+              "cosine": 0.9999999999996584,
+              "normalized_max": 1.0415502878879714e-06
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0016400814056396484,
+              "relative_l2": 0.00031155062976107706,
+              "cosine": 0.999999951628941,
+              "normalized_max": 0.0002157507250184089
+            },
+            "q": {
+              "max_absolute": 0.002898693084716797,
+              "relative_l2": 0.00015462076490462673,
+              "cosine": 0.9999999880541572,
+              "normalized_max": 0.00019388095256623879
+            },
+            "k": {
+              "max_absolute": 0.0010356903076171875,
+              "relative_l2": 0.00017636205316460266,
+              "cosine": 0.9999999844535457,
+              "normalized_max": 0.0001563272369549527
+            },
+            "v": {
+              "max_absolute": 0.0013263225555419922,
+              "relative_l2": 0.00033153629038199347,
+              "cosine": 0.9999999451397805,
+              "normalized_max": 0.00031528960168885955
+            },
+            "attention": {
+              "max_absolute": 0.002483844757080078,
+              "relative_l2": 0.0007146455678310476,
+              "cosine": 0.9999997562534965,
+              "normalized_max": 0.0008588026405089902
+            },
+            "attention_residual": {
+              "max_absolute": 0.001499176025390625,
+              "relative_l2": 0.00023397432250411206,
+              "cosine": 0.9999999729351917,
+              "normalized_max": 6.680419605144706e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0015698671340942383,
+              "relative_l2": 0.0004823673592780971,
+              "cosine": 0.9999998844600329,
+              "normalized_max": 0.0005417930672210134
+            },
+            "swiglu": {
+              "max_absolute": 0.0037369728088378906,
+              "relative_l2": 0.0006738422510324047,
+              "cosine": 0.9999997745074217,
+              "normalized_max": 0.0013532718026644103
+            },
+            "residual": {
+              "max_absolute": 0.0027923583984375,
+              "relative_l2": 0.00023047212661498628,
+              "cosine": 0.9999999743749246,
+              "normalized_max": 0.00011009560118440005
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0026197433471679688,
+              "relative_l2": 0.0002675090702721802,
+              "cosine": 0.9999999642843262,
+              "normalized_max": 0.0003921406841463103
+            },
+            "q": {
+              "max_absolute": 0.0012664794921875,
+              "relative_l2": 0.000167097618126594,
+              "cosine": 0.9999999862521655,
+              "normalized_max": 0.00014581408177534794
+            },
+            "k": {
+              "max_absolute": 0.0013274550437927246,
+              "relative_l2": 0.0002166341375037378,
+              "cosine": 0.9999999768343976,
+              "normalized_max": 0.00023355827750419023
+            },
+            "v": {
+              "max_absolute": 0.0020589828491210938,
+              "relative_l2": 0.00020961778895361207,
+              "cosine": 0.9999999809632257,
+              "normalized_max": 0.00024699103373355263
+            },
+            "attention": {
+              "max_absolute": 0.0027527809143066406,
+              "relative_l2": 0.00031356408498298496,
+              "cosine": 0.9999999564581648,
+              "normalized_max": 0.00033563036358890194
+            },
+            "attention_residual": {
+              "max_absolute": 0.005096435546875,
+              "relative_l2": 0.00016475297144796176,
+              "cosine": 0.999999986682391,
+              "normalized_max": 3.207899654593727e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0014705657958984375,
+              "relative_l2": 0.0002730455851565044,
+              "cosine": 0.9999999628300082,
+              "normalized_max": 0.00014202365845207476
+            },
+            "swiglu": {
+              "max_absolute": 0.005878448486328125,
+              "relative_l2": 0.00025748743823228264,
+              "cosine": 0.9999999669515313,
+              "normalized_max": 0.00017363362673773064
+            },
+            "residual": {
+              "max_absolute": 0.01214599609375,
+              "relative_l2": 0.0002105761499114015,
+              "cosine": 0.9999999793757645,
+              "normalized_max": 0.0001134201629274941
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.01214599609375,
+          "relative_l2": 0.0002105761499114015,
+          "cosine": 0.9999999793757645,
+          "normalized_max": 0.0001134201629274941
+        },
+        "hidden": {
+          "max_absolute": 0.0055294036865234375,
+          "relative_l2": 0.00024403990653090428,
+          "cosine": 0.9999999703421435,
+          "normalized_max": 0.0001954946804407134
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.0036237239837646484,
+          "relative_l2": 0.00019077577641151615,
+          "cosine": 0.9999999820300721,
+          "normalized_max": 0.0002192142889120579,
+          "top_10_overlap": 10,
+          "actual_top1": 3837,
+          "reference_top1": 3837,
+          "reference_margin": 1.5103683471679688
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.0032531023025512695,
+          "relative_l2": 0.00017920121820845007,
+          "cosine": 0.9999999866138367,
+          "normalized_max": 0.00019679382624255372,
+          "top_10_overlap": 10,
+          "actual_top1": 3837,
+          "reference_top1": 3837,
+          "reference_margin": 1.5103683471679688
+        }
+      },
+      {
+        "position": 10,
+        "candidate": 0,
+        "layers": {
+          "0": {
+            "norm": {
+              "max_absolute": 0.0,
+              "relative_l2": 0.0,
+              "cosine": 1.0,
+              "normalized_max": 0.0
+            },
+            "q": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 5.2726988644690814e-08,
+              "cosine": 0.9999999999999954,
+              "normalized_max": 8.49957510624044e-08
+            },
+            "k": {
+              "max_absolute": 7.62939453125e-06,
+              "relative_l2": 7.28134850897548e-09,
+              "cosine": 0.9999999999999994,
+              "normalized_max": 2.397275544289426e-08
+            },
+            "v": {
+              "max_absolute": 4.76837158203125e-07,
+              "relative_l2": 2.1306208443126237e-07,
+              "cosine": 0.9999999999999782,
+              "normalized_max": 1.9552062253766216e-07
+            },
+            "attention": {
+              "max_absolute": 2.294778823852539e-06,
+              "relative_l2": 9.302227810111064e-07,
+              "cosine": 0.99999999999957,
+              "normalized_max": 7.056148984812602e-07
+            },
+            "attention_residual": {
+              "max_absolute": 8.046627044677734e-07,
+              "relative_l2": 7.622679262595789e-07,
+              "cosine": 0.99999999999971,
+              "normalized_max": 2.205455532429312e-07
+            },
+            "ffn_norm": {
+              "max_absolute": 2.7120113372802734e-06,
+              "relative_l2": 1.2475980815966994e-06,
+              "cosine": 0.9999999999992235,
+              "normalized_max": 1.019909530662291e-06
+            },
+            "swiglu": {
+              "max_absolute": 3.814697265625e-06,
+              "relative_l2": 9.270601334117949e-07,
+              "cosine": 0.9999999999995667,
+              "normalized_max": 3.3478507300490693e-07
+            },
+            "residual": {
+              "max_absolute": 1.430511474609375e-06,
+              "relative_l2": 7.950938266397131e-07,
+              "cosine": 0.9999999999996835,
+              "normalized_max": 2.91854799513264e-07
+            }
+          },
+          "14": {
+            "norm": {
+              "max_absolute": 0.0016300678253173828,
+              "relative_l2": 0.00035938772542611097,
+              "cosine": 0.9999999386289872,
+              "normalized_max": 0.00015308716147518256
+            },
+            "q": {
+              "max_absolute": 0.0016112327575683594,
+              "relative_l2": 0.00016200426799952921,
+              "cosine": 0.999999987420288,
+              "normalized_max": 0.00012477782604604733
+            },
+            "k": {
+              "max_absolute": 0.0014274120330810547,
+              "relative_l2": 0.00019005175619238906,
+              "cosine": 0.9999999876739213,
+              "normalized_max": 0.0001925328635621506
+            },
+            "v": {
+              "max_absolute": 0.0009388327598571777,
+              "relative_l2": 0.00040586551467973263,
+              "cosine": 0.999999926446805,
+              "normalized_max": 0.0002546280025686859
+            },
+            "attention": {
+              "max_absolute": 0.0012998580932617188,
+              "relative_l2": 0.0005018547340598798,
+              "cosine": 0.9999998779100066,
+              "normalized_max": 0.00028179823246555466
+            },
+            "attention_residual": {
+              "max_absolute": 0.00257110595703125,
+              "relative_l2": 0.0002545124049071743,
+              "cosine": 0.9999999676166557,
+              "normalized_max": 0.0001232398663779977
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0013489723205566406,
+              "relative_l2": 0.0004783083599381789,
+              "cosine": 0.9999998926765842,
+              "normalized_max": 0.00024790635676940774
+            },
+            "swiglu": {
+              "max_absolute": 0.00441741943359375,
+              "relative_l2": 0.0007269454751617427,
+              "cosine": 0.9999997641408981,
+              "normalized_max": 0.0014198387676829431
+            },
+            "residual": {
+              "max_absolute": 0.0015984773635864258,
+              "relative_l2": 0.00028005862775031594,
+              "cosine": 0.9999999616265446,
+              "normalized_max": 5.8872279511480816e-05
+            }
+          },
+          "27": {
+            "norm": {
+              "max_absolute": 0.0020760297775268555,
+              "relative_l2": 0.000382354408567073,
+              "cosine": 0.9999999273553594,
+              "normalized_max": 0.00037518423129221333
+            },
+            "q": {
+              "max_absolute": 0.0013642311096191406,
+              "relative_l2": 0.0002388793281558401,
+              "cosine": 0.999999971689078,
+              "normalized_max": 0.0001550691122599559
+            },
+            "k": {
+              "max_absolute": 0.0013828873634338379,
+              "relative_l2": 0.0001658728383781625,
+              "cosine": 0.999999986500192,
+              "normalized_max": 0.0001927459659841959
+            },
+            "v": {
+              "max_absolute": 0.0017752647399902344,
+              "relative_l2": 0.00042446207196210106,
+              "cosine": 0.999999912496143,
+              "normalized_max": 0.0002055655421132734
+            },
+            "attention": {
+              "max_absolute": 0.002111673355102539,
+              "relative_l2": 0.0003266439613049166,
+              "cosine": 0.9999999522243489,
+              "normalized_max": 0.00025324703471940504
+            },
+            "attention_residual": {
+              "max_absolute": 0.0054759979248046875,
+              "relative_l2": 0.00020461056175765144,
+              "cosine": 0.999999979093141,
+              "normalized_max": 3.36541247789448e-05
+            },
+            "ffn_norm": {
+              "max_absolute": 0.0018520355224609375,
+              "relative_l2": 0.0003491671903007301,
+              "cosine": 0.9999999390461265,
+              "normalized_max": 0.0001472741876050191
+            },
+            "swiglu": {
+              "max_absolute": 0.013074874877929688,
+              "relative_l2": 0.0003640952847762604,
+              "cosine": 0.9999999370452538,
+              "normalized_max": 0.00032121446526905495
+            },
+            "residual": {
+              "max_absolute": 0.00960540771484375,
+              "relative_l2": 0.00025936284715111316,
+              "cosine": 0.9999999669263369,
+              "normalized_max": 8.811332367236177e-05
+            }
+          }
+        },
+        "residual": {
+          "max_absolute": 0.00960540771484375,
+          "relative_l2": 0.00025936284715111316,
+          "cosine": 0.9999999669263369,
+          "normalized_max": 8.811332367236177e-05
+        },
+        "hidden": {
+          "max_absolute": 0.009511947631835938,
+          "relative_l2": 0.00030375984694465337,
+          "cosine": 0.9999999539179577,
+          "normalized_max": 0.0002869525819920827
+        },
+        "batch_vs_reference": {
+          "max_absolute": 0.00414276123046875,
+          "relative_l2": 0.0002586030995433453,
+          "cosine": 0.9999999681611251,
+          "normalized_max": 0.0003012294655673363,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.8308486938476562
+        },
+        "serial_vs_reference": {
+          "max_absolute": 0.003376483917236328,
+          "relative_l2": 0.00020343291180829133,
+          "cosine": 0.9999999821193861,
+          "normalized_max": 0.0002455117225693265,
+          "top_10_overlap": 10,
+          "actual_top1": 220,
+          "reference_top1": 220,
+          "reference_margin": 0.8308486938476562
+        }
+      }
+    ]
+  },
+  "reference_guard": {
+    "peak_millicelsius": 99050,
+    "cooldown_ms": 61082.113604999955,
+    "thermal_samples": 2978,
+    "thermal_pauses": 52,
+    "paced_waits": 1653,
+    "host_swapout_pages": 35
+  },
+  "wall_seconds": 147.4566067209962,
+  "after": {
+    "process": {
+      "rss_bytes": 135389184,
+      "peak_rss_bytes": 1216737280,
+      "anonymous_bytes": 109871104,
+      "file_backed_bytes": 25518080,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2868264960,
+      "SwapTotal": 8585732096,
+      "SwapFree": 6458851328
+    },
+    "system_swap_pages": {
+      "pswpin": 1145471,
+      "pswpout": 1980956
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 135389184,
+      "Pss": 126185472,
+      "Pss_Anon": 109871104,
+      "Pss_File": 16314368,
+      "Anonymous": 109871104,
+      "Swap": 0
+    },
+    "minor_faults": 96576,
+    "major_faults": 4
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52027392,
+      "peak_rss_bytes": 52027392,
+      "anonymous_bytes": 29335552,
+      "file_backed_bytes": 22691840,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2950885376,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5424865280
+    },
+    "system_swap_pages": {
+      "pswpin": 913876,
+      "pswpout": 1901065
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52023296,
+      "Pss": 43177984,
+      "Pss_Anon": 29331456,
+      "Pss_File": 13846528,
+      "Anonymous": 29331456,
+      "Swap": 0
+    },
+    "minor_faults": 11571,
+    "major_faults": 13
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 2.1882306229963433,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 91000,
+      "cooldown_ms": 4298.631893,
+      "thermal_samples": 19,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 26
+    },
+    "native_integrity": {
+      "peak_millicelsius": 87000,
+      "cooldown_ms": 1516.999531,
+      "thermal_samples": 116,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "python": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        16141,
+        26753,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        30280,
+        1172,
+        25,
+        6979,
+        374,
+        68347,
+        1445,
+        568,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        73594,
+        12669,
+        198,
+        750,
+        374,
+        68347,
+        1445,
+        982,
+        262,
+        470,
+        308,
+        1018,
+        220,
+        17,
+        621,
+        220
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 2.1797774370061234,
+          "cooldown_seconds": 2.025051819,
+          "output_head_ms": 12.641944000000002,
+          "attention_ms": 23.126968000000147,
+          "ffn_ms": 75.9759230000002
+        },
+        {
+          "wall_seconds": 0.6706494609970832,
+          "cooldown_seconds": 0.5079769469999992,
+          "output_head_ms": 16.669692,
+          "attention_ms": 25.20325800000012,
+          "ffn_ms": 79.10020900000018
+        },
+        {
+          "wall_seconds": 0.6285004689998459,
+          "cooldown_seconds": 0.509444905999997,
+          "output_head_ms": 12.326113999999997,
+          "attention_ms": 22.243490999999835,
+          "ffn_ms": 49.604873
+        },
+        {
+          "wall_seconds": 0.6412251779984217,
+          "cooldown_seconds": 0.5086257079999996,
+          "output_head_ms": 20.930388000000008,
+          "attention_ms": 22.006782999999928,
+          "ffn_ms": 51.09758800000009
+        },
+        {
+          "wall_seconds": 0.42752913600998,
+          "cooldown_seconds": 0.25504544199999873,
+          "output_head_ms": 19.896259999999984,
+          "attention_ms": 29.157591000000025,
+          "ffn_ms": 73.7940339999991
+        },
+        {
+          "wall_seconds": 0.6365733419952448,
+          "cooldown_seconds": 0.5078638879999998,
+          "output_head_ms": 17.872057000000012,
+          "attention_ms": 22.37549100000001,
+          "ffn_ms": 52.401876999999786
+        },
+        {
+          "wall_seconds": 0.378542133999872,
+          "cooldown_seconds": 0.25449593200000165,
+          "output_head_ms": 12.022385,
+          "attention_ms": 22.33281799999986,
+          "ffn_ms": 55.51556099999971
+        },
+        {
+          "wall_seconds": 2.152927240997087,
+          "cooldown_seconds": 2.025550790000001,
+          "output_head_ms": 14.326988,
+          "attention_ms": 22.747948000000292,
+          "ffn_ms": 53.2278580000002
+        },
+        {
+          "wall_seconds": 0.180786443001125,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 16.20805500000006,
+          "attention_ms": 36.418779999999856,
+          "ffn_ms": 73.42438399999946
+        },
+        {
+          "wall_seconds": 0.6680774510023184,
+          "cooldown_seconds": 0.5099535389999983,
+          "output_head_ms": 11.723034000000013,
+          "attention_ms": 31.274970999999596,
+          "ffn_ms": 63.77743099999998
+        },
+        {
+          "wall_seconds": 0.645428132993402,
+          "cooldown_seconds": 0.509473664000001,
+          "output_head_ms": 12.717838,
+          "attention_ms": 27.27761499999997,
+          "ffn_ms": 56.51034499999969
+        },
+        {
+          "wall_seconds": 1.6551744000025792,
+          "cooldown_seconds": 1.518997134000001,
+          "output_head_ms": 12.424108999999987,
+          "attention_ms": 24.30302900000038,
+          "ffn_ms": 59.3321149999997
+        },
+        {
+          "wall_seconds": 1.1536696100083645,
+          "cooldown_seconds": 1.012881018,
+          "output_head_ms": 14.520953999999989,
+          "attention_ms": 26.87769500000013,
+          "ffn_ms": 60.13911400000097
+        },
+        {
+          "wall_seconds": 0.9029256200010423,
+          "cooldown_seconds": 0.7644565919999986,
+          "output_head_ms": 22.307373000000013,
+          "attention_ms": 25.439666999999986,
+          "ffn_ms": 52.523506
+        },
+        {
+          "wall_seconds": 0.6739756949973525,
+          "cooldown_seconds": 0.5086047270000017,
+          "output_head_ms": 14.15934500000003,
+          "attention_ms": 36.278966999999625,
+          "ffn_ms": 69.06926999999905
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1252769792,
+        "peak_rss_bytes": 1252769792,
+        "anonymous_bytes": 160464896,
+        "file_backed_bytes": 1092304896,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 914048,
+        "pswpout": 1901091
+      },
+      "time_to_first_token_seconds": 22.401987595003447,
+      "prefill": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 19015.810877000004,
+        "thermal_samples": 588,
+        "thermal_pauses": 36,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 24,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 24,
+        "output_calls": 1,
+        "attention_ms": 584.6248240000004,
+        "ffn_ms": 1860.592064999999,
+        "output_ms": 18.669312,
+        "guarded_wall_ms": 22401.742716
+      },
+      "stop": "aborted",
+      "error": "thermal cooldown budget exhausted",
+      "text": "```python\ndef is_even(n):\n    return n % 2 == ",
+      "session": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 30436.044191,
+        "thermal_samples": 1019,
+        "thermal_pauses": 65,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 39,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 39,
+        "output_calls": 16,
+        "attention_ms": 988.6143230000001,
+        "ffn_ms": 2801.9126499999975,
+        "output_ms": 249.4158480000001,
+        "guarded_wall_ms": 36026.555099000005
+      },
+      "process_after": {
+        "rss_bytes": 1252769792,
+        "peak_rss_bytes": 1252769792,
+        "anonymous_bytes": 160464896,
+        "file_backed_bytes": 1092304896,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 915431,
+        "pswpout": 1901091
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Python only: define is_even(n)."
+        }
+      ]
+    }
+  },
+  "aborted": "RuntimeError: thermal cooldown budget exhausted",
+  "after": {
+    "process": {
+      "rss_bytes": 1223409664,
+      "peak_rss_bytes": 1252659200,
+      "anonymous_bytes": 131104768,
+      "file_backed_bytes": 1092304896,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2852818944,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5431918592
+    },
+    "system_swap_pages": {
+      "pswpin": 915431,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 1223409664,
+      "Pss": 1214288896,
+      "Pss_Anon": 131104768,
+      "Pss_File": 1083184128,
+      "Anonymous": 131104768,
+      "Swap": 0
+    },
+    "minor_faults": 55255,
+    "major_faults": 4602
+  },
+  "guard": {
+    "peak_millicelsius": 83000,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 1,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 26
+  }
+}

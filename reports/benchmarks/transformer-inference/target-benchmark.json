@@ -1,0 +1,838 @@
+{
+  "model": "target",
+  "mode": "benchmark",
+  "before": {
+    "process": {
+      "rss_bytes": 51875840,
+      "peak_rss_bytes": 51875840,
+      "anonymous_bytes": 29212672,
+      "file_backed_bytes": 22663168,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3491508224,
+      "SwapTotal": 8585732096,
+      "SwapFree": 4719697920
+    },
+    "system_swap_pages": {
+      "pswpin": 556329,
+      "pswpout": 1626198
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 51875840,
+      "Pss": 42967040,
+      "Pss_Anon": 29212672,
+      "Pss_File": 13754368,
+      "Anonymous": 29212672,
+      "Swap": 0
+    },
+    "minor_faults": 11563,
+    "major_faults": 2
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.22384808499191422,
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 84000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 2,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 83000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 38,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "runs": [
+    {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        38409,
+        374,
+        264,
+        15811,
+        5344,
+        315
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.3665156759961974,
+          "cooldown_seconds": 0.25548005899999954,
+          "output_head_ms": 11.388853999999993,
+          "attention_ms": 21.48293300000023,
+          "ffn_ms": 46.816795000000184
+        },
+        {
+          "wall_seconds": 0.37638003900065087,
+          "cooldown_seconds": 0.2540751390000005,
+          "output_head_ms": 14.295102000000007,
+          "attention_ms": 23.468758999999864,
+          "ffn_ms": 51.671752999999626
+        },
+        {
+          "wall_seconds": 0.38989438000135124,
+          "cooldown_seconds": 0.25438545200000046,
+          "output_head_ms": 14.151928000000005,
+          "attention_ms": 26.145285999999828,
+          "ffn_ms": 57.10822299999927
+        },
+        {
+          "wall_seconds": 0.3911870019946946,
+          "cooldown_seconds": 0.2547980160000006,
+          "output_head_ms": 16.476016,
+          "attention_ms": 26.524907999999982,
+          "ffn_ms": 54.25188600000001
+        },
+        {
+          "wall_seconds": 0.374939446002827,
+          "cooldown_seconds": 0.25437198999999966,
+          "output_head_ms": 11.900753999999992,
+          "attention_ms": 23.74591799999996,
+          "ffn_ms": 51.073772000001554
+        }
+      ],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 1251848192,
+        "peak_rss_bytes": 1251848192,
+        "anonymous_bytes": 159633408,
+        "file_backed_bytes": 1092214784,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 556397,
+        "pswpout": 1626198
+      },
+      "time_to_first_token_seconds": 18.177166133988067,
+      "prefill": {
+        "peak_millicelsius": 95000,
+        "cooldown_ms": 14203.521151,
+        "thermal_samples": 700,
+        "thermal_pauses": 26,
+        "host_swapout_pages": 0,
+        "length": 36,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 36,
+        "output_calls": 1,
+        "attention_ms": 701.3586989999998,
+        "ffn_ms": 2194.951282999997,
+        "output_ms": 12.370453,
+        "guarded_wall_ms": 18176.961892
+      },
+      "stop": "limit",
+      "text": "Gravity is a fundamental force of",
+      "session": {
+        "peak_millicelsius": 95000,
+        "cooldown_ms": 15476.631807000002,
+        "thermal_samples": 819,
+        "thermal_pauses": 31,
+        "host_swapout_pages": 0,
+        "length": 41,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 41,
+        "output_calls": 6,
+        "attention_ms": 822.7265029999996,
+        "ffn_ms": 2455.873711999998,
+        "output_ms": 80.583107,
+        "guarded_wall_ms": 20074.984260999998
+      },
+      "process_after": {
+        "rss_bytes": 1251127296,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 159633408,
+        "file_backed_bytes": 1091493888,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 599266,
+        "pswpout": 1626198
+      },
+      "summary": {
+        "ttft_wall_seconds": 18.177166133988067,
+        "prefill_wall_tps": 1.9805067376639314,
+        "prefill_excluding_cooldown_tps": 9.059692084754145,
+        "decode_wall_tps": 2.63308043654832,
+        "decode_excluding_cooldown_tps": 7.989697930141384,
+        "decode_median_ms": 376.38003900065087,
+        "decode_p95_ms": 390.9284775960259,
+        "head_median_ms": 14.151928000000005
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        38409,
+        374,
+        264,
+        15811,
+        5344,
+        315
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.679333816995495,
+          "cooldown_seconds": 1.5187658279999996,
+          "output_head_ms": 21.035575,
+          "attention_ms": 26.971574000000032,
+          "ffn_ms": 67.49171999999885
+        },
+        {
+          "wall_seconds": 0.18105047299468424,
+          "cooldown_seconds": 0.0,
+          "output_head_ms": 19.151563999999993,
+          "attention_ms": 28.07670199999984,
+          "ffn_ms": 84.49752600000011
+        },
+        {
+          "wall_seconds": 0.40713933898950927,
+          "cooldown_seconds": 0.25431958400000076,
+          "output_head_ms": 14.403084,
+          "attention_ms": 31.449473000000012,
+          "ffn_ms": 59.89698999999928
+        },
+        {
+          "wall_seconds": 0.3804337920009857,
+          "cooldown_seconds": 0.2547786550000001,
+          "output_head_ms": 13.140624000000003,
+          "attention_ms": 25.141777999999817,
+          "ffn_ms": 49.5328329999993
+        },
+        {
+          "wall_seconds": 1.152374426004826,
+          "cooldown_seconds": 1.0132485450000004,
+          "output_head_ms": 13.721938000000009,
+          "attention_ms": 29.180264000000307,
+          "ffn_ms": 56.173195000000305
+        }
+      ],
+      "kernel": "avx512",
+      "process_before": {
+        "rss_bytes": 1243164672,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1092112384,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 599270,
+        "pswpout": 1626198
+      },
+      "time_to_first_token_seconds": 12.11605858799885,
+      "prefill": {
+        "peak_millicelsius": 99000,
+        "cooldown_ms": 8380.279888,
+        "thermal_samples": 665,
+        "thermal_pauses": 24,
+        "host_swapout_pages": 0,
+        "length": 36,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 36,
+        "output_calls": 1,
+        "attention_ms": 681.8471440000008,
+        "ffn_ms": 2010.388865000001,
+        "output_ms": 14.867232999999999,
+        "guarded_wall_ms": 12115.85189
+      },
+      "stop": "limit",
+      "text": "Gravity is a fundamental force of",
+      "session": {
+        "peak_millicelsius": 99000,
+        "cooldown_ms": 11421.3925,
+        "thermal_samples": 805,
+        "thermal_pauses": 28,
+        "host_swapout_pages": 0,
+        "length": 41,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 41,
+        "output_calls": 6,
+        "attention_ms": 822.6669350000008,
+        "ffn_ms": 2327.981128999999,
+        "output_ms": 96.320018,
+        "guarded_wall_ms": 15915.108216999999
+      },
+      "process_after": {
+        "rss_bytes": 1242116096,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1091063808,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 609873,
+        "pswpout": 1626198
+      },
+      "summary": {
+        "ttft_wall_seconds": 12.11605858799885,
+        "prefill_wall_tps": 2.9712632815805775,
+        "prefill_excluding_cooldown_tps": 9.63654511976608,
+        "decode_wall_tps": 1.315674578251923,
+        "decode_excluding_cooldown_tps": 6.585713018842966,
+        "decode_median_ms": 407.13933898950927,
+        "decode_p95_ms": 1573.9419387973612,
+        "head_median_ms": 14.403084
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        38409,
+        374,
+        264,
+        15811,
+        5344,
+        315
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 1.3983112830028404,
+          "cooldown_seconds": 1.2664206240000002,
+          "output_head_ms": 13.423032000000001,
+          "attention_ms": 27.852228000000082,
+          "ffn_ms": 53.93211699999938
+        },
+        {
+          "wall_seconds": 3.165293553000083,
+          "cooldown_seconds": 3.0352677630000016,
+          "output_head_ms": 12.639252000000003,
+          "attention_ms": 27.824458999999933,
+          "ffn_ms": 53.757961999999225
+        },
+        {
+          "wall_seconds": 0.40923600101086777,
+          "cooldown_seconds": 0.25505271300000093,
+          "output_head_ms": 12.927122000000011,
+          "attention_ms": 32.85703600000022,
+          "ffn_ms": 62.881279999999606
+        },
+        {
+          "wall_seconds": 0.3889445350068854,
+          "cooldown_seconds": 0.25417541899999924,
+          "output_head_ms": 13.933107,
+          "attention_ms": 28.275388000000248,
+          "ffn_ms": 54.06322899999941
+        },
+        {
+          "wall_seconds": 3.9191079230076866,
+          "cooldown_seconds": 3.783773502,
+          "output_head_ms": 16.024260999999996,
+          "attention_ms": 27.282952000000023,
+          "ffn_ms": 51.338355000001684
+        }
+      ],
+      "kernel": "avx512",
+      "process_before": {
+        "rss_bytes": 1242116096,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1091063808,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 609875,
+        "pswpout": 1626198
+      },
+      "time_to_first_token_seconds": 17.703240118004032,
+      "prefill": {
+        "peak_millicelsius": 92000,
+        "cooldown_ms": 13429.901068000003,
+        "thermal_samples": 743,
+        "thermal_pauses": 22,
+        "host_swapout_pages": 0,
+        "length": 36,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 36,
+        "output_calls": 1,
+        "attention_ms": 786.6124159999986,
+        "ffn_ms": 2290.406184000002,
+        "output_ms": 11.191629,
+        "guarded_wall_ms": 17703.053912
+      },
+      "stop": "limit",
+      "text": "Gravity is a fundamental force of",
+      "session": {
+        "peak_millicelsius": 95000,
+        "cooldown_ms": 22024.591089000005,
+        "thermal_samples": 900,
+        "thermal_pauses": 29,
+        "host_swapout_pages": 0,
+        "length": 41,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 41,
+        "output_calls": 6,
+        "attention_ms": 930.7044789999991,
+        "ffn_ms": 2566.3791270000015,
+        "output_ms": 80.13840300000001,
+        "guarded_wall_ms": 26982.980496999997
+      },
+      "process_after": {
+        "rss_bytes": 1240346624,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1089294336,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 653898,
+        "pswpout": 1626198
+      },
+      "summary": {
+        "ttft_wall_seconds": 17.703240118004032,
+        "prefill_wall_tps": 2.033526052860139,
+        "prefill_excluding_cooldown_tps": 8.424325703799715,
+        "decode_wall_tps": 0.5387412440867546,
+        "decode_excluding_cooldown_tps": 7.2864706264769925,
+        "decode_median_ms": 1398.3112830028404,
+        "decode_p95_ms": 3768.345049006166,
+        "head_median_ms": 13.423032000000001
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        38409,
+        374,
+        264,
+        15811,
+        5344,
+        315
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.4196833220048575,
+          "cooldown_seconds": 0.25490903099999923,
+          "output_head_ms": 15.670998999999998,
+          "attention_ms": 32.109242999999765,
+          "ffn_ms": 70.75852299999951
+        },
+        {
+          "wall_seconds": 0.6729644959996222,
+          "cooldown_seconds": 0.5094385999999976,
+          "output_head_ms": 23.56977599999999,
+          "attention_ms": 30.53306100000009,
+          "ffn_ms": 56.81215800000018
+        },
+        {
+          "wall_seconds": 4.2287956590007525,
+          "cooldown_seconds": 4.039678014000001,
+          "output_head_ms": 27.74777499999999,
+          "attention_ms": 32.27176799999995,
+          "ffn_ms": 80.05693299999848
+        },
+        {
+          "wall_seconds": 0.4575203559943475,
+          "cooldown_seconds": 0.25319985299999825,
+          "output_head_ms": 20.12339200000001,
+          "attention_ms": 36.644779999999855,
+          "ffn_ms": 74.86189000000059
+        },
+        {
+          "wall_seconds": 1.6995948300027521,
+          "cooldown_seconds": 1.5143761730000005,
+          "output_head_ms": 14.034832000000009,
+          "attention_ms": 32.3160959999999,
+          "ffn_ms": 82.8950460000001
+        }
+      ],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 1240346624,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1089294336,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 653898,
+        "pswpout": 1626198
+      },
+      "time_to_first_token_seconds": 30.58078384399414,
+      "prefill": {
+        "peak_millicelsius": 96000,
+        "cooldown_ms": 26086.210842000004,
+        "thermal_samples": 810,
+        "thermal_pauses": 41,
+        "host_swapout_pages": 0,
+        "length": 36,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 36,
+        "output_calls": 1,
+        "attention_ms": 836.6747459999996,
+        "ffn_ms": 2429.2462989999995,
+        "output_ms": 24.851808000000002,
+        "guarded_wall_ms": 30580.553138
+      },
+      "stop": "limit",
+      "text": "Gravity is a fundamental force of",
+      "session": {
+        "peak_millicelsius": 96000,
+        "cooldown_ms": 32657.812513,
+        "thermal_samples": 985,
+        "thermal_pauses": 48,
+        "host_swapout_pages": 0,
+        "length": 41,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 41,
+        "output_calls": 6,
+        "attention_ms": 1000.5496939999991,
+        "ffn_ms": 2794.6308489999983,
+        "output_ms": 125.998582,
+        "guarded_wall_ms": 38057.869847999995
+      },
+      "process_after": {
+        "rss_bytes": 1239871488,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1088819200,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 677084,
+        "pswpout": 1626198
+      },
+      "summary": {
+        "ttft_wall_seconds": 30.58078384399414,
+        "prefill_wall_tps": 1.1772098512468363,
+        "prefill_excluding_cooldown_tps": 8.009659645983643,
+        "decode_wall_tps": 0.6685780275731242,
+        "decode_excluding_cooldown_tps": 5.512940573908851,
+        "decode_median_ms": 672.9644959996222,
+        "decode_p95_ms": 3722.955493201152,
+        "head_median_ms": 20.12339200000001
+      }
+    },
+    {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        2610,
+        525,
+        1207,
+        16948,
+        11,
+        3465,
+        553,
+        54364,
+        14817,
+        13,
+        1446,
+        525,
+        264,
+        10950,
+        17847,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        840,
+        20772,
+        23249,
+        304,
+        4285,
+        3793,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [],
+      "decode_steps": [],
+      "kernel": "avx2",
+      "process_before": {
+        "rss_bytes": 1239871488,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1088819200,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 677084,
+        "pswpout": 1626198
+      },
+      "stop": "aborted",
+      "error": "thermal limit or lost telemetry during cooldown",
+      "text": "",
+      "session": {
+        "peak_millicelsius": 100000,
+        "cooldown_ms": 15454.511496,
+        "thermal_samples": 304,
+        "thermal_pauses": 14,
+        "host_swapout_pages": 0,
+        "length": 0,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 10,
+        "output_calls": 0,
+        "attention_ms": 274.25846700000005,
+        "ffn_ms": 920.2292960000008,
+        "output_ms": 0.0,
+        "guarded_wall_ms": 17155.093721
+      },
+      "process_after": {
+        "rss_bytes": 1238691840,
+        "peak_rss_bytes": 1251700736,
+        "anonymous_bytes": 151052288,
+        "file_backed_bytes": 1087639552,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 687905,
+        "pswpout": 1626198
+      }
+    }
+  ],
+  "aborted": "RuntimeError: thermal limit or lost telemetry during cooldown",
+  "after": {
+    "process": {
+      "rss_bytes": 1238691840,
+      "peak_rss_bytes": 1251700736,
+      "anonymous_bytes": 151052288,
+      "file_backed_bytes": 1087639552,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2579042304,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5278056448
+    },
+    "system_swap_pages": {
+      "pswpin": 687905,
+      "pswpout": 1626198
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 1238691840,
+      "Pss": 1229429760,
+      "Pss_Anon": 151052288,
+      "Pss_File": 1078377472,
+      "Anonymous": 151052288,
+      "Swap": 0
+    },
+    "minor_faults": 63794,
+    "major_faults": 29
+  },
+  "guard": {
+    "peak_millicelsius": 87000,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 5,
+    "thermal_pauses": 0,
+    "host_swapout_pages": 0
+  }
+}

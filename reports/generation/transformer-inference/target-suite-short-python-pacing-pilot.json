@@ -1,0 +1,90 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52162560,
+      "peak_rss_bytes": 52162560,
+      "anonymous_bytes": 29356032,
+      "file_backed_bytes": 22806528,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3250216960,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5507796992
+    },
+    "system_swap_pages": {
+      "pswpin": 930821,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52158464,
+      "Pss": 43315200,
+      "Pss_Anon": 29351936,
+      "Pss_File": 13963264,
+      "Anonymous": 29351936,
+      "Swap": 0
+    },
+    "minor_faults": 11588,
+    "major_faults": 0
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "aborted": "RuntimeError: thermal limit or lost telemetry during cooldown",
+  "after": {
+    "process": {
+      "rss_bytes": 156078080,
+      "peak_rss_bytes": 156078080,
+      "anonymous_bytes": 130330624,
+      "file_backed_bytes": 25747456,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3124908032,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5507981312
+    },
+    "system_swap_pages": {
+      "pswpin": 930866,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 156078080,
+      "Pss": 147021824,
+      "Pss_Anon": 130330624,
+      "Pss_File": 16691200,
+      "Anonymous": 130330624,
+      "Swap": 0
+    },
+    "minor_faults": 40953,
+    "major_faults": 0
+  },
+  "guard": {
+    "peak_millicelsius": -1,
+    "cooldown_ms": 0.0,
+    "thermal_samples": 0,
+    "thermal_pauses": 0,
+    "paced_waits": 0,
+    "host_swapout_pages": 0
+  }
+}

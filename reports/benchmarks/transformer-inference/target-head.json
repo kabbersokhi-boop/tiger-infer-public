@@ -1,0 +1,152 @@
+{
+  "model": "target",
+  "mode": "head",
+  "before": {
+    "process": {
+      "rss_bytes": 51953664,
+      "peak_rss_bytes": 51953664,
+      "anonymous_bytes": 29208576,
+      "file_backed_bytes": 22745088,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3363229696,
+      "SwapTotal": 8585732096,
+      "SwapFree": 4958453760
+    },
+    "system_swap_pages": {
+      "pswpin": 513889,
+      "pswpout": 1518583
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 51888128,
+      "Pss": 43016192,
+      "Pss_Anon": 29208576,
+      "Pss_File": 13807616,
+      "Anonymous": 29208576,
+      "Swap": 0
+    },
+    "minor_faults": 11512,
+    "major_faults": 51
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "head": {
+    "type": "Q6_K",
+    "rows": 151936,
+    "columns": 1536,
+    "seed": 3173,
+    "weight_bytes": 191439360,
+    "kernels": {
+      "scalar": [
+        {
+          "compute_ms": 907.1837079827674,
+          "wall_ms": 5574.8369969951455,
+          "max_absolute_error": 1.1677959133038485e-07,
+          "bound_fraction": 0.0006921323225356267,
+          "checksum": -4183.312872963412
+        }
+      ],
+      "avx2": [
+        {
+          "compute_ms": 14.3851679895306,
+          "wall_ms": 21.667494002031162,
+          "max_absolute_error": 4.070333115002711e-07,
+          "bound_fraction": 0.0023001066076714562,
+          "checksum": -4183.312925193459
+        },
+        {
+          "compute_ms": 15.283281987649389,
+          "wall_ms": 281.2223049986642,
+          "max_absolute_error": 4.070333115002711e-07,
+          "bound_fraction": 0.0023001066076714562,
+          "checksum": -4183.312925193459
+        },
+        {
+          "compute_ms": 22.733202975359745,
+          "wall_ms": 35.29272000014316,
+          "max_absolute_error": 4.070333115002711e-07,
+          "bound_fraction": 0.0023001066076714562,
+          "checksum": -4183.312925193459
+        }
+      ],
+      "avx512": [
+        {
+          "compute_ms": 13.578021971625276,
+          "wall_ms": 22.34596099879127,
+          "max_absolute_error": 4.576534111677688e-07,
+          "bound_fraction": 0.0026052175910724305,
+          "checksum": -4183.312906436622
+        },
+        {
+          "compute_ms": 18.691817997023463,
+          "wall_ms": 27.47790000285022,
+          "max_absolute_error": 4.576534111677688e-07,
+          "bound_fraction": 0.0026052175910724305,
+          "checksum": -4183.312906436622
+        },
+        {
+          "compute_ms": 22.222776009584777,
+          "wall_ms": 34.88950700557325,
+          "max_absolute_error": 4.576534111677688e-07,
+          "bound_fraction": 0.0026052175910724305,
+          "checksum": -4183.312906436622
+        }
+      ]
+    }
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 99700736,
+      "peak_rss_bytes": 1616191488,
+      "anonymous_bytes": 73875456,
+      "file_backed_bytes": 25825280,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3444895744,
+      "SwapTotal": 8585732096,
+      "SwapFree": 4719566848
+    },
+    "system_swap_pages": {
+      "pswpin": 556297,
+      "pswpout": 1626198
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 99700736,
+      "Pss": 90542080,
+      "Pss_Anon": 73875456,
+      "Pss_File": 16666624,
+      "Anonymous": 73875456,
+      "Swap": 0
+    },
+    "minor_faults": 99668,
+    "major_faults": 123
+  },
+  "guard": {
+    "peak_millicelsius": 98050,
+    "cooldown_ms": 19504.487322,
+    "thermal_samples": 676,
+    "thermal_pauses": 31,
+    "host_swapout_pages": 107615
+  }
+}

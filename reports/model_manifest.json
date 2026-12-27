@@ -1,0 +1,28 @@
+{
+  "draft": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "6dd44a1fb35d11b5d1b28902876ce3cc9e882d0e",
+    "filename": "qwen2.5-0.5b-instruct-q4_0.gguf",
+    "expected_size": 428730208,
+    "observed_size": 428730208,
+    "expected_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+    "observed_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+    "license": "apache-2.0",
+    "license_source_repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "license_source_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "quantization": "Q4_0"
+  },
+  "target": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "dd26da440ef0330c47919d1ecae0966d24022222",
+    "filename": "qwen2.5-1.5b-instruct-q4_0.gguf",
+    "expected_size": 1066227232,
+    "observed_size": 1066227232,
+    "expected_sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+    "observed_sha256": "dcd819ff094852c38faba6873d8ff0c9d51eadb2844539e52042ae5d647bbfdb",
+    "license": "apache-2.0",
+    "license_source_repo": "Qwen/Qwen2.5-1.5B-Instruct",
+    "license_source_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "quantization": "Q4_0"
+  }
+}

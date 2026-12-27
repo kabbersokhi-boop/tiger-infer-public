@@ -1,0 +1,53 @@
+Accepted batched verification baseline: TIGER_HARDWARE_REPORTS=build/speculative-decoding/hardware bash scripts/verify.sh
+100% tests passed out of 15
+172 passed in 2.61s
+100% tests passed out of 15
+172 passed in 5.92s
+
+Accepted baseline attempt: run -m pytest -q tests/real
+E       RuntimeError: sustained workload memory guard: RSS=491413504, process swap=26816512, host available=4199337984, host swap-out pages=12353
+E       RuntimeError: sustained workload memory guard: RSS=498450432, process swap=20086784, host available=4192079872, host swap-out pages=0
+FAILED tests/real/test_inference_real.py::test_real_inference_replay[draft]
+FAILED tests/real/test_inference_real.py::test_real_inference_replay[target]
+FAILED tests/real/test_inference_real.py::test_official_incremental_utf8_and_chat_boundaries
+FAILED tests/real/test_model_weights.py::test_real_weights[draft] - RuntimeEr...
+FAILED tests/real/test_model_weights.py::test_real_weights[target] - RuntimeE...
+5 failed, 2 passed in 70.32s (0:01:10)
+
+speculative decoding final: TIGER_HARDWARE_REPORTS=build/speculative-decoding/hardware bash scripts/verify.sh
+100% tests passed out of 18
+227 passed in 3.03s
+100% tests passed out of 18
+227 passed in 17.07s
+
+Native-only: cmake -S . -B build/native -G Ninja -DCMAKE_BUILD_TYPE=Release -DTIGER_PYTHON=OFF; cmake --build build/native --parallel 2; hardware_probe.py run --check build/native/tiger_isa_check -- ctest --test-dir build/native --output-on-failure
+100% tests passed out of 18
+
+Real-model regression and speculative decoding integration via pinned reference environment in fresh processes
+
+$ run -m pytest -q tests/real/test_batch_real.py
+..                                                                       [100%]
+2 passed in 7.45s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_real_inference_replay[draft]
+.                                                                        [100%]
+1 passed in 3.51s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_real_inference_replay[target]
+.                                                                        [100%]
+1 passed in 6.18s
+
+$ run -m pytest -q tests/real/test_inference_real.py::test_official_incremental_utf8_and_chat_boundaries
+.                                                                        [100%]
+1 passed in 0.45s
+
+$ run -m pytest -q tests/real/test_model_weights.py
+..                                                                       [100%]
+2 passed in 1.45s
+
+$ run -m pytest -q tests/real/test_speculative_real.py
+.                                                                        [100%]
+1 passed in 11.60s
+
+Offline CLI: unshare -Urn ... py/generate.py --model target --draft-model draft --decode-mode speculative --schedule delayed --verify batched --spec-k 2 --kernel avx2 --max-new-tokens 3
+4

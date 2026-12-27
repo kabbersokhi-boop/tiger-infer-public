@@ -1,0 +1,284 @@
+{
+  "provenance": "trusted hand-authored fixtures; no model was run",
+  "tasks": 12,
+  "accepted": 12,
+  "results": [
+    {
+      "task": "sum_evens",
+      "elapsed_ms": 32.23044899641536,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        -2,
+        0,
+        12
+      ],
+      "expected": [
+        -2,
+        0,
+        12
+      ]
+    },
+    {
+      "task": "clamp",
+      "elapsed_ms": 32.17454800324049,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "expected": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "task": "normalize",
+      "elapsed_ms": 32.155509004951455,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        "a b c",
+        "",
+        "alpha"
+      ],
+      "expected": [
+        "a b c",
+        "",
+        "alpha"
+      ]
+    },
+    {
+      "task": "unique",
+      "elapsed_ms": 32.14384999591857,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        [
+          "b",
+          "a",
+          "c"
+        ],
+        [],
+        [
+          ""
+        ]
+      ],
+      "expected": [
+        [
+          "b",
+          "a",
+          "c"
+        ],
+        [],
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "task": "json_names",
+      "elapsed_ms": 32.04651299165562,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        [
+          "x",
+          "a"
+        ],
+        []
+      ],
+      "expected": [
+        [
+          "x",
+          "a"
+        ],
+        []
+      ]
+    },
+    {
+      "task": "json_sum",
+      "elapsed_ms": 32.199605004279874,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        2,
+        0
+      ],
+      "expected": [
+        2,
+        0
+      ]
+    },
+    {
+      "task": "bisect",
+      "elapsed_ms": 32.502584988833405,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "expected": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "task": "runs",
+      "elapsed_ms": 32.313843999872915,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "task": "sql_counts",
+      "elapsed_ms": 65.36797099397518,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        [
+          "A",
+          1
+        ],
+        [
+          "B",
+          2
+        ]
+      ],
+      "expected": [
+        [
+          "A",
+          1
+        ],
+        [
+          "B",
+          2
+        ]
+      ]
+    },
+    {
+      "task": "sql_missing",
+      "elapsed_ms": 32.25914201175328,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "expected": [
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "task": "fix_last",
+      "elapsed_ms": 64.35592799971346,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        8,
+        null,
+        "x"
+      ],
+      "expected": [
+        8,
+        null,
+        "x"
+      ]
+    },
+    {
+      "task": "write_test",
+      "elapsed_ms": 64.92803699802607,
+      "syntax_valid": true,
+      "accepted": true,
+      "status": "executed",
+      "actual": [
+        true,
+        false
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    }
+  ],
+  "expected_failures": [
+    {
+      "task": "sum_evens",
+      "syntax_valid": true,
+      "accepted": false,
+      "status": "executed",
+      "actual": [
+        6,
+        0,
+        12
+      ],
+      "expected": [
+        -2,
+        0,
+        12
+      ]
+    },
+    {
+      "task": "write_test",
+      "syntax_valid": true,
+      "accepted": false,
+      "status": "executed",
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "task": "sql_counts",
+      "syntax_valid": null,
+      "accepted": null,
+      "status": "execution_error",
+      "error": "DatabaseError"
+    }
+  ]
+}

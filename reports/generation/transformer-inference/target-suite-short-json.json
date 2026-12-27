@@ -1,0 +1,333 @@
+{
+  "model": "target",
+  "mode": "suite",
+  "before": {
+    "process": {
+      "rss_bytes": 52219904,
+      "peak_rss_bytes": 52219904,
+      "anonymous_bytes": 29335552,
+      "file_backed_bytes": 22884352,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 2958483456,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5431922688
+    },
+    "system_swap_pages": {
+      "pswpin": 915432,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 52215808,
+      "Pss": 43301888,
+      "Pss_Anon": 29331456,
+      "Pss_File": 13970432,
+      "Anonymous": 29331456,
+      "Swap": 0
+    },
+    "minor_faults": 11582,
+    "major_faults": 0
+  },
+  "workers": {
+    "worker_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "physical_cores": 4,
+    "dynamic": false
+  },
+  "hardware": {
+    "tiger_lake": true,
+    "avx2": true,
+    "avx512": true,
+    "vnni": true,
+    "tigerlake_isa": true,
+    "xcr0": 743
+  },
+  "page_cache": "unknown, already used model files",
+  "load_seconds": 0.20735777501249686,
+  "loading_guard": {
+    "boundary": {
+      "peak_millicelsius": 86000,
+      "cooldown_ms": 1013.283227,
+      "thermal_samples": 6,
+      "thermal_pauses": 1,
+      "host_swapout_pages": 0
+    },
+    "native_integrity": {
+      "peak_millicelsius": 84000,
+      "cooldown_ms": 0.0,
+      "thermal_samples": 34,
+      "thermal_pauses": 0,
+      "host_swapout_pages": 0
+    }
+  },
+  "mapping": {
+    "mapped_bytes": 1066227232,
+    "mapped_rss_bytes": 1066229760,
+    "parser_owned_upper_bound_bytes": 97536,
+    "model_extra_reservation_bytes": 257792,
+    "tensor_bytes": 1060276736
+  },
+  "examples": {
+    "json": {
+      "prompt_ids": [
+        151644,
+        8948,
+        198,
+        16141,
+        26753,
+        13,
+        151645,
+        198,
+        151644,
+        872,
+        198,
+        5598,
+        1172,
+        4718,
+        448,
+        330,
+        87,
+        1,
+        738,
+        311,
+        220,
+        16,
+        13,
+        151645,
+        198,
+        151644,
+        77091,
+        198
+      ],
+      "generated_ids": [
+        73594,
+        2236,
+        198,
+        515,
+        220,
+        330,
+        87,
+        788,
+        220,
+        16,
+        198,
+        532,
+        73594,
+        151645
+      ],
+      "decode_steps": [
+        {
+          "wall_seconds": 0.6217474790028064,
+          "cooldown_seconds": 0.507758042999998,
+          "output_head_ms": 11.654808,
+          "attention_ms": 20.876159999999913,
+          "ffn_ms": 53.47471000000019
+        },
+        {
+          "wall_seconds": 0.6617453070066404,
+          "cooldown_seconds": 0.5084033309999977,
+          "output_head_ms": 15.424467999999997,
+          "attention_ms": 28.03901200000041,
+          "ffn_ms": 66.90022700000031
+        },
+        {
+          "wall_seconds": 0.6219440260028932,
+          "cooldown_seconds": 0.5090766460000014,
+          "output_head_ms": 13.591841999999993,
+          "attention_ms": 20.67954700000007,
+          "ffn_ms": 48.07863399999974
+        },
+        {
+          "wall_seconds": 1.150260606998927,
+          "cooldown_seconds": 1.0133211880000017,
+          "output_head_ms": 15.719748999999986,
+          "attention_ms": 28.922649999999862,
+          "ffn_ms": 54.282878999999866
+        },
+        {
+          "wall_seconds": 0.9492639119998785,
+          "cooldown_seconds": 0.764806177999999,
+          "output_head_ms": 18.696313000000004,
+          "attention_ms": 35.292714000000046,
+          "ffn_ms": 74.93677699999989
+        },
+        {
+          "wall_seconds": 0.37565298899426125,
+          "cooldown_seconds": 0.2542111240000013,
+          "output_head_ms": 12.659529000000006,
+          "attention_ms": 24.742702999999665,
+          "ffn_ms": 50.75675600000068
+        },
+        {
+          "wall_seconds": 1.4151687039993703,
+          "cooldown_seconds": 1.2667762479999982,
+          "output_head_ms": 16.654314999999997,
+          "attention_ms": 28.271984999999972,
+          "ffn_ms": 62.68641999999954
+        },
+        {
+          "wall_seconds": 0.6189575850003166,
+          "cooldown_seconds": 0.5077405340000005,
+          "output_head_ms": 15.611881999999994,
+          "attention_ms": 20.455042999999932,
+          "ffn_ms": 44.965360999999575
+        },
+        {
+          "wall_seconds": 0.38867364899488166,
+          "cooldown_seconds": 0.25472096800000144,
+          "output_head_ms": 14.683908999999971,
+          "attention_ms": 26.320410000000038,
+          "ffn_ms": 55.737829999999576
+        },
+        {
+          "wall_seconds": 0.3998685259866761,
+          "cooldown_seconds": 0.2549587820000015,
+          "output_head_ms": 14.422384999999991,
+          "attention_ms": 27.92256000000009,
+          "ffn_ms": 59.9903149999991
+        },
+        {
+          "wall_seconds": 0.6382948739919811,
+          "cooldown_seconds": 0.5091710999999995,
+          "output_head_ms": 10.875235000000004,
+          "attention_ms": 25.236500000000206,
+          "ffn_ms": 57.143868000000566
+        },
+        {
+          "wall_seconds": 0.6532286730071064,
+          "cooldown_seconds": 0.5079974719999991,
+          "output_head_ms": 21.03456799999998,
+          "attention_ms": 27.72606399999995,
+          "ffn_ms": 53.97201300000006
+        },
+        {
+          "wall_seconds": 0.3845718800002942,
+          "cooldown_seconds": 0.2546565929999997,
+          "output_head_ms": 11.572820000000007,
+          "attention_ms": 29.455518000000097,
+          "ffn_ms": 53.605167999999594
+        }
+      ],
+      "kernel": "auto",
+      "process_before": {
+        "rss_bytes": 1252241408,
+        "peak_rss_bytes": 1252241408,
+        "anonymous_bytes": 159760384,
+        "file_backed_bytes": 1092481024,
+        "swap_bytes": 0
+      },
+      "system_swap_before": {
+        "pswpin": 915459,
+        "pswpout": 1901091
+      },
+      "time_to_first_token_seconds": 23.066586704997462,
+      "prefill": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 19779.928604,
+        "thermal_samples": 612,
+        "thermal_pauses": 38,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 28,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 28,
+        "output_calls": 1,
+        "attention_ms": 588.5095329999997,
+        "ffn_ms": 1811.3838839999978,
+        "output_ms": 11.965197,
+        "guarded_wall_ms": 23066.413012
+      },
+      "stop": "official_eog",
+      "text": "```json\n{\n  \"x\": 1\n}\n```",
+      "session": {
+        "peak_millicelsius": 91000,
+        "cooldown_ms": 26893.526811,
+        "thermal_samples": 952,
+        "thermal_pauses": 59,
+        "host_swapout_pages": 0,
+        "body_kernel": "avx2",
+        "head_kernel": "avx2",
+        "length": 41,
+        "capacity": 1024,
+        "kv_bytes": 29360128,
+        "rope_bytes": 524288,
+        "workspace_bytes": 1366016,
+        "reserved_bytes": 31381504,
+        "evaluated_tokens": 41,
+        "output_calls": 14,
+        "attention_ms": 932.450399,
+        "ffn_ms": 2547.9148419999965,
+        "output_ms": 204.56701999999993,
+        "guarded_wall_ms": 31943.197811000005
+      },
+      "process_after": {
+        "rss_bytes": 1252241408,
+        "peak_rss_bytes": 1252241408,
+        "anonymous_bytes": 159760384,
+        "file_backed_bytes": 1092481024,
+        "swap_bytes": 0
+      },
+      "system_swap_after": {
+        "pswpin": 916585,
+        "pswpout": 1901091
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Return only JSON with \"x\" set to 1."
+        }
+      ]
+    }
+  },
+  "after": {
+    "process": {
+      "rss_bytes": 156651520,
+      "peak_rss_bytes": 1252073472,
+      "anonymous_bytes": 130400256,
+      "file_backed_bytes": 26251264,
+      "swap_bytes": 0
+    },
+    "host_memory_bytes": {
+      "MemTotal": 8049094656,
+      "MemAvailable": 3164372992,
+      "SwapTotal": 8585732096,
+      "SwapFree": 5437513728
+    },
+    "system_swap_pages": {
+      "pswpin": 916585,
+      "pswpout": 1901091
+    },
+    "smaps_rollup_bytes": {
+      "Rss": 156651520,
+      "Pss": 147480576,
+      "Pss_Anon": 130400256,
+      "Pss_File": 17080320,
+      "Anonymous": 130400256,
+      "Swap": 0
+    },
+    "minor_faults": 57381,
+    "major_faults": 0
+  },
+  "guard": {
+    "peak_millicelsius": 86000,
+    "cooldown_ms": 254.181818,
+    "thermal_samples": 2,
+    "thermal_pauses": 1,
+    "host_swapout_pages": 0
+  }
+}

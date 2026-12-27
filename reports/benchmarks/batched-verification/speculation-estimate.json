@@ -1,0 +1,2901 @@
+{
+  "model": "hypothetical independent equal conditional acceptance; one emitted correction or bonus",
+  "inputs": [
+    "draft-baseline.json",
+    "target-baseline.json",
+    "draft-compare-short.json",
+    "target-compare-short.json"
+  ],
+  "scenarios": {
+    "excluding_cooldown_ms": [
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 160.7591089991962,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 219.13266000003716,
+        "break_even_mean_tokens_strictly_above": 2.006072394288418,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.6231081209027814
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.7477297450833379
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.8723513692638941
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.9471243437722279
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.972048668608339
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.9969729934444505
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 160.7591089991962,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 386.7408830017191,
+        "break_even_mean_tokens_strictly_above": 3.540459049474159,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.353061561377374
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.42367387365284886
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.49428618592832363
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.5366535732936085
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.5507760357487034
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.5648984982037984
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 214.71698500811,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 331.4640870097919,
+        "break_even_mean_tokens_strictly_above": 3.0344219553956266,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.432537076020753
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.5767161013610039
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.7620891339413267
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.8930860769647547
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.9400472452184364
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.9886561737617211
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 214.71698500811,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 499.07231001147386,
+        "break_even_mean_tokens_strictly_above": 4.5688086105813674,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.28727401646027545
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.38303202194703395
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.5061494575728663
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.5931524454151211
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.6243421957736652
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.6566263233377725
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 319.23060400408303,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 552.7248080074469,
+        "break_even_mean_tokens_strictly_above": 5.059975902185996,
+        "smallest_profitable_integer": 6,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.26324853630716694
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.3829069619013338
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.6029240670260921
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.809312154674659
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.8941507504107656
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.9881469984550547
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 319.23060400408303,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 720.3330310091288,
+        "break_even_mean_tokens_strictly_above": 6.594362557371737,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.20199545269329217
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.29381156755387955
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.4626347464910886
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.6210001291818799
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.6860983469800676
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.758223400139044
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 636.5151260045045,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1103.5035340112322,
+        "break_even_mean_tokens_strictly_above": 10.102136197220752,
+        "smallest_profitable_integer": 11,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.1319847823311995
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.19759125308062617
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.36622563610859304
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.6063861138286076
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.732024560067037
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.8909006792519818
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 636.5151260045045,
+        "target_single_ms": 109.23467200084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1271.1117570129143,
+        "break_even_mean_tokens_strictly_above": 11.636522852406493,
+        "smallest_profitable_integer": 12,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.11458132845883366
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.17153695956410187
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.31793528890098843
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.5264283143424716
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.6355001317234971
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.7734269174866745
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 165.55660399755334,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 214.05395799812732,
+        "break_even_mean_tokens_strictly_above": 1.8282577762396541,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.6837110260080446
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.8204532312096535
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.9571954364112625
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 1.0392407595322277
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 1.0665892005725495
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 1.0939376416128714
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 165.55660399755334,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 379.6321529938873,
+        "break_even_mean_tokens_strictly_above": 3.2424788698733087,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.385507523769566
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.4626090285234791
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.5397105332773924
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.5859714361297402
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.6013917370805228
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.6168120380313056
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 234.65538999686305,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 331.650097998011,
+        "break_even_mean_tokens_strictly_above": 2.8326590002171868,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.4633455703278677
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.6177940937704903
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.8163707667681479
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.9566982823531593
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 1.0070043728458993
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 1.0590755893208406
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 234.65538999686305,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 497.228292993771,
+        "break_even_mean_tokens_strictly_above": 4.246880093850842,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.309050401941039
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.412067202588052
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.5445173748484973
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.638115496579212
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.6716695402185248
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.7064009187223749
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 299.42954500134147,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 493.4189610036374,
+        "break_even_mean_tokens_strictly_above": 4.21434418141842,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.316070826837802
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.45973938449134844
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.7239041517898046
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.971705163060914
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 1.0735670973311986
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.1864242180421893
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 299.42954500134147,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 658.9971559993974,
+        "break_even_mean_tokens_strictly_above": 5.6285652750520745,
+        "smallest_profitable_integer": 6,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.23665555695055454
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.34422626465535205
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.5420175659190121
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.7275566329755522
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.8038249587428193
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.8883258442718763
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 544.1534769992386,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 932.1323090038304,
+        "break_even_mean_tokens_strictly_above": 7.96144186427698,
+        "smallest_profitable_integer": 8,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.1674732127421493
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.250720131356668
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.4646973899895202
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.7694328759073737
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.9288533322951532
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 1.1304484983283032
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 544.1534769992386,
+        "target_single_ms": 117.08084099518601,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1097.7105039995904,
+        "break_even_mean_tokens_strictly_above": 9.375662957910635,
+        "smallest_profitable_integer": 10,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.14221162311997662
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.2129016112205498
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.3946026293278018
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.6533719415362956
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.7887454827147271
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.9599321179102676
+          }
+        ]
+      }
+    ],
+    "wall_ms": [
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 238.21564699755982,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 296.5891979984008,
+        "break_even_mean_tokens_strictly_above": 2.5279733119167274,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.494467245404676
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.5933606944856112
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.6922541435665464
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.7515902130151075
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.7713689028312946
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.7911475926474816
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 238.21564699755982,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 472.28566400008276,
+        "break_even_mean_tokens_strictly_above": 4.025519345446686,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.31051893997575497
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.37262272797090595
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.43472651596605694
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.47198878876314754
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.48440954636217776
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.4968303039612079
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 666.8165160081116,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 783.5636180097936,
+        "break_even_mean_tokens_strictly_above": 6.678692035602564,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.19652051524510572
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.26202735366014096
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.34625043162232916
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.40576807338227544
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.4271045864660298
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.44918974913167026
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 666.8165160081116,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 959.2600840114756,
+        "break_even_mean_tokens_strictly_above": 8.176238069132523,
+        "smallest_profitable_integer": 9,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.1605261477102822
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.2140348636137096
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.2828317840609734
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.3314482745103732
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.34887682769034667
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.3669169090520736
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 495.4024750040844,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 728.8966790074483,
+        "break_even_mean_tokens_strictly_above": 6.212739250488476,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.21440321189968967
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.3118592173086395
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.4910525175767086
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.6591456417035406
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.7282425782869079
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.8047979801513279
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 495.4024750040844,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 904.5931450091302,
+        "break_even_mean_tokens_strictly_above": 7.710285284018435,
+        "smallest_profitable_integer": 8,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.17276030664662695
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.2512877187587301
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.39567683135195203
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.531121722368452
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.5867981641843982
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.6484844355064002
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 1543.1122340087313,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 2010.100642015459,
+        "break_even_mean_tokens_strictly_above": 17.133060851761567,
+        "smallest_profitable_integer": 18,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.07782195245826283
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.11650537911880282
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.21593697045104615
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.3575423657804943
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.4316223393759487
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.5253001829544456
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 1543.1122340087313,
+        "target_single_ms": 117.32291500084102,
+        "draft_single_ms": 58.37355100084096,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 2185.797108017141,
+        "break_even_mean_tokens_strictly_above": 18.630606885291524,
+        "smallest_profitable_integer": 19,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.07156654934965899
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.10714056510826142
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.19857974985257287
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.3288027678173054
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.39692812215076145
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.48307605089908867
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 223.95599899755325,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 272.45335299812723,
+        "break_even_mean_tokens_strictly_above": 2.1888231731627097,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.5710831351414422
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.6852997621697307
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.799516389198019
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.8680463654149921
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.8908896908206498
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.9137330162263074
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 223.95599899755325,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 445.42551900667604,
+        "break_even_mean_tokens_strictly_above": 3.578438977502843,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.3493143261233681
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.41917719134804177
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.4890400565727154
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.5309577757075196
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.5449303487524543
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.558902921797389
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 1310.321887009195,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1407.316595010343,
+        "break_even_mean_tokens_strictly_above": 11.306035111104881,
+        "smallest_profitable_integer": 12,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.11608844188984091
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.15478458918645455
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.20453677856781494
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.2396949923973096
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.2522988803739209
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.2653450100339221
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 1310.321887009195,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1580.2887610188918,
+        "break_even_mean_tokens_strictly_above": 12.695650915445015,
+        "smallest_profitable_integer": 13,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.10338185956288902
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.13784247941718536
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.18214899065842352
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.21345892526889848
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.22468324145001214
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.2363013932866035
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 874.4460519956192,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1068.435467997915,
+        "break_even_mean_tokens_strictly_above": 8.583547552813036,
+        "smallest_profitable_integer": 9,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.1551842337686428
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.22572252184529862
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.35542195476044
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.4770871221722232
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.5270992235043016
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.582509733794319
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 874.4460519956192,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1241.407634006464,
+        "break_even_mean_tokens_strictly_above": 9.973163357153169,
+        "smallest_profitable_integer": 10,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.13356155938673275
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.1942713591079749
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.3058990553696137
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.41061194461061584
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.4536555842891037
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.5013454428592901
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 3210.108257000684,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 3598.0870890052756,
+        "break_even_mean_tokens_strictly_above": 28.906145998234198,
+        "smallest_profitable_integer": 29,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.04612611612602255
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.06905430250445481
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.12798874174055633
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.21192016086731902
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.25582835587835034
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.31135247156607415
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 3210.108257000684,
+        "target_single_ms": 124.47481200797483,
+        "draft_single_ms": 48.49735400057398,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 3771.0592550138244,
+        "break_even_mean_tokens_strictly_above": 30.29576180257433,
+        "smallest_profitable_integer": 31,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.044010388507775215
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.06588689741514886
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.1221181127245475
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.20219973836338626
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.24409393807946536
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.29707125566438936
+          }
+        ]
+      }
+    ]
+  },
+  "contemporaneous_k1_sensitivity": {
+    "excluding_cooldown_ms": [
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 160.7591089991962,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 208.99338999367052,
+        "break_even_mean_tokens_strictly_above": 1.2845737281662903,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.9730854466285529
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 1.1677025359542634
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 1.3623196252799739
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 1.4790898788754003
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 1.5180132967405424
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 1.5569367146056845
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 160.7591089991962,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 419.9224119836698,
+        "break_even_mean_tokens_strictly_above": 2.5810447800228533,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.48430000505025417
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.581160006060305
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.6780200070703558
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.7361360076763864
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.7555080078783964
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.7748800080804067
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 214.71698500811,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 311.1855469970586,
+        "break_even_mean_tokens_strictly_above": 1.9126957951616765,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.6862042585758166
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.9149390114344219
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 1.2090265508240576
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 1.4168484119927334
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 1.491350588638108
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 1.5684668767447234
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 214.71698500811,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 522.114568987058,
+        "break_even_mean_tokens_strictly_above": 3.2091668470182393,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.4089846563195972
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.5453128750927962
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.7205920135154807
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.8444559380008444
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.8888599864012579
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.9348220715876507
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 319.23060400408303,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 512.1677279819803,
+        "break_even_mean_tokens_strictly_above": 3.148028785983118,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.4231318518848967
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.6154645118325771
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.9691084349621828
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 1.300845792209335
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 1.4372108889681108
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.5882955144066504
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 319.23060400408303,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 723.0967499719795,
+        "break_even_mean_tokens_strictly_above": 4.444499837839681,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.29970329589379735
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.4359320667546143
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.6864172260793423
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.9213860162925529
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 1.0179730937281677
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.1249859787215852
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 636.5151260045045,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1022.389373960299,
+        "break_even_mean_tokens_strictly_above": 6.284096017513071,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.21217502777718164
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.3176421468477105
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.5887340429828365
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.9748092793184726
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 1.1767821155021727
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 1.4321869008554309
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 636.5151260045045,
+        "target_single_ms": 162.69474099552497,
+        "draft_single_ms": 48.23428099447432,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1233.3183959502983,
+        "break_even_mean_tokens_strictly_above": 7.580567069369634,
+        "smallest_profitable_integer": 8,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.17588766577342427
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.2633172072397463
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.48804544845092435
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.8080919348042117
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.9755222449503038
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 1.1872462729557252
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 165.55660399755334,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 229.62767200260095,
+        "break_even_mean_tokens_strictly_above": 1.4235213123695198,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.8781041696659355
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 1.0537250035991226
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 1.2293458375323096
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 1.3347183378922218
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 1.3698425046788594
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 1.4049666714654967
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 165.55660399755334,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 455.0083530125811,
+        "break_even_mean_tokens_strictly_above": 2.820714429453549,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.44315014201638264
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.5317801704196592
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.6204101988229357
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.6735882158649016
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.6913142215455569
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.7090402272262122
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 234.65538999686305,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 362.79752600695826,
+        "break_even_mean_tokens_strictly_above": 2.2490756703747383,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.5835730728354341
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.7780974304472456
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 1.0282001759481458
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 1.2049394494354486
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 1.2682988116290101
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 1.3338813093381352
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 234.65538999686305,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 588.1782070169384,
+        "break_even_mean_tokens_strictly_above": 3.646268787458767,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.3599570071505164
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.4799426762006885
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.6342099649794812
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.7432255157164946
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.7823065622071222
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.8227588734868945
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 299.42954500134147,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 555.7138170215319,
+        "break_even_mean_tokens_strictly_above": 3.445013639729823,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.3866548551907809
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.5624070620956814
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.8855643457595306
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 1.1887035664454324
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 1.3133130150262122
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.4513730634727262
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 299.42954500134147,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 781.0944980315121,
+        "break_even_mean_tokens_strictly_above": 4.8422067568138525,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.27508764431126226
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.4001274826345633
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.6300394434225685
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.8457094472964132
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.9343634993762677
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.0325870519601634
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 544.1534769992386,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1056.7220210396194,
+        "break_even_mean_tokens_strictly_above": 6.550893039507241,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.20353381424933256
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.3047055932621587
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.5647567793537202
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.9351084001916147
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 1.128855525637473
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 1.3738584870372086
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 544.1534769992386,
+        "target_single_ms": 161.30961300493254,
+        "draft_single_ms": 64.07106800504761,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1282.1027020495997,
+        "break_even_mean_tokens_strictly_above": 7.9480861565912715,
+        "smallest_profitable_integer": 8,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.16775462932854548
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.25114143338074646
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.4654782524991528
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.7707258061011251
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.93041414748319
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 1.132348067532759
+          }
+        ]
+      }
+    ],
+    "wall_ms": [
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 238.21564699755982,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 325.4179089999525,
+        "break_even_mean_tokens_strictly_above": 1.3978328100301494,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.8942414221719687
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 1.0730897066063623
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 1.251937991040756
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 1.3592469617013923
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 1.395016618588271
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 1.43078627547515
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 1,
+        "target_batch_ms": 238.21564699755982,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 645.4219099978218,
+        "break_even_mean_tokens_strictly_above": 2.772410175210772,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.4508712351356772
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.5410454821628127
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.6312197291899481
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.6853242774062294
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.7033591268116564
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.7213939762170835
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 666.8165160081116,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 841.221040012897,
+        "break_even_mean_tokens_strictly_above": 3.6134654476496073,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.36322472679342227
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.4842996357245631
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.6399673757788868
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.7499725787506091
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.7894084062310378
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.8302279469563938
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 2,
+        "target_batch_ms": 666.8165160081116,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1161.2250410107663,
+        "break_even_mean_tokens_strictly_above": 4.98804281283023,
+        "smallest_profitable_integer": 5,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.26312925715553026
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.35083900954070696
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.4636086911787914
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.5432992662030377
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.5718675855513524
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.6014383020697834
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 495.4024750040844,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 844.2115230136551,
+        "break_even_mean_tokens_strictly_above": 3.626311069051156,
+        "smallest_profitable_integer": 4,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.3673240449139222
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.5342895198747959
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.8412905544802733
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 1.1292743292073686
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 1.2476539281512404
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 1.3788116641930215
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 4,
+        "target_batch_ms": 495.4024750040844,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1164.2155240115244,
+        "break_even_mean_tokens_strictly_above": 5.000888434231779,
+        "smallest_profitable_integer": 6,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.2663589215232358
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.3874311585792521
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.6100478525209594
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.8188744967731072
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.9047154939570294
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.9998223447206506
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 1543.1122340087313,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 2240.7303300278727,
+        "break_even_mean_tokens_strictly_above": 9.625058385287279,
+        "smallest_profitable_integer": 10,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.13852676978130526
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.20738510563750961
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.38437805847890333
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.6364423845328356
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.7683082542971081
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.9350592629918242
+          }
+        ]
+      },
+      {
+        "policy": "avx2",
+        "batch": 8,
+        "target_batch_ms": 1543.1122340087313,
+        "target_single_ms": 232.80173899547663,
+        "draft_single_ms": 87.20226200239267,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 2560.734331025742,
+        "break_even_mean_tokens_strictly_above": 10.9996357504679,
+        "smallest_profitable_integer": 11,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.12121567271112552
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.18146907727513525
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.3363439789108868
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.55690890580076
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.67229606263946
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.8182089120193966
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 223.95599899755325,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 340.6664539943449,
+        "break_even_mean_tokens_strictly_above": 1.395358599068801,
+        "smallest_profitable_integer": 2,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.895827066127799
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 1.074992479353359
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 1.2541578925789187
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 1.3616571405142546
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 1.3974902231593664
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 1.4333233058044785
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 1,
+        "target_batch_ms": 223.95599899755325,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 701.5194929990685,
+        "break_even_mean_tokens_strictly_above": 2.873400786879019,
+        "smallest_profitable_integer": 3,
+        "max_emitted_tokens": 2,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.25,
+            "target_time_over_round_cost": 0.4350245902722479
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.5,
+            "target_time_over_round_cost": 0.5220295083266975
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.609034426381147
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 1.9,
+            "target_time_over_round_cost": 0.6612373772138168
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 1.95,
+            "target_time_over_round_cost": 0.6786383608247067
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 2.0,
+            "target_time_over_round_cost": 0.6960393444355967
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 1310.321887009195,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1543.7427970027784,
+        "break_even_mean_tokens_strictly_above": 6.323119759200321,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.20757158649261304
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.27676211532348405
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.3657213666774611
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.4285859043009382
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.451122247977279
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.4744493405545441
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 2,
+        "target_batch_ms": 1310.321887009195,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1904.595836007502,
+        "break_even_mean_tokens_strictly_above": 7.801161947010539,
+        "smallest_profitable_integer": 8,
+        "max_emitted_tokens": 3,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3125,
+            "target_time_over_round_cost": 0.1682441678451451
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.75,
+            "target_time_over_round_cost": 0.22432555712686011
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 2.3125,
+            "target_time_over_round_cost": 0.29643020048906515
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 2.71,
+            "target_time_over_round_cost": 0.34738414846502336
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 2.8525,
+            "target_time_over_round_cost": 0.365650658116782
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 3.0,
+            "target_time_over_round_cost": 0.3845580979317602
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 874.4460519956192,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 1341.2878719827859,
+        "break_even_mean_tokens_strictly_above": 5.493871040290165,
+        "smallest_profitable_integer": 6,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.2424576842505657
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.3526657225462774
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.5553063090900053
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.745394271173812
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.8235324813450733
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.9101050904420062
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 4,
+        "target_batch_ms": 874.4460519956192,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 1702.1409109875094,
+        "break_even_mean_tokens_strictly_above": 6.971913228100384,
+        "smallest_profitable_integer": 7,
+        "max_emitted_tokens": 5,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.33203125,
+            "target_time_over_round_cost": 0.19105677400447718
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.9375,
+            "target_time_over_round_cost": 0.27790076218833043
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.05078125,
+            "target_time_over_round_cost": 0.43758164368767355
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 4.0951,
+            "target_time_over_round_cost": 0.5873710509612553
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 4.524381249999999,
+            "target_time_over_round_cost": 0.6489439988674018
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 5.0,
+            "target_time_over_round_cost": 0.7171632572602076
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 3210.108257000684,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "cost_already_amortized",
+        "round_ms": 4143.791896975017,
+        "break_even_mean_tokens_strictly_above": 16.972835418340583,
+        "smallest_profitable_integer": 17,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.07855660025015848
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.11760520271368755
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.21797543920593349
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.3609176050443853
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.43569690173963954
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.5302590744664112
+          }
+        ]
+      },
+      {
+        "policy": "avx512",
+        "batch": 8,
+        "target_batch_ms": 3210.108257000684,
+        "target_single_ms": 244.14258400793187,
+        "draft_single_ms": 116.71045499679167,
+        "pairs": 3,
+        "reconciliation_model": "one_target_and_one_draft_step",
+        "round_ms": 4504.644935979741,
+        "break_even_mean_tokens_strictly_above": 18.4508776061508,
+        "smallest_profitable_integer": 19,
+        "max_emitted_tokens": 9,
+        "hypothetical": [
+          {
+            "conditional_acceptance": 0.25,
+            "mean_emitted": 1.3333282470703125,
+            "target_time_over_round_cost": 0.07226367631563678
+          },
+          {
+            "conditional_acceptance": 0.5,
+            "mean_emitted": 1.99609375,
+            "target_time_over_round_cost": 0.10818421717428663
+          },
+          {
+            "conditional_acceptance": 0.75,
+            "mean_emitted": 3.6996612548828125,
+            "target_time_over_round_cost": 0.200514107450883
+          },
+          {
+            "conditional_acceptance": 0.9,
+            "mean_emitted": 6.12579511,
+            "target_time_over_round_cost": 0.33200562275465423
+          },
+          {
+            "conditional_acceptance": 0.95,
+            "mean_emitted": 7.395011805507811,
+            "target_time_over_round_cost": 0.4007945835076486
+          },
+          {
+            "conditional_acceptance": 1.0,
+            "mean_emitted": 9.0,
+            "target_time_over_round_cost": 0.4877816758699734
+          }
+        ]
+      }
+    ]
+  }
+}

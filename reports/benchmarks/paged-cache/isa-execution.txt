@@ -1,0 +1,68 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.archlinux.org>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+Breakpoint 1 at 0x4a500
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/libthread_db.so.1".
+[Switching to Thread 0x7fc00c7ff6c0 (LWP 335266)]
+
+Thread 2 "tiger_gguf_test" hit Breakpoint 1, 0x000055e6da458500 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 2 at 0x55e6da458656
+[Switching to Thread 0x7fc00bffe6c0 (LWP 335267)]
+
+Thread 3 "tiger_gguf_test" hit Temporary breakpoint 2, 0x000055e6da458656 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da458656 <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_14AVX2ELNS_10TensorTypeE2ELm3EEEbPKhPKfmPfm+342>:	vfmadd231ps 0x20(%rsi),%ymm2,%ymm13
+0x000055e6da45865c in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)2, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-3 YMM FMA for GGUF type 2.
+Breakpoint 3 at 0x55e6da45b690
+[Switching to Thread 0x7fc00cf5c800 (LWP 335263)]
+
+Thread 1 "tiger_gguf_test" hit Breakpoint 3, 0x000055e6da45b690 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 4 at 0x55e6da45b7ba
+
+Thread 1 "tiger_gguf_test" hit Temporary breakpoint 4, 0x000055e6da45b7ba in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da45b7ba <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_16AVX512ELNS_10TensorTypeE2ELm4EEEbPKhPKfmPfm+298>:	vfmadd231ps (%rsi,%rdx,4),%zmm2,%zmm3
+0x000055e6da45b7c1 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)2, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-4 ZMM FMA for GGUF type 2.
+Breakpoint 5 at 0x55e6da458150
+
+Thread 1 "tiger_gguf_test" hit Breakpoint 5, 0x000055e6da458150 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 6 at 0x55e6da458265
+
+Thread 1 "tiger_gguf_test" hit Temporary breakpoint 6, 0x000055e6da458265 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da458265 <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_14AVX2ELNS_10TensorTypeE8ELm3EEEbPKhPKfmPfm+277>:	vfmadd231ps 0x20(%rsi),%ymm0,%ymm10
+0x000055e6da45826b in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)8, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-3 YMM FMA for GGUF type 8.
+Breakpoint 7 at 0x55e6da45b2a0
+
+Thread 1 "tiger_gguf_test" hit Breakpoint 7, 0x000055e6da45b2a0 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 8 at 0x55e6da45b38b
+
+Thread 1 "tiger_gguf_test" hit Temporary breakpoint 8, 0x000055e6da45b38b in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da45b38b <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_16AVX512ELNS_10TensorTypeE8ELm4EEEbPKhPKfmPfm+235>:	vfmadd231ps (%rsi),%zmm1,%zmm2
+0x000055e6da45b391 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)8, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-4 ZMM FMA for GGUF type 8.
+Breakpoint 9 at 0x55e6da4588f0
+[Switching to Thread 0x7fc00c7ff6c0 (LWP 335266)]
+
+Thread 2 "tiger_gguf_test" hit Breakpoint 9, 0x000055e6da4588f0 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 10 at 0x55e6da458aec
+
+Thread 2 "tiger_gguf_test" hit Temporary breakpoint 10, 0x000055e6da458aec in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da458aec <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_14AVX2ELNS_10TensorTypeE14ELm3EEEbPKhPKfmPfm+508>:	vfmadd231ps (%r14),%ymm3,%ymm14
+0x000055e6da458af1 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX2, (tiger::TensorType)14, 3ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-3 YMM FMA for GGUF type 14.
+Breakpoint 11 at 0x55e6da45bab0
+
+Thread 2 "tiger_gguf_test" hit Breakpoint 11, 0x000055e6da45bab0 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Temporary breakpoint 12 at 0x55e6da45bc67
+[Switching to Thread 0x7fc00bffe6c0 (LWP 335267)]
+
+Thread 3 "tiger_gguf_test" hit Temporary breakpoint 12, 0x000055e6da45bc67 in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+=> 0x55e6da45bc67 <_ZN5tiger6detail9batch_rowINS0_12_GLOBAL__N_16AVX512ELNS_10TensorTypeE14ELm4EEEbPKhPKfmPfm+439>:	vfmadd231ps (%rax),%zmm1,%zmm14
+0x000055e6da45bc6d in bool tiger::detail::batch_row<tiger::detail::(anonymous namespace)::AVX512, (tiger::TensorType)14, 4ul>(unsigned char const*, float const*, unsigned long, float*, unsigned long) ()
+Executed batch-4 ZMM FMA for GGUF type 14.
+[Inferior 1 (process 335263) exited normally]

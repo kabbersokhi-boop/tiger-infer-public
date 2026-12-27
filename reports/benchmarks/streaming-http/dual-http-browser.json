@@ -1,0 +1,203 @@
+{
+  "profile": "dual",
+  "verdict": "aborted",
+  "errors": [],
+  "observations": {
+    "api_version": 1,
+    "ready": true,
+    "worker_busy": false,
+    "system": {
+      "process": {
+        "rss_bytes": 1669570560,
+        "peak_rss_bytes": 1675993088,
+        "anonymous_bytes": 148291584,
+        "file_backed_bytes": 1521278976,
+        "swap_bytes": 5857280
+      },
+      "host_available_bytes": 2499620864,
+      "host_swap_pages": {
+        "pswpin": 762292,
+        "pswpout": 2038073
+      },
+      "package_millicelsius": 79050,
+      "rss_limit_bytes": 2000000000,
+      "service_sampled_peak_millicelsius": 94000,
+      "age_ms": 345.4869900015183,
+      "source": "Linux procfs and thermal sysfs"
+    },
+    "cache": {
+      "scope": "whole_pool_aggregate",
+      "age_ms": 96.29386300002807,
+      "models": {
+        "target": {
+          "page_size": 16,
+          "capacity_pages": 72,
+          "allocated_pages": 0,
+          "free_pages": 72,
+          "active_private_pages": 0,
+          "shared_pages": 0,
+          "cached_inactive_pages": 0,
+          "active_references": 0,
+          "cached_references": 0,
+          "pool_bytes": 33030144,
+          "occupied_bytes": 0,
+          "resident_bytes": 0,
+          "logical_kv_bytes": 0,
+          "prefix_hits": 0,
+          "prefix_misses": 1,
+          "evicted_entries": 0,
+          "suffix_pages_reclaimed": 2,
+          "cow_pages": 0,
+          "prefix_entries": 0,
+          "reused_tokens": 0,
+          "recomputed_tokens": 0,
+          "active_committed_tail_bytes": 0,
+          "prefix_lookup_ms": 0.008637,
+          "allocations": 2,
+          "releases": 2
+        },
+        "draft": {
+          "page_size": 16,
+          "capacity_pages": 72,
+          "allocated_pages": 0,
+          "free_pages": 72,
+          "active_private_pages": 0,
+          "shared_pages": 0,
+          "cached_inactive_pages": 0,
+          "active_references": 0,
+          "cached_references": 0,
+          "pool_bytes": 14155776,
+          "occupied_bytes": 0,
+          "resident_bytes": 0,
+          "logical_kv_bytes": 0,
+          "prefix_hits": 0,
+          "prefix_misses": 0,
+          "evicted_entries": 0,
+          "suffix_pages_reclaimed": 0,
+          "cow_pages": 0,
+          "prefix_entries": 0,
+          "reused_tokens": 0,
+          "recomputed_tokens": 0,
+          "active_committed_tail_bytes": 0,
+          "prefix_lookup_ms": 0,
+          "allocations": 0,
+          "releases": 0
+        }
+      }
+    },
+    "request": null
+  },
+  "requests": [
+    {
+      "endpoint": "/api/generate",
+      "status": 200,
+      "events": [
+        {
+          "version": 1,
+          "request_id": "86c97c4dd13eed2f7dffd5419975aa9f",
+          "seq": 1,
+          "event": "request_started",
+          "data": {
+            "comparison": null,
+            "trial_labels": [
+              null
+            ]
+          }
+        },
+        {
+          "version": 1,
+          "request_id": "86c97c4dd13eed2f7dffd5419975aa9f",
+          "seq": 2,
+          "event": "prefill_started",
+          "data": {
+            "trial": null,
+            "prompt_tokens": 20,
+            "tokenization_ms": 0.5308510008035228,
+            "model": "target"
+          }
+        },
+        {
+          "version": 1,
+          "request_id": "86c97c4dd13eed2f7dffd5419975aa9f",
+          "seq": 3,
+          "event": "error",
+          "data": {
+            "error": {
+              "code": "memory_guard",
+              "message": "Inference stopped at the memory or swap guard."
+            },
+            "trials": [],
+            "metrics": {
+              "trial": null,
+              "requested_mode": "speculative",
+              "isa": "avx2",
+              "tokenization_ms": 0.5308510008035228,
+              "elapsed_ms": 843.376396001986,
+              "native": {
+                "peak_millicelsius": 84000,
+                "cooldown_ms": 771.989782,
+                "pacing_ms": 14.08966,
+                "thermal_samples": 4,
+                "thermal_pauses": 1,
+                "paced_waits": 1,
+                "host_swapout_pages": 0,
+                "guard_pause_millicelsius": 83000,
+                "guard_resume_millicelsius": 73000,
+                "guard_abort_millicelsius": 100000,
+                "rounds": 0,
+                "emitted": 0,
+                "proposed": 0,
+                "accepted": 0,
+                "acceptance_rate": null,
+                "draft_forwards": 0,
+                "target_forwards": 0,
+                "verification_batches": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "corrections": 0,
+                "bonuses": 0,
+                "prefill_ms": 775.985695,
+                "draft_prefill_ms": 0,
+                "target_reused_prompt_tokens": 0,
+                "target_computed_prompt_tokens": 0,
+                "draft_reused_prompt_tokens": 0,
+                "draft_computed_prompt_tokens": 0,
+                "prefill_cooldown_ms": 771.989782,
+                "wall_ms": 0,
+                "decode_cooldown_ms": 0,
+                "excluding_cooldown_ms": 0,
+                "wall_tokens_s": 0,
+                "excluding_cooldown_tokens_s": 0,
+                "time_to_first_token_ms": null,
+                "decoder_reservation_bytes": 6212608,
+                "target_session_reservation_bytes": 10400768,
+                "draft_session_reservation_bytes": 8520704,
+                "stop": "aborted"
+              },
+              "prompt_tokens": 20,
+              "first_token_ms": null,
+              "first_text_ms": null,
+              "stages_ms": {
+                "draft_sync_ms": 0,
+                "proposal_ms": 0,
+                "verification_ms": 0,
+                "reconciliation_ms": 0,
+                "target_only_ms": 0
+              },
+              "abandoned_round": null
+            },
+            "elapsed_ms": 843.814519001171
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "start": {
+    "package_millicelsius": 72000,
+    "host_available_bytes": 2981982208,
+    "host_swap_pages": {
+      "pswpin": 1313585,
+      "pswpout": 2275279
+    }
+  },
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "samples": [
+    {
+      "package_millicelsius": 73000,
+      "host_available_bytes": 2980114432,
+      "host_swap_pages": {
+        "pswpin": 1313585,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 2113536,
+        "VmRSS": 2113536,
+        "RssAnon": 241664,
+        "RssFile": 1871872,
+        "VmSwap": 0
+      },
+      "wall_ms": 2.621699000883382
+    },
+    {
+      "package_millicelsius": 91000,
+      "host_available_bytes": 2959331328,
+      "host_swap_pages": {
+        "pswpin": 1313585,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 31219712,
+        "VmRSS": 31219712,
+        "RssAnon": 20930560,
+        "RssFile": 10289152,
+        "VmSwap": 0
+      },
+      "wall_ms": 55.531154001073446
+    },
+    {
+      "package_millicelsius": 85000,
+      "host_available_bytes": 2936520704,
+      "host_swap_pages": {
+        "pswpin": 1313585,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 49033216,
+        "VmRSS": 49033216,
+        "RssAnon": 38617088,
+        "RssFile": 10416128,
+        "VmSwap": 0
+      },
+      "wall_ms": 108.45108000285109
+    },
+    {
+      "package_millicelsius": 83000,
+      "host_available_bytes": 2928115712,
+      "host_swap_pages": {
+        "pswpin": 1313585,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 58773504,
+        "VmRSS": 58773504,
+        "RssAnon": 48164864,
+        "RssFile": 10608640,
+        "VmSwap": 0
+      },
+      "wall_ms": 161.25837900108309
+    },
+    {
+      "package_millicelsius": 94000,
+      "host_available_bytes": 2928062464,
+      "host_swap_pages": {
+        "pswpin": 1313585,
+        "pswpout": 2275279
+      },
+      "process_bytes": {
+        "VmHWM": 63754240,
+        "VmRSS": 63754240,
+        "RssAnon": 53145600,
+        "RssFile": 10608640,
+        "VmSwap": 0
+      },
+      "wall_ms": 213.82364100281848
+    }
+  ],
+  "affinity_masks": [
+    "0",
+    "0-3"
+  ],
+  "status": "aborted",
+  "reason": "external watchdog temperature or telemetry threshold",
+  "returncode": -15,
+  "wall_process_ms": 221.29068600042956,
+  "end": {
+    "package_millicelsius": 82000,
+    "host_available_bytes": 2981289984,
+    "host_swap_pages": {
+      "pswpin": 1313585,
+      "pswpout": 2275279
+    }
+  },
+  "diagnostic": "",
+  "partial_output": "",
+  "command": [
+    "llama-bench",
+    "-m",
+    "qwen2.5-0.5b-instruct-q4_0.gguf",
+    "-t",
+    "4",
+    "-ngl",
+    "0",
+    "-p",
+    "8",
+    "-n",
+    "4",
+    "-r",
+    "1",
+    "-b",
+    "8",
+    "-ub",
+    "8",
+    "-ctk",
+    "f16",
+    "-ctv",
+    "f16",
+    "--no-warmup",
+    "-o",
+    "json",
+    "--cpu-mask",
+    "f",
+    "--cpu-strict",
+    "1"
+  ],
+  "engine": "llama-bench",
+  "model": "draft",
+  "expected_sha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+  "llama_commit": "b4768955c47f8052710dbbe0cbf816f9e7aca93d",
+  "start_limit_millicelsius": 76000,
+  "watchdog_limit_millicelsius": 94000
+}
