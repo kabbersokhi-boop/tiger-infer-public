@@ -1,5 +1,10 @@
 # Quickstart
 
+~~~bash
+git clone https://github.com/kabbersokhi-boop/tiger-infer-public.git
+cd tiger-infer-public
+~~~
+
 ## Model-free installation
 
 Use a fresh checkout with Linux x86-64, Python 3.14 with development headers, a GCC toolchain with C++20 and OpenMP support, CMake 3.24 or newer, Ninja and Git. Install OS dependencies separately according to local policy. The reference workstation used GCC 16.2.1. Start with the lightweight smoke path and stop on failed resource admission.
@@ -8,7 +13,16 @@ Use a fresh checkout with Linux x86-64, Python 3.14 with development headers, a 
 scripts/bootstrap.sh
 ~~~
 
-The script installs the pinned direct Python requirements into `.venv`, checks the native ISA preflight, and verifies one scalar Q4_0 projection without a model. Dependencies can also be staged in a local wheelhouse with `pip download --only-binary=:all: -r py/requirements-release.txt -d wheelhouse` and installed into an existing venv with `pip install --no-index --find-links wheelhouse -r py/requirements-release.txt`. Keep wheelhouses and environments out of Git. Transitive dependencies are resolver-selected. The portable build is experimental and selected via `scripts/bootstrap.sh portable`. See [hardware requirements](HARDWARE_SUPPORT.md).
+The script installs the pinned direct Python requirements into `.venv`, checks the native ISA preflight, and verifies one scalar Q4_0 projection without a model. Dependencies can also be staged in a local wheelhouse with `pip download --only-binary=:all: -r py/requirements-release.txt -d wheelhouse` and installed into an existing venv with `pip install --no-index --find-links wheelhouse -r py/requirements-release.txt`. Keep wheelhouses and environments out of Git. Transitive dependencies are resolver-selected. See [hardware requirements](HARDWARE_SUPPORT.md).
+
+For the experimental portable Linux x86-64 build with capability-checked SIMD:
+
+~~~bash
+scripts/bootstrap.sh portable
+~~~
+
+The portable build uses the same bootstrap admission checks. The inference
+launcher still requires four allowed physical cores.
 
 The bootstrap samples available CPU package sensors and memory before starting.
 It requires five cool readings, with a startup ceiling of 72 °C or lower,
@@ -43,7 +57,16 @@ export PYTHONPATH="py:build/release"
   .venv/bin/python py/server.py --profile draft --pause 83000
 ~~~
 
-For the experimental portable build use `PYTHONPATH=py:build/portable` and add `--check build/portable/tiger_isa_check` before the launcher delimiter. The CLI accepts explicit scalar and supported SIMD policies. Open [the workbench](http://127.0.0.1:8000/) locally. Do not expose it through a public proxy.
+For the experimental portable build, select its module and matching ISA probe:
+
+~~~bash
+export PYTHONPATH="py:build/portable"
+.venv/bin/python py/hardware_probe.py run --check build/portable/tiger_isa_check -- \
+  .venv/bin/python py/server.py --profile draft --pause 83000
+~~~
+
+The CLI accepts explicit scalar and supported SIMD policies. Open the
+[loopback workbench](http://127.0.0.1:8000/) after launching a server.
 
 ## Tests
 
