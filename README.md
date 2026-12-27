@@ -4,7 +4,7 @@
 
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C)](docs/ARCHITECTURE.md)
 [![Linux x86-64](https://img.shields.io/badge/Linux-x86__64-333333)](docs/HARDWARE_SUPPORT.md)
-[![Model-free Linux CI workflow](https://img.shields.io/badge/Model--free%20Linux%20CI-workflow-333333)](reports/RELEASE_VALIDATION.md)
+[![Model-free Linux CI passed](https://img.shields.io/badge/Model--free%20Linux%20CI-tested%20revision%20passed-brightgreen)](reports/RELEASE_VALIDATION.md)
 
 TigerInfer loads verified Qwen2.5 GGUF checkpoints and runs inference locally
 using checked quantized kernels and a native Transformer. A loopback workbench
