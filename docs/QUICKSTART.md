@@ -1,8 +1,8 @@
 # Quickstart
 
 ~~~bash
-git clone https://github.com/kabbersokhi-boop/tiger-infer-public.git
-cd tiger-infer-public
+git clone https://github.com/kabbersokhi-boop/tiger-infer.git
+cd tiger-infer
 ~~~
 
 ## Model-free installation

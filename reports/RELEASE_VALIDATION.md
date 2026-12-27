@@ -2,7 +2,7 @@
 
 Hosted Ubuntu 24.04 Release and ASan/UBSan ran on source revision
 `c012c6018a18664cc8bfb1f82b3d58adae2e05d0` with Python 3.14.
-The verification record is a documentation-only follow-up. [CI run](https://github.com/kabbersokhi-boop/tiger-infer-public/actions/runs/52126728190)
+The verification record is a documentation-only follow-up. [CI run](https://github.com/kabbersokhi-boop/tiger-infer/actions/runs/52126728190)
 
 | Check | Release | ASan/UBSan |
 | --- | --- | --- |

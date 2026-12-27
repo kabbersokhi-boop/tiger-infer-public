@@ -12,7 +12,7 @@ memory-mapped weights, quantized SIMD kernels, Transformer execution,
 speculative decoding, and paged KV caching. The loopback workbench streams
 committed tokens and shows live execution, cache, and resource telemetry.
 
-[v0.1.0-alpha release](https://github.com/kabbersokhi-boop/tiger-infer-public/releases/tag/v0.1.0-alpha) ·
+[v0.1.0-alpha release](https://github.com/kabbersokhi-boop/tiger-infer/releases/tag/v0.1.0-alpha) ·
 [Architecture](docs/ARCHITECTURE.md) · [Quickstart](docs/QUICKSTART.md) ·
 [Benchmark methodology](docs/BENCHMARK_METHODOLOGY.md) ·
 [Results](#benchmarks) · [Numerical validation](docs/NUMERICAL_VALIDATION.md)
@@ -32,8 +32,8 @@ On Linux x86-64, install Git, Python 3.14 with development headers, GCC with
 OpenMP, CMake 3.24 or newer, and Ninja. For the Tiger Lake reference build:
 
 ~~~bash
-git clone https://github.com/kabbersokhi-boop/tiger-infer-public.git
-cd tiger-infer-public
+git clone https://github.com/kabbersokhi-boop/tiger-infer.git
+cd tiger-infer
 scripts/bootstrap.sh
 ~~~
 
